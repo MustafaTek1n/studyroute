@@ -1,0 +1,39 @@
+Retrieval değerlendirmesi: 55 soru, k=5 (20.0 sn)
+Sorgu = sorunun kendisi (Türkçe); embedding: çok dilli multilingual-e5-small
+
+Ayar                                 Ölçüm    Recall@3  Recall@5   MRR@5
+Doğru konu filtresi (doküman 7.1)    strict      0.836     0.891   0.743
+Doğru konu filtresi (doküman 7.1)    lenient     0.836     0.891   0.743
+Filtresiz                            strict      0.836     0.873   0.729
+Filtresiz                            lenient     0.836     0.873   0.729
+Sınıflandırıcının tahmini            strict      0.618     0.655   0.538
+Sınıflandırıcının tahmini            lenient     0.618     0.655   0.538
+Talimattaki kural                    strict      0.691     0.727   0.602
+Talimattaki kural                    lenient     0.691     0.727   0.602
+
+Konu bazında (doğru konu filtresi, katı):
+  deep_learning      n=11  Recall@3 1.00  Recall@5 1.00  MRR@5 0.88
+  machine_learning   n=12  Recall@3 0.58  Recall@5 0.58  MRR@5 0.46
+  nlp                n=10  Recall@3 0.90  Recall@5 0.90  MRR@5 0.85
+  optimization       n=11  Recall@3 0.91  Recall@5 1.00  MRR@5 0.81
+  search_algorithms  n=11  Recall@3 0.82  Recall@5 1.00  MRR@5 0.75
+
+Doğru konu filtresiyle ilk 5'te bulunamayan (6 soru):
+  qa13 beklenen cs229_notes1_p16_c1
+      soru: Classification problemi için logistic regression neden linear regression yerine sigmoid fonksiyonunu kullanır?
+      bulunan: cs229_notes2_p7_c0, cs229_notes1_p17_c0, cs229_notes2_p1_c0, cs229_notes2_p7_c2, cs229_notes1_p19_c1
+  qa14 beklenen cs229_notes1_p20_c2
+      soru: Newton's method bir log-likelihood fonksiyonunu maksimize etmek için nasıl kullanılır?
+      bulunan: cs229_notes1_p21_c0, cs229_notes1_p20_c0, cs229_notes1_p30_c0, cs229_notes1_p13_c0, cs229_notes1_p16_c1
+  qa19 beklenen cs229_notes3_p11_c0
+      soru: SVM'de support vector'ler nelerdir?
+      bulunan: cs229_notes3_p1_c0, cs229_notes3_p10_c1, cs229_notes3_p18_c3, cs229_notes3_p13_c1, cs229_notes3_p18_c1
+  qa22 beklenen cs229_notes7a_p2_c1
+      soru: k-means neden yakınsar?
+      bulunan: cs229_notes7a_p2_c0, cs229_notes7a_p3_c0, cs229_notes3_p16_c1, cs229_notes7a_p1_c0, cs229_notes3_p10_c0
+  qa23 beklenen cs229_notes10_p3_c0
+      soru: PCA'de veri hangi yön üzerine yansıtılır ve bu yön nasıl seçilir?
+      bulunan: cs229_notes10_p6_c2, cs229_notes10_p6_c0, cs229_notes10_p2_c0, cs229_notes10_p1_c0, cs229_notes10_p6_c1
+  qa33 beklenen cs224n_notes_p13_c2
+      soru: Word2vec'te hierarchical softmax için hangi tür ağaç kullanılır ve neden?
+      bulunan: cs224n_notes_p12_c2, cs224n_notes_p12_c1, cs224n_notes_p13_c1, cs224n_notes_p6_c1, cs224n_notes_p11_c1

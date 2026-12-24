@@ -1,0 +1,58 @@
+Eğitim: 795 soru | Doğrulama: 205 soru | ortak grup: 0
+
+=== TFIDF ===
+Boyut: 7674 | tür: seyrek (sparse) | dolu hücre oranı: %1.02 | süre: 0.1 sn
+Anlamlılık testi - en benzer eğitim sorusu aynı konuda: %58.0
+  'Dijkstra algoritması nasıl çalışır?' için en benzer 3 eğitim sorusu:
+     0.80  Dijkstra algoritması nedir?  [search_algorithms]
+     0.61  BPE algoritması nasıl çalışır?  [deep_learning]
+     0.58  YOLO algoritması nasıl çalışır?  [deep_learning]
+  'Self-attention ne işe yarar?' için en benzer 3 eğitim sorusu:
+     0.54  Konvolüsyon katmanı ne işe yarar?  [deep_learning]
+     0.54  Batch normalization ne işe yarar?  [deep_learning]
+     0.47  Self-attention nasıl hesaplanır?  [deep_learning]
+  'Word embedding nedir?' için en benzer 3 eğitim sorusu:
+     0.55  Rotary positional embedding nedir?  [deep_learning]
+     0.49  Embedding space nedir?  [deep_learning]
+     0.39  Embedding modeli nasıl seçilir?  [deep_learning]
+
+=== W2V ===
+Boyut: 100 | tür: yoğun (dense) | dolu hücre oranı: %100.00 | süre: 1.0 sn
+Sözlük: 970 kelime | doğrulamada görülmemiş kelime oranı: %40.5
+Hiç bilinen kelimesi olmayan (sıfır vektör) doğrulama sorusu: 44
+Anlamlılık testi - en benzer eğitim sorusu aynı konuda: %55.6
+  'Dijkstra algoritması nasıl çalışır?' için en benzer 3 eğitim sorusu:
+     1.00  Dijkstra algoritması nedir?  [search_algorithms]
+     0.99  AC-3 algoritması nedir?  [search_algorithms]
+     0.99  AC-3 algoritması nedir? Açıkla.  [search_algorithms]
+  'Self-attention ne işe yarar?' için en benzer 3 eğitim sorusu:
+     1.00  Self-attention nasıl hesaplanır?  [deep_learning]
+     0.97  Self-training nedir?  [nlp]
+     0.95  Attention mekanizması nedir?  [deep_learning]
+  'Word embedding nedir?' için en benzer 3 eğitim sorusu:
+     0.99  Embedding space nedir?  [deep_learning]
+     0.99  Statik ve dinamik embedding arasındaki fark nedir?  [nlp]
+     0.99  Statik ve dinamik embedding arasındaki fark nedir? Açıkla.  [nlp]
+
+=== SBERT ===
+Boyut: 384 | tür: yoğun (dense) | dolu hücre oranı: %100.00 | süre: 28.4 sn
+Anlamlılık testi - en benzer eğitim sorusu aynı konuda: %47.8
+  'Dijkstra algoritması nasıl çalışır?' için en benzer 3 eğitim sorusu:
+     0.96  Dijkstra algoritması nedir?  [search_algorithms]
+     0.72  Kruskal algoritması nedir?  [search_algorithms]
+     0.71  Tarjan algoritması nedir?  [search_algorithms]
+  'Self-attention ne işe yarar?' için en benzer 3 eğitim sorusu:
+     0.91  Self-attention nasıl hesaplanır?  [deep_learning]
+     0.69  Attention mekanizması nedir?  [deep_learning]
+     0.66  Multi-head attention nedir?  [deep_learning]
+  'Word embedding nedir?' için en benzer 3 eğitim sorusu:
+     0.59  Subword tokenization nedir?  [deep_learning]
+     0.58  Textual entailment nedir?  [nlp]
+     0.54  Semantic chunking nedir?  [nlp]
+
+=== ÖZET ===
+Temsil     Boyut  Süre(sn)   En yakın komşu aynı konu
+tfidf       7674       0.1                      %58.0
+w2v          100       1.0                      %55.6
+sbert        384      28.4                      %47.8
+(Şans seviyesi 5 konu için %20'dir.)

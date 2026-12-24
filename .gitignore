@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+chroma_db/
+data/cache/
+uploads/
+logs/
+
+# Üniversitelerin ders notları depoda dağıtılmaz: python download_docs.py ile iner
+docs/**/*.pdf
+# Notların tam metnini içerir: python rag_pipeline.py index ile üretilir
+data/chunks.csv
+# README görsellerinin yazı tipi: gorseller/ciz.py indirir
+gorseller/.font/

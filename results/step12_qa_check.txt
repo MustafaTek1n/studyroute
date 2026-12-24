@@ -1,0 +1,24 @@
+--- Yapı ---
+Soru sayısı: 55
+  deep_learning      11
+  machine_learning   12
+  nlp                10
+  optimization       11
+  search_algorithms  11
+Soru türleri: tanım 19, neden 18, nasıl 12, karşılaştırma 6
+Kaynak PDF sayısı: 12
+
+--- Beklenen parçalar ---
+Geçerli olmayan satır: 0
+
+--- Belirsizlik (evidence başka parçalarda da geçiyor mu?) ---
+  qa14 'The maxima of ℓcorrespond to points where its ﬁrst derivative ℓ′(θ) is zero' -> ayrıca: cs229_notes1_p20_c1
+  qa15 'These algorithms are called generative learning algorithms' -> ayrıca: cs229_notes2_p1_c1
+  qa17 'This assumption is called the Naive Bayes (NB) assumption' -> ayrıca: cs229_notes2_p9_c0
+Evidence'ı başka parçada da geçen soru: 3 (örtüşen parçalardan geliyorsa normal; içerik aynı olduğu için Adım 13'te not edilir)
+
+--- Tekrarlar ---
+Tekrar eden soru: 0 | birden fazla sorunun beklediği parça: yok
+
+--- SONUÇ ---
+Tüm kontroller geçti: 55 soru, 12 PDF, her beklenen parça geçerli.

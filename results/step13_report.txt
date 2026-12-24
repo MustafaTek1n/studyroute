@@ -1,0 +1,128 @@
+########## SINIFLANDIRMA ##########
+--- Bağımsız test seti (Adım 5) ---
+Seçilen model ('tfidf', 'logreg'): Accuracy 0.616, Macro-F1 0.620
+15 kombinasyonun en iyisi: tfidf+mlp Macro-F1 0.621
+
+--- QA sorularında konu yönlendirme (55 soru, eşik 0.65) ---
+Doğru (ilk tahmin): 0.727 | ilk iki içinde: 0.855 | düşük güven oranı: 0.40
+Talimattaki kuralla (düşük güvende ilk iki konu) doğru konu filtrede: 0.836
+Konu bazında doğruluk: deep_learning 0.82, machine_learning 0.67, nlp 0.70, optimization 0.45, search_algorithms 1.00
+Güven: doğru tahminlerde ort 0.77, yanlışlarda ort 0.54
+
+Filtrenin doğru konuyu dışarıda bıraktığı sorular:
+  qa10 [deep_learning -> optimization 0.82] L2 regularization overfitting'i nasıl azaltır?
+  qa12 [machine_learning -> deep_learning 0.55] Büyük training set'lerde stochastic gradient descent neden batch gradient descent'e tercih edilir?
+  qa15 [machine_learning -> deep_learning 0.55] Generative learning algorithm'ler neyi modeller?
+  qa30 [nlp -> deep_learning 0.59] Bigram model bir cümlenin olasılığını nasıl hesaplar?
+  qa32 [nlp -> search_algorithms 0.43] Hierarchical softmax hangi durumda negative sampling'den daha iyidir ve maliyeti nedir?
+  qa36 [optimization -> search_algorithms 0.39] Second order condition'a göre bir fonksiyon ne zaman convex'tir?
+  qa38 [optimization -> deep_learning 0.67] Convex bir fonksiyonun α-sublevel set'i nedir ve neden convex'tir?
+  qa43 [optimization -> machine_learning 0.32] Sonlu bir hypothesis class için sample complexity, hipotez sayısı k'ya nasıl bağlıdır?
+  qa44 [optimization -> machine_learning 0.85] VC dimension nedir?
+
+########## RETRIEVAL ##########
+Retrieval değerlendirmesi: 55 soru, k=5 (20.0 sn)
+Sorgu = sorunun kendisi (Türkçe); embedding: çok dilli multilingual-e5-small
+
+Ayar                                 Ölçüm    Recall@3  Recall@5   MRR@5
+Doğru konu filtresi (doküman 7.1)    strict      0.836     0.891   0.743
+Doğru konu filtresi (doküman 7.1)    lenient     0.836     0.891   0.743
+Filtresiz                            strict      0.836     0.873   0.729
+Filtresiz                            lenient     0.836     0.873   0.729
+Sınıflandırıcının tahmini            strict      0.618     0.655   0.538
+Sınıflandırıcının tahmini            lenient     0.618     0.655   0.538
+Talimattaki kural                    strict      0.691     0.727   0.602
+Talimattaki kural                    lenient     0.691     0.727   0.602
+
+Konu bazında (doğru konu filtresi, katı):
+  deep_learning      n=11  Recall@3 1.00  Recall@5 1.00  MRR@5 0.88
+  machine_learning   n=12  Recall@3 0.58  Recall@5 0.58  MRR@5 0.46
+  nlp                n=10  Recall@3 0.90  Recall@5 0.90  MRR@5 0.85
+  optimization       n=11  Recall@3 0.91  Recall@5 1.00  MRR@5 0.81
+  search_algorithms  n=11  Recall@3 0.82  Recall@5 1.00  MRR@5 0.75
+
+Doğru konu filtresiyle ilk 5'te bulunamayan (6 soru):
+  qa13 beklenen cs229_notes1_p16_c1
+      soru: Classification problemi için logistic regression neden linear regression yerine sigmoid fonksiyonunu kullanır?
+      bulunan: cs229_notes2_p7_c0, cs229_notes1_p17_c0, cs229_notes2_p1_c0, cs229_notes2_p7_c2, cs229_notes1_p19_c1
+  qa14 beklenen cs229_notes1_p20_c2
+      soru: Newton's method bir log-likelihood fonksiyonunu maksimize etmek için nasıl kullanılır?
+      bulunan: cs229_notes1_p21_c0, cs229_notes1_p20_c0, cs229_notes1_p30_c0, cs229_notes1_p13_c0, cs229_notes1_p16_c1
+  qa19 beklenen cs229_notes3_p11_c0
+      soru: SVM'de support vector'ler nelerdir?
+      bulunan: cs229_notes3_p1_c0, cs229_notes3_p10_c1, cs229_notes3_p18_c3, cs229_notes3_p13_c1, cs229_notes3_p18_c1
+  qa22 beklenen cs229_notes7a_p2_c1
+      soru: k-means neden yakınsar?
+      bulunan: cs229_notes7a_p2_c0, cs229_notes7a_p3_c0, cs229_notes3_p16_c1, cs229_notes7a_p1_c0, cs229_notes3_p10_c0
+  qa23 beklenen cs229_notes10_p3_c0
+      soru: PCA'de veri hangi yön üzerine yansıtılır ve bu yön nasıl seçilir?
+      bulunan: cs229_notes10_p6_c2, cs229_notes10_p6_c0, cs229_notes10_p2_c0, cs229_notes10_p1_c0, cs229_notes10_p6_c1
+  qa33 beklenen cs224n_notes_p13_c2
+      soru: Word2vec'te hierarchical softmax için hangi tür ağaç kullanılır ve neden?
+      bulunan: cs224n_notes_p12_c2, cs224n_notes_p12_c1, cs224n_notes_p13_c1, cs224n_notes_p6_c1, cs224n_notes_p11_c1
+
+########## UÇTAN UCA ##########
+
+=== OpenAI GPT (Abacus) (gpt-4.1) - 55 soru ===
+Ortalama puan (hakemlerin ortalaması): 1.81 / 2   (iki hakemden de 2: 39, arada: 15, iki hakemden de 0: 1, puansız: 0)
+  hakem abacus_claude: ort 1.69 (2: 39, 1: 15, 0: 1, n=55)
+  hakem abacus_gpt: ort 1.93 (2: 52, 1: 2, 0: 1, n=55)
+Konu bazında ortalama puan: deep_learning 1.91, machine_learning 1.75, nlp 1.80, optimization 1.64, search_algorithms 1.95
+Soru başına MCP araç çağrısı: ort 2.11 (dağılım: {2: 50, 3: 4, 4: 1})
+Soru başına LLM çağrısı: ort 3.11 | doc_search çağrısı: ort 1.11
+İlk çağrı topic_detect: %100 | doc_search kullanıldı: %100
+topic_detect doğru konu: %73 | ilk aramanın filtresi doğru konuyu içeriyor: %85
+Beklenen parça (esnek) modelin getirdiği parçalar arasında: %82
+Ortalama token: 3469 | ortalama süre: 5.3 sn
+Araç çağrısı dizileri: topic_detect → doc_search: 50; topic_detect → doc_search → doc_search: 4; topic_detect → doc_search → doc_search → doc_search: 1
+Ortalama puanı 1'in altında kalan sorular: qa38
+
+=== Anthropic Claude (Abacus) (claude-sonnet-5-5) - 55 soru ===
+Ortalama puan (hakemlerin ortalaması): 1.91 / 2   (iki hakemden de 2: 50, arada: 4, iki hakemden de 0: 1, puansız: 0)
+  hakem abacus_claude: ort 1.89 (2: 50, 1: 4, 0: 1, n=55)
+  hakem abacus_gpt: ort 1.93 (2: 52, 1: 2, 0: 1, n=55)
+Konu bazında ortalama puan: deep_learning 1.95, machine_learning 1.92, nlp 1.80, optimization 2.00, search_algorithms 1.86
+Soru başına MCP araç çağrısı: ort 2.16 (dağılım: {2: 46, 3: 9})
+Soru başına LLM çağrısı: ort 3.16 | doc_search çağrısı: ort 1.16
+İlk çağrı topic_detect: %100 | doc_search kullanıldı: %100
+topic_detect doğru konu: %73 | ilk aramanın filtresi doğru konuyu içeriyor: %84
+Beklenen parça (esnek) modelin getirdiği parçalar arasında: %87
+Ortalama token: 6145 | ortalama süre: 8.2 sn
+Araç çağrısı dizileri: topic_detect → doc_search: 46; topic_detect → doc_search → doc_search: 9
+Ortalama puanı 1'in altında kalan sorular: qa32
+
+########## YÜKLENEN PDF YOLU ##########
+Yüklenen dosya: docs/deep_learning/backprop.pdf -> file_id ub1db93d5_backprop.pdf
+Soru: Bu dosyada backpropagation için verilen üç adımlı recipe nedir?
+
+=== OpenAI GPT (Abacus) (gpt-4.1) ===
+Araç çağrıları: file_read | 2 LLM çağrısı | 5.02 sn
+  file_read({"file_id": "ub1db93d5_backprop.pdf", "query": "three-step recipe for backpropagation"}) -> {'pages_returned': [1, 2], 'chars': 2882}
+
+Bu dosyada backpropagation için verilen üç adımlı recipe şudur:
+
+1. Çıkış katmanı (output layer) N için:
+   δ[N] = ∇z[N]L(ŷ, y)
+   (Burada, bazı durumlarda bu türev doğrudan hesaplanabilir; diğer durumlarda zincir kuralı uygulanır.)
+
+2. Katman ℓ = N−1, N−2, ..., 1 için:
+   δ[ℓ] = (W[ℓ+1]ᵗ δ[ℓ+1]) ◦ g′(z[ℓ])
+   (Burada ◦, eleman bazında çarpımı gösterir.)
+
+3. Her katman ℓ için ağırlık ve bias gradyanları:
+   ∇W[ℓ]J(W, b) = δ[ℓ] a[ℓ−1]ᵗ
+   ∇b[ℓ]J(W, b) = δ[ℓ]
+
+Bu adımlar, her bir eğitim örneği için gradyanların hesaplanmasını sağlar (ub1db93d5_backprop.pdf, s.2).
+
+=== Anthropic Claude (Abacus) (claude-sonnet-5-5) ===
+Araç çağrıları: file_read | 2 LLM çağrısı | 5.36 sn
+  file_read({"file_id": "ub1db93d5_backprop.pdf", "query": "Bu dosyada backpropagation için verilen üç adımlı recipe nedir?"}) -> {'pages_returned': [1, 2], 'chars': 2882}
+
+Dosyada (s.2), her W[ℓ] ve b[ℓ] için gradient hesaplayan üç adımlı bir "recipe" veriliyor. Burada δ[ℓ] = ∇_{z[ℓ]} L(ŷ, y) olarak tanımlanıyor.
+
+1. **Output layer:** δ[N] = ∇_{z[N]} L(ŷ, y) hesaplanır. g[N] softmax ise bu gradient doğrudan hesaplanabilir. g[N] sigmoid ise chain rule kullanılır: δ[N] = ∇_ŷ L(ŷ, y) ∘ (g[N])′(z[N]).
+2. **Geriye doğru ilerleme:** ℓ = N−1, N−2, …, 1 için δ[ℓ] = (W[ℓ+1]ᵀ δ[ℓ+1]) ∘ g′(z[ℓ]) hesaplanır.
+3. **Gradient'ler:** ∇_{W[ℓ]} J = δ[ℓ] a[ℓ−1]ᵀ ve ∇_{b[ℓ]} J = δ[ℓ] olarak bulunur.
+
+Burada ∘ elementwise çarpımı gösterir. Bu prosedür tek bir training example için geçerlidir (s.2).

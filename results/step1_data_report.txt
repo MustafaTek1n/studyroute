@@ -1,0 +1,43 @@
+Ham dosya: ai_konu_dataset.csv  |  satır: 1000  |  sütunlar: ['metin', 'konu']
+
+--- Temel kontroller ---
+Boş hücre sayısı: 0
+Konu dağılımı:
+  deep_learning      200
+  machine_learning   200
+  nlp                200
+  optimization       200
+  search_algorithms  200
+Soru uzunluğu (kelime): ort=3.44, min=2, max=8
+
+--- Kopya kontrolü ---
+Birebir aynı metne sahip fazladan satır: 18
+Aynı metin ama FARKLI etiket (çakışan soru): 18
+  - CTC loss nedir?  ->  deep_learning, optimization
+  - Class weight nedir?  ->  machine_learning, nlp
+  - Cyclical learning rate nedir?  ->  deep_learning, optimization
+  - Focal loss nedir?  ->  nlp, optimization
+  - Gradient clipping nedir?  ->  deep_learning, optimization
+  - Label smoothing nedir?  ->  deep_learning, optimization
+  - Mean absolute error nedir?  ->  machine_learning, optimization
+  - Mean squared error nedir?  ->  machine_learning, optimization
+  - Mini-batch gradient descent nedir?  ->  deep_learning, optimization
+  - Model interpretability nedir?  ->  deep_learning, machine_learning
+  - Nesterov momentum nedir?  ->  deep_learning, optimization
+  - Neural machine translation nedir?  ->  deep_learning, nlp
+  - Oversampling nedir?  ->  machine_learning, nlp
+  - RMSProp nedir?  ->  deep_learning, optimization
+  - Simulated annealing nedir?  ->  optimization, search_algorithms
+  - Stochastic gradient descent nedir?  ->  deep_learning, optimization
+  - Triplet loss nedir?  ->  deep_learning, optimization
+  - Weight decay nedir?  ->  deep_learning, optimization
+'Açıkla' ekli soru sayısı: 99
+Normalize sonrası farklı soru sayısı: 883
+Farklı kavram (grup) sayısı: 869
+Grup büyüklükleri:
+  1 soruluk grup: 747
+  2 soruluk grup: 113
+  3 soruluk grup: 9
+Birden fazla konuya etiketlenmiş kavram: 30
+
+Kaydedildi: data/ai_topic_dataset.csv  (1000 satır)

@@ -1,0 +1,251 @@
+question,topic,char_sim,char_nn,sbert_sim,sbert_nn
+AlexNet mimarisi nedir?,deep_learning,0.46353028756989867,U-Net mimarisi ne için kullanılır?,0.5738523,U-Net mimarisi ne için kullanılır?
+DenseNet nasıl çalışır?,deep_learning,0.44273637019875983,DFS nasıl çalışır?,0.70706016,EfficientNet nasıl ölçeklenir?
+Leaky ReLU nedir?,deep_learning,0.24561789102213755,ReLU aktivasyon fonksiyonu nedir?,0.6388162,SMOTE nedir?
+GELU aktivasyon fonksiyonu nedir?,deep_learning,0.8993426486942095,ReLU aktivasyon fonksiyonu nedir?,0.77849996,ReLU aktivasyon fonksiyonu nedir?
+Swish aktivasyonu ne işe yarar?,deep_learning,0.4727687941803398,ReLU aktivasyon fonksiyonu nedir?,0.601667,LoRA nasıl çalışır?
+Softmax katmanı ne işe yarar?,deep_learning,0.5729684580673851,Konvolüsyon katmanı ne işe yarar?,0.6701548,Minimax nedir?
+Transposed convolution nedir?,deep_learning,0.4929592889943276,Dilated convolution nedir?,0.8167927,Dilated convolution nedir?
+Squeeze-and-excitation bloğu nedir?,deep_learning,0.12340492545727287,Merge and shrink nedir?,0.62973636,Chaining nedir?
+Faster R-CNN nasıl çalışır?,deep_learning,0.7071831842676486,CNN nasıl çalışır?,0.61508334,CNN nasıl çalışır?
+Mask R-CNN nedir?,deep_learning,0.5078036107558374,3D CNN nedir?,0.61662096,Attention mask nedir?
+Instance segmentation nedir?,deep_learning,0.5070170199697202,Instance normalization nedir?,0.86814034,Semantic segmentation ne demektir?
+Pose estimation nasıl yapılır?,deep_learning,0.3497972095226645,Tokenization nasıl yapılır?,0.81539357,REINFORCE estimator nedir?
+Super-resolution ağları nasıl çalışır?,deep_learning,0.38019450049783854,Coreference resolution nedir?,0.55760044,SuperGLUE nedir?
+StyleGAN nedir?,deep_learning,0.5036488808879579,Style loss nedir?,0.60848397,Style loss nedir?
+CycleGAN nasıl çalışır?,deep_learning,0.4487616329860954,WGAN nasıl çalışır?,0.5869664,DistilBERT nasıl çalışır?
+Conditional GAN nedir?,deep_learning,0.5677331636212186,KKT conditions nedir?,0.7213126,GAN nedir?
+DDPM nedir?,deep_learning,0.05530253829076801,NAS nedir?,0.60745996,RMSE nedir?
+Classifier-free guidance nedir?,deep_learning,0.5147820388357836,Voting classifier nedir?,0.55572206,Instruction tuning nedir?
+Latent diffusion nedir?,deep_learning,0.6998965977200501,Diffusion model nedir?,0.81376874,Diffusion model nedir?
+Swin Transformer nedir?,deep_learning,0.6859012983329269,Vision Transformer nedir?,0.7472683,Vision Transformer nedir?
+DETR modeli nasıl çalışır?,deep_learning,0.720426531136075,T5 modeli nasıl çalışır?,0.7056478,Model serving nedir?
+KV cache nedir?,deep_learning,0.057206364761149854,CatBoost nedir? Açıkla.,0.5089961,SAC nedir?
+Grouped query attention nedir?,deep_learning,0.4590654000763379,Attention mask nedir?,0.543066,Clustering nedir? Açıkla.
+Speculative decoding nedir?,deep_learning,0.24270274266888348,Label encoding nedir?,0.59873444,Scalarization nedir?
+Mamba mimarisi nedir?,deep_learning,0.5020067780266859,VGG mimarisi nasıl çalışır?,0.61184776,BigBird mimarisi nedir?
+Gated linear unit nedir?,deep_learning,0.39874253073272936,Linear attention nedir?,0.59318966,Linear programming nedir?
+Highway network nedir?,deep_learning,0.39183649408456905,Graph neural network nedir?,0.69248724,Siamese network nedir?
+Capsule network nedir?,deep_learning,0.3975386566015602,Graph neural network nedir?,0.8451039,Siamese network nedir?
+Deep belief network nedir?,deep_learning,0.3724980156433749,Graph neural network nedir?,0.5165365,Siamese network nedir?
+Restricted Boltzmann machine nedir?,deep_learning,0.2727569646908894,Neural machine translation nedir?,0.5608257,Finite automaton nedir?
+Hopfield ağı nasıl çalışır?,deep_learning,0.361954376219871,DFS nasıl çalışır?,0.55165696,Grid search nedir?
+Bidirectional LSTM nedir?,deep_learning,0.8379634858566447,Bidirectional A* nedir?,0.69938195,Bidirectional A* nedir?
+Teacher forcing nedir?,deep_learning,0.10138887671458051,Form parsing nedir?,0.6196759,Supervised learning nedir? Açıkla.
+Masked autoencoder nedir?,deep_learning,0.5846139663979459,Autoencoder ne için kullanılır?,0.72565556,Autoencoder ne için kullanılır?
+SimCLR nasıl çalışır?,deep_learning,0.45151355073888155,DFS nasıl çalışır?,0.54537845,DistilBERT nasıl çalışır?
+BYOL nedir?,deep_learning,0.13408732684439778,DAG'da en kısa yol nasıl bulunur?,0.9087455,SMOTE nedir?
+Self-distillation nedir?,deep_learning,0.587459059173287,Knowledge distillation nedir?,0.6407103,Self-training nedir?
+Neural radiance field nedir?,deep_learning,0.3948330185384138,Neural ODE nedir?,0.65546453,Neural ODE nedir?
+Depth estimation nasıl yapılır?,deep_learning,0.3783724176828082,Depth of solution nedir?,0.6647036,REINFORCE estimator nedir?
+Image captioning nasıl çalışır?,deep_learning,0.35649085204704506,DFS nasıl çalışır?,0.48625183,ImageNet neden önemlidir?
+Video frame interpolation nedir?,deep_learning,0.25837004386084655,Video sınıflandırma nasıl yapılır?,0.5545883,Video sınıflandırma nasıl yapılır?
+Speaker diarization nedir?,deep_learning,0.29342022289032393,Scalarization nedir?,0.71232074,Dialogue system nedir?
+Voice cloning nasıl yapılır?,deep_learning,0.43527536627429547,Invoice processing nasıl yapılır?,0.5801673,Ses sınıflandırma nasıl yapılır?
+Tensor parallelism nedir?,deep_learning,0.7253064236225203,Data parallelism nedir?,0.6711061,Model parallelism nedir?
+FSDP nedir?,deep_learning,0.055619986156395795,NAS nedir?,0.6725556,PDB nedir?
+Model compression yöntemleri nelerdir?,deep_learning,0.46746236264889124,Path compression nedir?,0.70527685,Gradient compression nedir?
+TensorRT nedir?,deep_learning,0.07458364356459143,RoBERTa BERT'ten nasıl farklıdır?,0.7028792,Prefix tuning nedir?
+Multimodal model nedir?,deep_learning,0.40312039289344803,Multilingual model nedir?,0.7052552,Multilingual model nedir?
+Residual block nasıl çalışır?,deep_learning,0.354067814795595,DFS nasıl çalışır?,0.5038124,Stacking nedir?
+Deformable convolution nedir?,deep_learning,0.47158970088301416,Dilated convolution nedir?,0.8297788,Dilated convolution nedir?
+Ridge regression nedir?,machine_learning,0.7569103376112087,Regression nedir?,0.73181796,Regression nedir?
+Lasso regression nedir?,machine_learning,0.7379743287310394,Regression nedir?,0.7394159,Regression nedir?
+Elastic net nedir?,machine_learning,0.27441177680921064,Loss of plasticity nedir?,0.573264,GloVe nedir?
+Polynomial regression nedir?,machine_learning,0.5987911903758464,Regression nedir?,0.86450994,Regression nedir?
+Decision stump nedir?,machine_learning,0.4349655528264122,Precision nedir?,0.6298654,Decision tree nasıl oluşturulur?
+Extra trees nedir?,machine_learning,0.3226420473716209,B-tree nedir?,0.71427953,Suffix tree nedir?
+CART algoritması nedir?,machine_learning,0.7176534746075984,EM algoritması nedir?,0.8041736,Arama algoritması nedir?
+ID3 algoritması nasıl çalışır?,machine_learning,0.7527552799474839,BPE algoritması nasıl çalışır?,0.65725243,AC-3 algoritması nedir?
+Mean shift clustering nedir?,machine_learning,0.6914006744911113,Clustering nedir? Açıkla.,0.6923943,Hierarchical clustering nedir?
+Spectral clustering nedir?,machine_learning,0.7128655677185927,Clustering nedir? Açıkla.,0.82811093,Hierarchical clustering nedir?
+Affinity propagation nedir?,machine_learning,0.1331185644839174,Finite automaton nedir?,0.5783265,Entity linking nedir?
+OPTICS algoritması nedir?,machine_learning,0.6211883312779869,EM algoritması nedir?,0.949486,Arama algoritması nedir?
+Davies-Bouldin index nedir?,machine_learning,0.2963147338425968,Inverted index nedir?,0.6194924,LlamaIndex nedir?
+Calinski-Harabasz skoru nedir?,machine_learning,0.3948467222566012,F1 skoru nedir?,0.6839055,ROUGE skoru nedir?
+Kernel PCA nedir?,machine_learning,0.6698971592270571,RBF kernel nedir? Açıkla.,0.83671474,PCA nedir?
+Factor analysis nedir?,machine_learning,0.48205207192743854,Sentiment analysis nasıl yapılır?,0.60448235,Branching factor nedir?
+Collaborative filtering nedir?,machine_learning,0.4187436729784041,Quality filtering nedir?,0.6550528,Quality filtering nedir?
+Content-based filtering nedir?,machine_learning,0.4769242903358163,Quality filtering nedir?,0.67728096,Quality filtering nedir?
+Cold start problemi nedir?,machine_learning,0.38226397925492944,Coin change problemi nedir?,0.49097642,Early stopping nedir?
+Specificity nedir?,machine_learning,0.28735298811985466,Special token nedir?,0.6742507,Prefix tuning nedir?
+Matthews correlation coefficient nedir?,machine_learning,0.47857504158675,Correlation matrix nedir?,0.74422526,Correlation matrix nedir?
+Cohen's kappa nedir?,machine_learning,0.04961221145213215,Reading comprehension nedir?,0.5447593,Boyer-Moore nedir?
+Balanced accuracy nedir?,machine_learning,0.7131921263497004,Accuracy nedir?,0.8517176,Accuracy nedir?
+Lift chart nedir?,machine_learning,0.18920994543324707,BART nedir?,0.49667388,Hill climbing nedir?
+Calibration curve nedir?,machine_learning,0.49921614116687646,PR curve nedir?,0.579188,ROC curve nedir?
+Brier score nedir?,machine_learning,0.5709342242623079,F1 score nedir?,0.7352295,ROUGE skoru nedir?
+Quantile regression nedir?,machine_learning,0.6629273837494689,Regression nedir?,0.7709622,Regression nedir?
+Time series forecasting nasıl yapılır?,machine_learning,0.3422176042593868,A/B testing ML'de nasıl yapılır?,0.5571716,Online prediction nedir?
+ARIMA modeli nedir?,machine_learning,0.46058329402201015,Dil modeli nedir?,0.648453,ISTA nedir?
+Seasonality nedir?,machine_learning,0.3180989654609155,Duality nedir?,0.42751187,Metin normalizasyon nedir?
+Feature engineering nedir?,machine_learning,0.4831036818077721,Feature map nedir?,0.7431443,Feature extraction nedir?
+Binning nedir?,machine_learning,0.2531352067096338,SAT planning nedir?,0.87453306,STRIPS nedir?
+Frequency encoding nedir?,machine_learning,0.5005655913320479,Label encoding nedir?,0.7762908,Term frequency nasıl hesaplanır?
+Hashing trick nedir?,machine_learning,0.49251598407084335,Perfect hashing nedir?,0.6741663,Perfect hashing nedir?
+Polynomial features ne işe yarar?,machine_learning,0.3437895261695314,CLS token ne işe yarar?,0.5577085,SHAP değerleri nedir?
+Bootstrap sampling nedir?,machine_learning,0.387388223821067,Importance sampling nedir?,0.6177231,Thompson sampling nedir?
+Out-of-bag error nedir?,machine_learning,0.37988234353744255,Mean squared error nedir?,0.42819038,Bagging nedir?
+Isotonic regression nedir?,machine_learning,0.6213406793010434,Regression nedir?,0.7477354,Regression nedir?
+Dummy classifier ne işe yarar?,machine_learning,0.5070339405381182,Voting classifier nedir?,0.5590137,Classification nedir? Açıkla.
+Time series cross-validation nasıl yapılır?,machine_learning,0.6627069335759285,Cross-validation nedir?,0.6121149,Cross-validation nedir?
+Learning curve nedir?,machine_learning,0.6717431949665871,PR curve nedir?,0.6880362,Learning rate nedir? Açıkla.
+Validation curve nedir?,machine_learning,0.6363578745616527,Cross-validation nedir?,0.6741289,PR curve nedir?
+Feature importance nasıl yorumlanır?,machine_learning,0.43027188056841625,Confusion matrix NLP'de nasıl yorumlanır?,0.7688416,Feature selection nedir?
+Kubeflow nedir?,machine_learning,0.27751578650266895,MLflow nedir?,0.88353944,SMOTE nedir?
+Airflow ML pipeline'da nasıl kullanılır?,machine_learning,0.5806489285701018,ML pipeline nedir?,0.7631862,ML pipeline nedir?
+Model card nedir?,machine_learning,0.4653817389071827,Reward model nedir?,0.6024336,Model serving nedir?
+Data versioning nedir?,machine_learning,0.7852752706247587,Model versioning nedir?,0.72821355,Model versioning nedir?
+Anomaly detection nedir?,machine_learning,0.46978573167005305,Event detection nedir?,0.72544265,Event detection nedir?
+Bayesian network nedir?,machine_learning,0.6100921109467413,Bayesian optimization nedir?,0.95823085,Siamese network nedir?
+K-medoids nedir?,machine_learning,0.09460462140807577,K-FAC nedir?,0.6128298,K-FAC nedir?
+Word sense disambiguation nedir?,nlp,0.24873139840897976,Stop word nedir?,0.57752603,Textual entailment nedir?
+Sentence segmentation nasıl yapılır?,nlp,0.407813219596989,Semantic segmentation ne demektir?,0.79847497,Semantic segmentation ne demektir?
+Morphological analysis nedir?,nlp,0.5490631462626633,Morphologically rich language nedir?,0.54474425,SHAP nedir?
+Zemberek nedir?,nlp,0.17398727147232046,mBERT nedir?,0.8168093,SMOTE nedir?
+Sarcasm detection nedir?,nlp,0.44596887868470914,Event detection nedir?,0.5400244,Paraphrase detection nedir?
+Emotion detection nasıl yapılır?,nlp,0.5834291478190229,Language detection nasıl yapılır?,0.6723988,Sentiment analysis nasıl yapılır?
+Hate speech detection nedir?,nlp,0.43689360730678495,Event detection nedir?,0.60437787,Speech recognition için hangi modeller kullanılır?
+Fake news detection nasıl yapılır?,nlp,0.5432995089580236,Language detection nasıl yapılır?,0.46895742,Informed search nedir? Açıkla.
+Spam filtreleme nasıl yapılır?,nlp,0.2874997537925566,Fine-tuning nasıl yapılır?,0.6713023,Filter method nedir?
+Rasa framework nedir?,nlp,0.1578972840604638,Siamese network nedir?,0.58673686,Clustering nedir?
+Text-to-SQL nedir?,nlp,0.37561479998431496,Text-to-speech nasıl yapılır?,0.49995136,WebText dataset nedir?
+Query understanding nedir?,nlp,0.325037786144372,Undersampling nedir?,0.6090858,Query expansion nedir?
+Autocomplete nasıl çalışır?,nlp,0.4784629147692125,A* complete midir?,0.77135336,Autoencoder ne için kullanılır?
+Transliteration nedir?,nlp,0.3447939692473384,Back translation nedir?,0.6118487,Subword tokenization nedir?
+Readability score nedir?,nlp,0.42755210573942015,F1 score nedir?,0.5952024,Accuracy nedir?
+Plagiarism detection nasıl yapılır?,nlp,0.48852734534914855,Language detection nasıl yapılır?,0.5550715,Paraphrase detection nedir?
+MinHash nedir?,nlp,0.25710642875879847,Hash table arama nedir?,0.732637,Langchain nedir?
+SimHash nedir?,nlp,0.2522899358203036,Hash table arama nedir?,0.7477069,Langchain nedir?
+METEOR metriği nedir?,nlp,0.16575950504983544,Model evaluation metrikleri nelerdir?,0.5210053,Model evaluation metrikleri nelerdir?
+chrF metriği nedir?,nlp,0.15267646462484935,Model evaluation metrikleri nelerdir?,0.58871716,BLEU skoru nasıl hesaplanır?
+Cloze task nedir?,nlp,0.27815336978828353,Task-agnostic optimization nedir?,0.7274302,CLS token ne işe yarar?
+Masked language modeling nedir?,nlp,0.4648738662554683,Language model perplexity nedir?,0.74202216,Dil modeli nedir?
+Next sentence prediction nedir?,nlp,0.5623390994278431,Batch prediction nedir?,0.6229162,Online prediction nedir?
+Morpheme segmentation nedir?,nlp,0.40995663876959504,Semantic segmentation ne demektir?,0.69185895,Semantic segmentation ne demektir?
+Gazetteer nedir?,nlp,0.09646915565170126,Silhouette score nedir?,0.5686592,PEFT kütüphanesi nedir?
+CRF ile sequence labeling nasıl yapılır?,nlp,0.6105026946508004,Data labeling nasıl yapılır?,0.6046422,Data labeling nasıl yapılır?
+BIO tagging nedir?,nlp,0.6824851585860974,POS tagging nedir?,0.54466724,Pseudo labeling nedir?
+Shallow parsing nedir?,nlp,0.5026319700256967,Form parsing nedir?,0.64751434,Gradient clipping nedir?
+Universal Dependencies nedir?,nlp,0.42443143700478375,Dependency parsing nedir?,0.68928874,Dependency parsing nedir?
+Treebank nedir?,nlp,0.31212961943950657,B-tree nedir?,0.7224853,Suffix tree nedir?
+WordNet nedir?,nlp,0.27860187922267765,Stop word nedir?,0.572018,Word2Vec nasıl eğitilir?
+Collocation nedir?,nlp,0.22606015100808985,Hash collision nedir?,0.63657415,Deasciification nedir?
+Corpus nedir?,nlp,0.0975450593133893,Correlation matrix nedir?,0.589833,Doküman anlama nedir?
+Discourse analysis nedir?,nlp,0.3959892087232805,Sentiment analysis nasıl yapılır?,0.6860262,Dialogue system nedir?
+Argument mining nedir?,nlp,0.1987428348685402,Document clustering nedir?,0.53361666,Gradient conflict nedir?
+Stance detection nedir?,nlp,0.5546879375335948,Event detection nedir?,0.7152164,Prompt tuning nedir?
+Claim verification nedir?,nlp,0.4520442316703745,Classification nedir? Açıkla.,0.5239357,Cross-validation nedir?
+Headline generation nedir?,nlp,0.3825307149198215,Generative QA nasıl çalışır?,0.5249129,20 Newsgroups dataset nedir?
+Data-to-text generation nedir?,nlp,0.4795810488682049,Text generation nasıl değerlendirilir?,0.67162055,Datasets kütüphanesi nasıl kullanılır?
+Simultaneous translation nedir?,nlp,0.45671038979000683,Back translation nedir?,0.7294402,Back translation nedir?
+Translation memory nedir?,nlp,0.5735139754960151,Back translation nedir?,0.69172263,Machine translation nasıl çalışır?
+Sentence alignment nasıl yapılır?,nlp,0.3495400261056814,Sentence transformer nedir?,0.63564986,SentencePiece nedir?
+Prompt injection nedir?,nlp,0.5682337516091778,Noise injection nedir?,0.6632339,Noise injection nedir?
+Profanity filtering nasıl yapılır?,nlp,0.44378155277225084,Quality filtering nedir?,0.5797476,Quality filtering nedir?
+Text anonymization nedir?,nlp,0.33394430439655065,Text summarization nedir?,0.5880313,WordPiece tokenization nedir?
+PII tespiti nasıl yapılır?,nlp,0.588713257853276,Z-score ile outlier tespiti nasıl yapılır?,0.59278786,Veri kayması nasıl tespit edilir?
+Resume parsing nedir?,nlp,0.5258171089315203,Form parsing nedir?,0.8361864,Chaining nedir?
+Legal NLP nedir?,nlp,0.22175569165136214,NLP pipeline nedir?,0.6721614,NLTK nedir?
+Clinical NLP nedir?,nlp,0.20849759897988235,NLP pipeline nedir?,0.625206,Semi-supervised NLP nedir?
+Sentiment lexicon nedir?,nlp,0.44287304625449114,IMDb sentiment dataset nedir?,0.6563809,Sentiment analysis nasıl yapılır?
+AdamW nedir?,optimization,0.25090293589552215,Adam optimizer nasıl çalışır?,0.5836307,GAT nedir?
+AMSGrad nedir?,optimization,0.24535752685624065,AdaGrad nedir?,0.81073964,GAT nedir?
+Adafactor nedir?,optimization,0.34749130382413945,Branching factor nedir?,0.66530156,Nadam nedir?
+RAdam nedir?,optimization,0.46318156303621916,Nadam nedir? Açıkla.,0.82386696,SMOTE nedir?
+Lookahead optimizer nedir?,optimization,0.43517922123053204,Lion optimizer nedir?,0.59501,Lion optimizer nedir?
+Polyak averaging nedir?,optimization,0.51215229069464,Federated averaging nedir?,0.6691515,Federated averaging nedir?
+Stochastic weight averaging nedir?,optimization,0.5279525619520753,Stochastic game nedir?,0.630091,Federated averaging nedir?
+ReduceLROnPlateau nasıl çalışır?,optimization,0.4423096823717445,Plateau nedir?,0.67210007,DistilBERT nasıl çalışır?
+Line search nedir?,optimization,0.5463126265954578,Tree search nedir?,0.6154655,Tree search nedir?
+Armijo koşulu nedir?,optimization,0.08083929696407219,Multi-armed bandit nedir?,0.57354224,AdaBoost nasıl çalışır? Açıkla.
+Trust region method nedir?,optimization,0.36302402341745876,Filter method nedir?,0.42311245,Differential privacy nedir?
+Conjugate gradient nedir?,optimization,0.3901888708144876,Gradient descent nedir? Açıkla.,0.7158207,Proximal gradient nedir?
+Coordinate descent nedir?,optimization,0.4195782498153024,Gradient descent nedir? Açıkla.,0.77363133,Gradient descent nedir?
+Subgradient method nedir?,optimization,0.37977018583966116,Filter method nedir?,0.63581705,Embedded method nedir?
+Barrier method nedir?,optimization,0.4156465018978673,Filter method nedir?,0.6601918,Embedded method nedir?
+Interior point method nedir?,optimization,0.360405662550264,Filter method nedir?,0.51437145,Embedded method nedir?
+Quadratic programming nedir?,optimization,0.5623547488268617,Linear programming nedir?,0.6217017,Linear programming nedir?
+Augmented Lagrangian nedir?,optimization,0.38940880384467336,Retrieval augmented generation nedir?,0.73067886,Lagrange multiplier nedir?
+Penalty method nedir?,optimization,0.6577858011308158,Gradient penalty nedir?,0.78358614,Gradient penalty nedir?
+Strong convexity nedir?,optimization,0.34062524979490355,Convex hull nedir?,0.5831002,Proximal gradient nedir?
+Convergence rate nedir?,optimization,0.5127029359595174,KL divergence nedir?,0.5241651,Learning rate schedular nedir?
+Gauss-Newton yöntemi nedir?,optimization,0.4475047262620472,Newton method nedir?,0.80811346,Quasi-Newton method nedir?
+Levenberg-Marquardt nedir?,optimization,0.1390091518919362,Levenshtein mesafesi nasıl hesaplanır?,0.51833314,Wasserstein barycenter nedir?
+Nelder-Mead yöntemi nedir?,optimization,0.3042927997865483,IQR yöntemi ile outlier tespiti nasıl yapılır?,0.57258093,DistilBERT nasıl çalışır?
+Differential evolution nedir?,optimization,0.6224029479970361,Differential privacy nedir?,0.5846648,Natural gradient nedir?
+Ant colony optimization nedir?,optimization,0.4655539647073624,ZeRO optimization nedir?,0.62516963,Evolutionary optimization nedir?
+Successive halving nedir?,optimization,0.3850822239016823,Successor function nedir?,0.6014472,Lowercasing neden yapılır?
+Population based training nedir?,optimization,0.410377260669327,Self-training nedir?,0.5870433,Supervised learning nedir?
+Tree-structured Parzen estimator nedir?,optimization,0.37471336216511597,Score function estimator nedir?,0.6565454,Minimum spanning tree nedir?
+Expected improvement nedir?,optimization,0.3208418489348316,Expectimax nedir?,0.49516055,REINFORCE estimator nedir?
+Acquisition function nedir?,optimization,0.5241516429736378,Loss function nedir?,0.57874155,Feature extraction nedir?
+Sharpness-aware minimization nedir?,optimization,0.4471330478229626,JSD minimization nedir?,0.6548139,Sharp minimum nedir?
+Large batch training nedir?,optimization,0.46876288371590236,Self-training nedir?,0.6814259,Mixup training nedir?
+Linear scaling rule nedir?,optimization,0.48859119616696034,Scaling law nedir?,0.7431294,Robust scaling nedir?
+Wolfe koşulları nedir?,optimization,0.3515021919682636,Frank-Wolfe algoritması nedir?,0.48097664,Frank-Wolfe algoritması nedir?
+Natural evolution strategies nedir?,optimization,0.38790306275716513,Natural gradient nedir?,0.7445288,Evolutionary optimization nedir?
+Bilevel optimization nedir?,optimization,0.47853987805929354,ZeRO optimization nedir?,0.8458584,Bayesian optimization nedir?
+Robust optimization nedir?,optimization,0.5747485614396012,Robust scaling nedir?,0.88877904,Bayesian optimization nedir?
+Dual decomposition nedir?,optimization,0.25952672797991755,Rotary positional embedding nedir?,0.64164,Duality nedir?
+Semidefinite programming nedir?,optimization,0.5111659251446542,Linear programming nedir?,0.5912026,Linear programming nedir?
+Conic optimization nedir?,optimization,0.564837697958533,ZeRO optimization nedir?,0.733815,Bayesian optimization nedir?
+SGDR nedir?,optimization,0.1612029382473978,Synchronous SGD nedir?,0.574958,SVM nedir?
+Margin ranking loss nedir?,optimization,0.4709431493494131,Soft margin SVM nedir?,0.7264041,Focal loss nedir?
+Tversky loss nedir?,optimization,0.3084926855794511,GAN loss nedir?,0.77343845,Dice loss nedir?
+Hypergradient descent nedir?,optimization,0.7080030079077745,Gradient descent nedir? Açıkla.,0.6777351,Gradient descent nedir?
+Learned optimizer nedir?,optimization,0.5561649433669926,Lion optimizer nedir?,0.72942424,Continual learning optimizasyonu nedir?
+Loss spike nedir?,optimization,0.3602245137254144,GAN loss nedir?,0.7419972,GAN loss nedir?
+Durdurma kriteri optimizasyonda nasıl seçilir?,optimization,0.3488574512143715,K değeri nasıl seçilir? Açıkla.,0.7532017,Constraint optimization nedir?
+Gradient staleness nedir?,optimization,0.39685524490804314,Gradient descent nedir? Açıkla.,0.5374601,Gradient accumulation nedir?
+Local SGD nasıl çalışır?,optimization,0.47845390166478247,DFS nasıl çalışır?,0.7026882,Synchronous SGD nedir?
+Depth-limited search nedir?,search_algorithms,0.3583166684963259,Depth of solution nedir?,0.663422,Uninformed search nedir?
+Jump point search nedir?,search_algorithms,0.36949320478050673,Tree search nedir?,0.52732635,GLUE benchmark nedir?
+Weighted A* nedir?,search_algorithms,0.4679255013450655,Class weight nedir?,0.65762675,Weights & Biases nedir?
+D* Lite algoritması nedir?,search_algorithms,0.7028047556233689,EM algoritması nedir?,0.68425965,Arama algoritması nedir?
+Theta* nedir?,search_algorithms,0.20902907550304195,Synthetic data nedir?,0.7611495,MAPE nedir?
+Anytime search nedir?,search_algorithms,0.37404490250027417,Tree search nedir?,0.7355654,Informed search nedir? Açıkla.
+Fringe search nedir?,search_algorithms,0.41368372901699446,Tree search nedir?,0.6849966,Hybrid search nedir?
+Transposition table nedir?,search_algorithms,0.34681222800203654,Optimal transport nedir?,0.593386,Tabulation nedir?
+Killer move heuristic nedir?,search_algorithms,0.5015373332642872,Max heuristic nedir?,0.6067436,Additive heuristic nedir?
+Move ordering nedir?,search_algorithms,0.45793373869267967,Variable ordering heuristic nedir?,0.64424944,Partial order planning nedir?
+Horizon effect nedir?,search_algorithms,0.17660616665836376,Perfect hashing nedir?,0.533332,Exploding gradient nasıl önlenir?
+Zobrist hashing nedir?,search_algorithms,0.41735036859494956,Perfect hashing nedir?,0.6878425,Perfect hashing nedir?
+Retrograde analysis nedir?,search_algorithms,0.40687410120569945,Sentiment analysis nasıl yapılır?,0.52226114,REINFORCE estimator nedir?
+Sokoban arama problemi nedir?,search_algorithms,0.33485052767158247,Coin change problemi nedir?,0.5150937,AlphaGo'da arama nasıl kullanıldı?
+8-puzzle problemi nasıl çözülür?,search_algorithms,0.2838585862572946,Coin change problemi nedir?,0.5079829,Knapsack problemi nedir?
+N-queens problemi nedir?,search_algorithms,0.3888524937423491,Coin change problemi nedir?,0.6162001,N-gram nedir? Açıkla.
+Sudoku CSP olarak nasıl çözülür?,search_algorithms,0.24383376272173102,Dropout regularization olarak nasıl çalışır?,0.41064906,KMP algoritması nedir?
+Map coloring problemi nedir?,search_algorithms,0.37064825476687124,Coin change problemi nedir?,0.44181237,Feature map nedir?
+Constraint propagation nedir?,search_algorithms,0.5792821761962945,Constraint optimization nedir?,0.5828919,Constraint optimization nedir?
+Conflict-directed backjumping nedir?,search_algorithms,0.44033553236151207,Gradient conflict nedir?,0.64217395,Gradient conflict nedir?
+Dancing links nedir?,search_algorithms,0.20793906446037658,Entity linking nedir?,0.42115963,FISTA nedir?
+Ternary search nedir?,search_algorithms,0.521729992530395,Binary search nedir?,0.70964,Tabu search nedir?
+Interpolation search nedir?,search_algorithms,0.3294733383860271,Tree search nedir?,0.59987307,Adversarial search nedir?
+Exponential search nedir?,search_algorithms,0.32072659509183626,Tree search nedir?,0.831362,Adversarial search nedir?
+Skip list nedir?,search_algorithms,0.3141117175539091,CBOW ve Skip-gram arasındaki fark nedir?,0.52357435,Dropout nedir ve neden kullanılır?
+Binary heap nedir?,search_algorithms,0.6310784696026404,Binary search nedir?,0.675405,SHAP nedir?
+Priority queue arama algoritmalarında nasıl kullanılır?,search_algorithms,0.4160526273343613,Arama algoritması nedir?,0.5913553,A* arama algoritması nasıl çalışır? Açıkla.
+Fibonacci heap nedir?,search_algorithms,0.07962927270600835,Multi-head attention nedir?,0.5013509,SAC nedir?
+Aho-Corasick algoritması nedir?,search_algorithms,0.5185728237863161,EM algoritması nedir?,0.74193025,Arama algoritması nedir?
+Z algoritması nedir?,search_algorithms,0.8773063350263042,EM algoritması nedir?,0.697041,Kosaraju algoritması nedir?
+Edmonds-Karp algoritması nedir?,search_algorithms,0.5177613216444313,EM algoritması nedir?,0.7670031,Kruskal algoritması nedir?
+Ford-Fulkerson yöntemi nedir?,search_algorithms,0.25994784653318304,IQR yöntemi ile outlier tespiti nasıl yapılır?,0.68654907,Bellman-Ford nedir?
+Maximum flow problemi nedir?,search_algorithms,0.7801922967719133,Local maximum problemi nedir?,0.59553194,Local maximum problemi nedir? Açıkla.
+Bipartite matching nedir?,search_algorithms,0.4809642933273016,String matching nedir?,0.68686974,Bi-encoder nedir?
+Hungarian algoritması nedir?,search_algorithms,0.5449289788098383,EM algoritması nedir?,0.74815106,Kosaraju algoritması nedir?
+Lowest common ancestor nedir?,search_algorithms,0.3600379180533836,Common Crawl nedir?,0.65189874,Longest common subsequence nedir?
+Segment tree nedir?,search_algorithms,0.5104340546182288,B-tree nedir?,0.7974111,Suffix tree nedir?
+Fenwick tree nedir?,search_algorithms,0.4186050028073258,B-tree nedir?,0.7364477,Suffix tree nedir?
+Interval tree nedir?,search_algorithms,0.4297056275085863,B-tree nedir?,0.6286248,AVL tree nedir?
+Contraction hierarchies nedir?,search_algorithms,0.44700634804811495,Hierarchical planning nedir?,0.5495718,Proximal gradient nedir?
+Goal regression nedir?,search_algorithms,0.7842259622995404,Regression nedir?,0.7141051,Regression nedir?
+Means-ends analysis nedir?,search_algorithms,0.42583455425367256,Sentiment analysis nasıl yapılır?,0.56370664,Model interpretability nedir?
+Sussman anomaly nedir?,search_algorithms,0.21875685051752913,One-class SVM anomali tespiti için nasıl kullanılır?,0.50108624,Gini impurity nedir? Açıkla.
+Blocks world problemi nedir?,search_algorithms,0.3411941410974575,Local maximum problemi nedir?,0.44215068,Knapsack problemi nedir?
+Situation calculus nedir?,search_algorithms,0.18223468705229715,Punctuation removal nedir?,0.46224117,Classical planning nedir?
+Fast Downward planner nedir?,search_algorithms,0.48996201456707134,FF planner nedir?,0.674049,LAMA planner nedir?
+Progressive widening nedir?,search_algorithms,0.5065258113478294,Progressive neural networks nedir?,0.5924587,Merge and shrink nedir?
+Rapidly-exploring random tree nedir?,search_algorithms,0.39606130589895305,Random search nedir?,0.7594619,Random forest nedir?
+Probabilistic roadmap nedir?,search_algorithms,0.14482682916630127,Max heuristic nedir?,0.5045929,Euclidean distance heuristic nedir? Açıkla.
+Exhaustive search nedir?,search_algorithms,0.3250100514916181,Tree search nedir?,0.8008797,Adversarial search nedir?

@@ -1,0 +1,20 @@
+--- Bağımsız test seti (Adım 5) ---
+Seçilen model ('tfidf', 'logreg'): Accuracy 0.616, Macro-F1 0.620
+15 kombinasyonun en iyisi: tfidf+mlp Macro-F1 0.621
+
+--- QA sorularında konu yönlendirme (55 soru, eşik 0.65) ---
+Doğru (ilk tahmin): 0.727 | ilk iki içinde: 0.855 | düşük güven oranı: 0.40
+Talimattaki kuralla (düşük güvende ilk iki konu) doğru konu filtrede: 0.836
+Konu bazında doğruluk: deep_learning 0.82, machine_learning 0.67, nlp 0.70, optimization 0.45, search_algorithms 1.00
+Güven: doğru tahminlerde ort 0.77, yanlışlarda ort 0.54
+
+Filtrenin doğru konuyu dışarıda bıraktığı sorular:
+  qa10 [deep_learning -> optimization 0.82] L2 regularization overfitting'i nasıl azaltır?
+  qa12 [machine_learning -> deep_learning 0.55] Büyük training set'lerde stochastic gradient descent neden batch gradient descent'e tercih edilir?
+  qa15 [machine_learning -> deep_learning 0.55] Generative learning algorithm'ler neyi modeller?
+  qa30 [nlp -> deep_learning 0.59] Bigram model bir cümlenin olasılığını nasıl hesaplar?
+  qa32 [nlp -> search_algorithms 0.43] Hierarchical softmax hangi durumda negative sampling'den daha iyidir ve maliyeti nedir?
+  qa36 [optimization -> search_algorithms 0.39] Second order condition'a göre bir fonksiyon ne zaman convex'tir?
+  qa38 [optimization -> deep_learning 0.67] Convex bir fonksiyonun α-sublevel set'i nedir ve neden convex'tir?
+  qa43 [optimization -> machine_learning 0.32] Sonlu bir hypothesis class için sample complexity, hipotez sayısı k'ya nasıl bağlıdır?
+  qa44 [optimization -> machine_learning 0.85] VC dimension nedir?

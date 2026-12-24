@@ -1,0 +1,53 @@
+--- Yapı ---
+Sütunlar: ['question', 'topic']
+  deep_learning      50
+  machine_learning   50
+  nlp                50
+  optimization       50
+  search_algorithms  50
+Toplam: 250
+
+--- Test seti içinde kopya ---
+Aynı soru: 0 | aynı kavram: 0
+
+--- Eğitim verisiyle çakışma ---
+Birebir aynı: 0 | normalize sonrası aynı: 0 | aynı kavram: 0
+
+--- En benzer eğitim sorusu (yakın paraphrase kontrolü) ---
+Karakter benzerliği : ort 0.42 | en yüksek 0.90
+SBERT benzerliği    : ort 0.65 | en yüksek 0.96
+Eşiği aşan (karakter >= 0.8 veya SBERT >= 0.9): 6
+  [deep_learning] GELU aktivasyon fonksiyonu nedir?
+      karakter 0.90 -> ReLU aktivasyon fonksiyonu nedir?
+      SBERT    0.78 -> ReLU aktivasyon fonksiyonu nedir?
+  [deep_learning] Bidirectional LSTM nedir?
+      karakter 0.84 -> Bidirectional A* nedir?
+      SBERT    0.70 -> Bidirectional A* nedir?
+  [deep_learning] BYOL nedir?
+      karakter 0.13 -> DAG'da en kısa yol nasıl bulunur?
+      SBERT    0.91 -> SMOTE nedir?
+  [machine_learning] OPTICS algoritması nedir?
+      karakter 0.62 -> EM algoritması nedir?
+      SBERT    0.95 -> Arama algoritması nedir?
+  [machine_learning] Bayesian network nedir?
+      karakter 0.61 -> Bayesian optimization nedir?
+      SBERT    0.96 -> Siamese network nedir?
+  [search_algorithms] Z algoritması nedir?
+      karakter 0.88 -> EM algoritması nedir?
+      SBERT    0.70 -> Kosaraju algoritması nedir?
+
+En benzer 10 çift (SBERT):
+  0.96  Bayesian network nedir?  <->  Siamese network nedir?
+  0.95  OPTICS algoritması nedir?  <->  Arama algoritması nedir?
+  0.91  BYOL nedir?  <->  SMOTE nedir?
+  0.89  Robust optimization nedir?  <->  Bayesian optimization nedir?
+  0.88  Kubeflow nedir?  <->  SMOTE nedir?
+  0.87  Binning nedir?  <->  STRIPS nedir?
+  0.87  Instance segmentation nedir?  <->  Semantic segmentation ne demektir?
+  0.86  Polynomial regression nedir?  <->  Regression nedir?
+  0.85  Balanced accuracy nedir?  <->  Accuracy nedir?
+  0.85  Bilevel optimization nedir?  <->  Bayesian optimization nedir?
+
+--- SONUÇ ---
+Zorunlu kontrollerin hepsi geçti.
+6 soru eşiği aştı: yukarıdaki listeyi elle inceleyin (aynı kavram mı, yoksa sadece kalıp benzerliği mi?).

@@ -1,0 +1,84 @@
+Eğitim: 1000 soru (tamamı) | Test: 250 soru
+Seçilen model (Adım 3'te belirlendi): TF-IDF + Logistic Regression
+
+TF-IDF         Logistic Regression  Test Acc 0.616  Test Macro-F1 0.620  (CV 0.578)
+TF-IDF         SVM                  Test Acc 0.584  Test Macro-F1 0.589  (CV 0.572)
+TF-IDF         Random Forest        Test Acc 0.528  Test Macro-F1 0.538  (CV 0.520)
+TF-IDF         k-NN                 Test Acc 0.556  Test Macro-F1 0.556  (CV 0.543)
+TF-IDF         MLP                  Test Acc 0.616  Test Macro-F1 0.621  (CV 0.587)
+Word2Vec       Logistic Regression  Test Acc 0.476  Test Macro-F1 0.490  (CV 0.453)
+Word2Vec       SVM                  Test Acc 0.432  Test Macro-F1 0.445  (CV 0.464)
+Word2Vec       Random Forest        Test Acc 0.532  Test Macro-F1 0.529  (CV 0.485)
+Word2Vec       k-NN                 Test Acc 0.488  Test Macro-F1 0.498  (CV 0.492)
+Word2Vec       MLP                  Test Acc 0.536  Test Macro-F1 0.534  (CV 0.471)
+Sentence-BERT  Logistic Regression  Test Acc 0.484  Test Macro-F1 0.483  (CV 0.477)
+Sentence-BERT  SVM                  Test Acc 0.552  Test Macro-F1 0.552  (CV 0.523)
+Sentence-BERT  Random Forest        Test Acc 0.572  Test Macro-F1 0.568  (CV 0.494)
+Sentence-BERT  k-NN                 Test Acc 0.548  Test Macro-F1 0.553  (CV 0.485)
+Sentence-BERT  MLP                  Test Acc 0.552  Test Macro-F1 0.549  (CV 0.510)
+
+=== TEST - Macro-F1 ===
+representation       TF-IDF  Word2Vec  Sentence-BERT
+model                                               
+Logistic Regression   0.620     0.490          0.483
+SVM                   0.589     0.445          0.552
+Random Forest         0.538     0.529          0.568
+k-NN                  0.556     0.498          0.553
+MLP                   0.621     0.534          0.549
+
+=== TEST - Accuracy ===
+representation       TF-IDF  Word2Vec  Sentence-BERT
+model                                               
+Logistic Regression   0.616     0.476          0.484
+SVM                   0.584     0.432          0.552
+Random Forest         0.528     0.532          0.572
+k-NN                  0.556     0.488          0.548
+MLP                   0.616     0.536          0.552
+
+Temsil ortalaması (Test Macro-F1): TF-IDF 0.585, Word2Vec 0.499, Sentence-BERT 0.541
+Model ortalaması (Test Macro-F1):  Logistic Regression 0.531, SVM 0.529, Random Forest 0.545, k-NN 0.536, MLP 0.568
+Testte en yüksek: TF-IDF + MLP Macro-F1 0.621
+Test - CV farkı (Macro-F1): ortalama +0.031, en düşük -0.019, en yüksek +0.074
+CV sıralaması ile test sıralaması arasındaki Spearman korelasyonu: 0.85
+
+=== SEÇİLEN MODEL: TF-IDF + Logistic Regression ===
+Test Accuracy 0.616 | Test Macro-F1 0.620 | CV Macro-F1 0.578
+
+Sınıf bazında:
+                   precision    recall  f1-score   support
+
+    deep_learning      0.582     0.640     0.610        50
+ machine_learning      0.423     0.600     0.496        50
+              nlp      0.733     0.440     0.550        50
+     optimization      0.805     0.660     0.725        50
+search_algorithms      0.698     0.740     0.718        50
+
+         accuracy                          0.616       250
+        macro avg      0.648     0.616     0.620       250
+     weighted avg      0.648     0.616     0.620       250
+
+Confusion matrix (satır = gerçek, sütun = tahmin):
+                   deep_learning  machine_learning  nlp  optimization  search_algorithms
+deep_learning                 32                11    1             3                  3
+machine_learning              10                30    3             1                  6
+nlp                            8                15   22             2                  3
+optimization                   4                 9    0            33                  4
+search_algorithms              1                 6    4             2                 37
+
+En sık karışıklıklar (gerçek -> tahmin):
+  nlp                -> machine_learning   15
+  deep_learning      -> machine_learning   11
+  machine_learning   -> deep_learning      10
+  optimization       -> machine_learning   9
+  nlp                -> deep_learning      8
+  search_algorithms  -> machine_learning   6
+
+Güven skoru (en yüksek olasılık): doğru tahminlerde ort 0.73, yanlışlarda ort 0.55
+Hatalı tahmin sayısı: 96 (tamamı results/step5_selected_errors.csv)
+
+Her konu için en etkili 12 özellik (Logistic Regression katsayıları):
+  deep_learning      tokenization nasıl, checkpoint nedir, zero optimization, stopping nedir, model nedir, skoru nedir, tuning, finder nedir, ppo reinforcement, algoritması nasıl, attention, tuning nedir
+  machine_learning   em, em algoritması, recall nedir, encoding nedir, regression, c:bo, learning nedir, feature, k, supervised learning, encoding, ml
+  nlp                nlp, metin, c:nl, c: nl, tokenization neden, c: t, c:5 , information retrieval, c:ert, parsing, skoru nasıl, bert fine
+  optimization       loss, optimizer nedir, stopping nasıl, c:ad, checkpoint neden, gradient, search nasıl, online learning, maml nasıl, maml, learning rate, rate
+  search_algorithms  heuristic, dfs, arama, bfs, a, search nedir, search, heuristic nedir, c:fs , c:fs, memoization, memoization nedir

@@ -1,0 +1,97 @@
+question,topic,predicted,confidence
+StyleGAN nedir?,deep_learning,machine_learning,0.43
+DDPM nedir?,deep_learning,machine_learning,0.535
+Classifier-free guidance nedir?,deep_learning,machine_learning,0.729
+KV cache nedir?,deep_learning,machine_learning,0.567
+Speculative decoding nedir?,deep_learning,machine_learning,0.481
+Gated linear unit nedir?,deep_learning,machine_learning,0.476
+Restricted Boltzmann machine nedir?,deep_learning,machine_learning,0.514
+Teacher forcing nedir?,deep_learning,machine_learning,0.501
+BYOL nedir?,deep_learning,machine_learning,0.394
+Model compression yöntemleri nelerdir?,deep_learning,machine_learning,0.611
+TensorRT nedir?,deep_learning,machine_learning,0.431
+Mask R-CNN nedir?,deep_learning,nlp,0.417
+Pose estimation nasıl yapılır?,deep_learning,optimization,0.372
+Depth estimation nasıl yapılır?,deep_learning,optimization,0.358
+Speaker diarization nedir?,deep_learning,optimization,0.5
+Squeeze-and-excitation bloğu nedir?,deep_learning,search_algorithms,0.313
+Bidirectional LSTM nedir?,deep_learning,search_algorithms,0.419
+FSDP nedir?,deep_learning,search_algorithms,0.466
+Elastic net nedir?,machine_learning,deep_learning,0.31
+ID3 algoritması nasıl çalışır?,machine_learning,deep_learning,0.593
+Calinski-Harabasz skoru nedir?,machine_learning,deep_learning,0.801
+Collaborative filtering nedir?,machine_learning,deep_learning,0.638
+Content-based filtering nedir?,machine_learning,deep_learning,0.804
+Time series forecasting nasıl yapılır?,machine_learning,deep_learning,0.409
+ARIMA modeli nedir?,machine_learning,deep_learning,0.613
+Polynomial features ne işe yarar?,machine_learning,deep_learning,0.796
+Dummy classifier ne işe yarar?,machine_learning,deep_learning,0.569
+Bayesian network nedir?,machine_learning,deep_learning,0.62
+Davies-Bouldin index nedir?,machine_learning,nlp,0.567
+Factor analysis nedir?,machine_learning,nlp,0.349
+Anomaly detection nedir?,machine_learning,nlp,0.677
+Bootstrap sampling nedir?,machine_learning,optimization,0.703
+CART algoritması nedir?,machine_learning,search_algorithms,0.753
+OPTICS algoritması nedir?,machine_learning,search_algorithms,0.625
+Cold start problemi nedir?,machine_learning,search_algorithms,0.853
+Cohen's kappa nedir?,machine_learning,search_algorithms,0.457
+Binning nedir?,machine_learning,search_algorithms,0.722
+Hashing trick nedir?,machine_learning,search_algorithms,0.568
+Sentence segmentation nasıl yapılır?,nlp,deep_learning,0.819
+Hate speech detection nedir?,nlp,deep_learning,0.765
+Spam filtreleme nasıl yapılır?,nlp,deep_learning,0.417
+Autocomplete nasıl çalışır?,nlp,deep_learning,0.63
+Morpheme segmentation nedir?,nlp,deep_learning,0.634
+Headline generation nedir?,nlp,deep_learning,0.444
+Sentence alignment nasıl yapılır?,nlp,deep_learning,0.601
+Profanity filtering nasıl yapılır?,nlp,deep_learning,0.665
+Zemberek nedir?,nlp,machine_learning,0.43
+Query understanding nedir?,nlp,machine_learning,0.374
+Transliteration nedir?,nlp,machine_learning,0.28
+Readability score nedir?,nlp,machine_learning,0.871
+METEOR metriği nedir?,nlp,machine_learning,0.612
+chrF metriği nedir?,nlp,machine_learning,0.549
+Next sentence prediction nedir?,nlp,machine_learning,0.687
+Gazetteer nedir?,nlp,machine_learning,0.475
+Universal Dependencies nedir?,nlp,machine_learning,0.64
+WordNet nedir?,nlp,machine_learning,0.365
+Collocation nedir?,nlp,machine_learning,0.425
+Corpus nedir?,nlp,machine_learning,0.632
+Argument mining nedir?,nlp,machine_learning,0.358
+Claim verification nedir?,nlp,machine_learning,0.718
+PII tespiti nasıl yapılır?,nlp,machine_learning,0.4
+Rasa framework nedir?,nlp,optimization,0.383
+Prompt injection nedir?,nlp,optimization,0.515
+MinHash nedir?,nlp,search_algorithms,0.573
+SimHash nedir?,nlp,search_algorithms,0.649
+Treebank nedir?,nlp,search_algorithms,0.429
+ReduceLROnPlateau nasıl çalışır?,optimization,deep_learning,0.416
+Augmented Lagrangian nedir?,optimization,deep_learning,0.596
+Population based training nedir?,optimization,deep_learning,0.545
+Large batch training nedir?,optimization,deep_learning,0.57
+Adafactor nedir?,optimization,machine_learning,0.497
+Trust region method nedir?,optimization,machine_learning,0.932
+Barrier method nedir?,optimization,machine_learning,0.834
+Penalty method nedir?,optimization,machine_learning,0.774
+Levenberg-Marquardt nedir?,optimization,machine_learning,0.573
+Nelder-Mead yöntemi nedir?,optimization,machine_learning,0.383
+Expected improvement nedir?,optimization,machine_learning,0.585
+Linear scaling rule nedir?,optimization,machine_learning,0.637
+SGDR nedir?,optimization,machine_learning,0.495
+Line search nedir?,optimization,search_algorithms,0.878
+Armijo koşulu nedir?,optimization,search_algorithms,0.341
+Successive halving nedir?,optimization,search_algorithms,0.413
+Acquisition function nedir?,optimization,search_algorithms,0.626
+Transposition table nedir?,search_algorithms,deep_learning,0.391
+Horizon effect nedir?,search_algorithms,machine_learning,0.375
+Dancing links nedir?,search_algorithms,machine_learning,0.601
+Fibonacci heap nedir?,search_algorithms,machine_learning,0.511
+Goal regression nedir?,search_algorithms,machine_learning,0.93
+Sussman anomaly nedir?,search_algorithms,machine_learning,0.464
+Situation calculus nedir?,search_algorithms,machine_learning,0.647
+Move ordering nedir?,search_algorithms,nlp,0.322
+Retrograde analysis nedir?,search_algorithms,nlp,0.521
+Skip list nedir?,search_algorithms,nlp,0.419
+Means-ends analysis nedir?,search_algorithms,nlp,0.489
+Constraint propagation nedir?,search_algorithms,optimization,0.606
+Progressive widening nedir?,search_algorithms,optimization,0.491

@@ -1,0 +1,251 @@
+question,topic
+AlexNet mimarisi nedir?,deep_learning
+DenseNet nasıl çalışır?,deep_learning
+Leaky ReLU nedir?,deep_learning
+GELU aktivasyon fonksiyonu nedir?,deep_learning
+Swish aktivasyonu ne işe yarar?,deep_learning
+Softmax katmanı ne işe yarar?,deep_learning
+Transposed convolution nedir?,deep_learning
+Squeeze-and-excitation bloğu nedir?,deep_learning
+Faster R-CNN nasıl çalışır?,deep_learning
+Mask R-CNN nedir?,deep_learning
+Instance segmentation nedir?,deep_learning
+Pose estimation nasıl yapılır?,deep_learning
+Super-resolution ağları nasıl çalışır?,deep_learning
+StyleGAN nedir?,deep_learning
+CycleGAN nasıl çalışır?,deep_learning
+Conditional GAN nedir?,deep_learning
+DDPM nedir?,deep_learning
+Classifier-free guidance nedir?,deep_learning
+Latent diffusion nedir?,deep_learning
+Swin Transformer nedir?,deep_learning
+DETR modeli nasıl çalışır?,deep_learning
+KV cache nedir?,deep_learning
+Grouped query attention nedir?,deep_learning
+Speculative decoding nedir?,deep_learning
+Mamba mimarisi nedir?,deep_learning
+Gated linear unit nedir?,deep_learning
+Highway network nedir?,deep_learning
+Capsule network nedir?,deep_learning
+Deep belief network nedir?,deep_learning
+Restricted Boltzmann machine nedir?,deep_learning
+Hopfield ağı nasıl çalışır?,deep_learning
+Bidirectional LSTM nedir?,deep_learning
+Teacher forcing nedir?,deep_learning
+Masked autoencoder nedir?,deep_learning
+SimCLR nasıl çalışır?,deep_learning
+BYOL nedir?,deep_learning
+Self-distillation nedir?,deep_learning
+Neural radiance field nedir?,deep_learning
+Depth estimation nasıl yapılır?,deep_learning
+Image captioning nasıl çalışır?,deep_learning
+Video frame interpolation nedir?,deep_learning
+Speaker diarization nedir?,deep_learning
+Voice cloning nasıl yapılır?,deep_learning
+Tensor parallelism nedir?,deep_learning
+FSDP nedir?,deep_learning
+Model compression yöntemleri nelerdir?,deep_learning
+TensorRT nedir?,deep_learning
+Multimodal model nedir?,deep_learning
+Residual block nasıl çalışır?,deep_learning
+Deformable convolution nedir?,deep_learning
+Ridge regression nedir?,machine_learning
+Lasso regression nedir?,machine_learning
+Elastic net nedir?,machine_learning
+Polynomial regression nedir?,machine_learning
+Decision stump nedir?,machine_learning
+Extra trees nedir?,machine_learning
+CART algoritması nedir?,machine_learning
+ID3 algoritması nasıl çalışır?,machine_learning
+Mean shift clustering nedir?,machine_learning
+Spectral clustering nedir?,machine_learning
+Affinity propagation nedir?,machine_learning
+OPTICS algoritması nedir?,machine_learning
+Davies-Bouldin index nedir?,machine_learning
+Calinski-Harabasz skoru nedir?,machine_learning
+Kernel PCA nedir?,machine_learning
+Factor analysis nedir?,machine_learning
+Collaborative filtering nedir?,machine_learning
+Content-based filtering nedir?,machine_learning
+Cold start problemi nedir?,machine_learning
+Specificity nedir?,machine_learning
+Matthews correlation coefficient nedir?,machine_learning
+Cohen's kappa nedir?,machine_learning
+Balanced accuracy nedir?,machine_learning
+Lift chart nedir?,machine_learning
+Calibration curve nedir?,machine_learning
+Brier score nedir?,machine_learning
+Quantile regression nedir?,machine_learning
+Time series forecasting nasıl yapılır?,machine_learning
+ARIMA modeli nedir?,machine_learning
+Seasonality nedir?,machine_learning
+Feature engineering nedir?,machine_learning
+Binning nedir?,machine_learning
+Frequency encoding nedir?,machine_learning
+Hashing trick nedir?,machine_learning
+Polynomial features ne işe yarar?,machine_learning
+Bootstrap sampling nedir?,machine_learning
+Out-of-bag error nedir?,machine_learning
+Isotonic regression nedir?,machine_learning
+Dummy classifier ne işe yarar?,machine_learning
+Time series cross-validation nasıl yapılır?,machine_learning
+Learning curve nedir?,machine_learning
+Validation curve nedir?,machine_learning
+Feature importance nasıl yorumlanır?,machine_learning
+Kubeflow nedir?,machine_learning
+Airflow ML pipeline'da nasıl kullanılır?,machine_learning
+Model card nedir?,machine_learning
+Data versioning nedir?,machine_learning
+Anomaly detection nedir?,machine_learning
+Bayesian network nedir?,machine_learning
+K-medoids nedir?,machine_learning
+Word sense disambiguation nedir?,nlp
+Sentence segmentation nasıl yapılır?,nlp
+Morphological analysis nedir?,nlp
+Zemberek nedir?,nlp
+Sarcasm detection nedir?,nlp
+Emotion detection nasıl yapılır?,nlp
+Hate speech detection nedir?,nlp
+Fake news detection nasıl yapılır?,nlp
+Spam filtreleme nasıl yapılır?,nlp
+Rasa framework nedir?,nlp
+Text-to-SQL nedir?,nlp
+Query understanding nedir?,nlp
+Autocomplete nasıl çalışır?,nlp
+Transliteration nedir?,nlp
+Readability score nedir?,nlp
+Plagiarism detection nasıl yapılır?,nlp
+MinHash nedir?,nlp
+SimHash nedir?,nlp
+METEOR metriği nedir?,nlp
+chrF metriği nedir?,nlp
+Cloze task nedir?,nlp
+Masked language modeling nedir?,nlp
+Next sentence prediction nedir?,nlp
+Morpheme segmentation nedir?,nlp
+Gazetteer nedir?,nlp
+CRF ile sequence labeling nasıl yapılır?,nlp
+BIO tagging nedir?,nlp
+Shallow parsing nedir?,nlp
+Universal Dependencies nedir?,nlp
+Treebank nedir?,nlp
+WordNet nedir?,nlp
+Collocation nedir?,nlp
+Corpus nedir?,nlp
+Discourse analysis nedir?,nlp
+Argument mining nedir?,nlp
+Stance detection nedir?,nlp
+Claim verification nedir?,nlp
+Headline generation nedir?,nlp
+Data-to-text generation nedir?,nlp
+Simultaneous translation nedir?,nlp
+Translation memory nedir?,nlp
+Sentence alignment nasıl yapılır?,nlp
+Prompt injection nedir?,nlp
+Profanity filtering nasıl yapılır?,nlp
+Text anonymization nedir?,nlp
+PII tespiti nasıl yapılır?,nlp
+Resume parsing nedir?,nlp
+Legal NLP nedir?,nlp
+Clinical NLP nedir?,nlp
+Sentiment lexicon nedir?,nlp
+AdamW nedir?,optimization
+AMSGrad nedir?,optimization
+Adafactor nedir?,optimization
+RAdam nedir?,optimization
+Lookahead optimizer nedir?,optimization
+Polyak averaging nedir?,optimization
+Stochastic weight averaging nedir?,optimization
+ReduceLROnPlateau nasıl çalışır?,optimization
+Line search nedir?,optimization
+Armijo koşulu nedir?,optimization
+Trust region method nedir?,optimization
+Conjugate gradient nedir?,optimization
+Coordinate descent nedir?,optimization
+Subgradient method nedir?,optimization
+Barrier method nedir?,optimization
+Interior point method nedir?,optimization
+Quadratic programming nedir?,optimization
+Augmented Lagrangian nedir?,optimization
+Penalty method nedir?,optimization
+Strong convexity nedir?,optimization
+Convergence rate nedir?,optimization
+Gauss-Newton yöntemi nedir?,optimization
+Levenberg-Marquardt nedir?,optimization
+Nelder-Mead yöntemi nedir?,optimization
+Differential evolution nedir?,optimization
+Ant colony optimization nedir?,optimization
+Successive halving nedir?,optimization
+Population based training nedir?,optimization
+Tree-structured Parzen estimator nedir?,optimization
+Expected improvement nedir?,optimization
+Acquisition function nedir?,optimization
+Sharpness-aware minimization nedir?,optimization
+Large batch training nedir?,optimization
+Linear scaling rule nedir?,optimization
+Wolfe koşulları nedir?,optimization
+Natural evolution strategies nedir?,optimization
+Bilevel optimization nedir?,optimization
+Robust optimization nedir?,optimization
+Dual decomposition nedir?,optimization
+Semidefinite programming nedir?,optimization
+Conic optimization nedir?,optimization
+SGDR nedir?,optimization
+Margin ranking loss nedir?,optimization
+Tversky loss nedir?,optimization
+Hypergradient descent nedir?,optimization
+Learned optimizer nedir?,optimization
+Loss spike nedir?,optimization
+Durdurma kriteri optimizasyonda nasıl seçilir?,optimization
+Gradient staleness nedir?,optimization
+Local SGD nasıl çalışır?,optimization
+Depth-limited search nedir?,search_algorithms
+Jump point search nedir?,search_algorithms
+Weighted A* nedir?,search_algorithms
+D* Lite algoritması nedir?,search_algorithms
+Theta* nedir?,search_algorithms
+Anytime search nedir?,search_algorithms
+Fringe search nedir?,search_algorithms
+Transposition table nedir?,search_algorithms
+Killer move heuristic nedir?,search_algorithms
+Move ordering nedir?,search_algorithms
+Horizon effect nedir?,search_algorithms
+Zobrist hashing nedir?,search_algorithms
+Retrograde analysis nedir?,search_algorithms
+Sokoban arama problemi nedir?,search_algorithms
+8-puzzle problemi nasıl çözülür?,search_algorithms
+N-queens problemi nedir?,search_algorithms
+Sudoku CSP olarak nasıl çözülür?,search_algorithms
+Map coloring problemi nedir?,search_algorithms
+Constraint propagation nedir?,search_algorithms
+Conflict-directed backjumping nedir?,search_algorithms
+Dancing links nedir?,search_algorithms
+Ternary search nedir?,search_algorithms
+Interpolation search nedir?,search_algorithms
+Exponential search nedir?,search_algorithms
+Skip list nedir?,search_algorithms
+Binary heap nedir?,search_algorithms
+Priority queue arama algoritmalarında nasıl kullanılır?,search_algorithms
+Fibonacci heap nedir?,search_algorithms
+Aho-Corasick algoritması nedir?,search_algorithms
+Z algoritması nedir?,search_algorithms
+Edmonds-Karp algoritması nedir?,search_algorithms
+Ford-Fulkerson yöntemi nedir?,search_algorithms
+Maximum flow problemi nedir?,search_algorithms
+Bipartite matching nedir?,search_algorithms
+Hungarian algoritması nedir?,search_algorithms
+Lowest common ancestor nedir?,search_algorithms
+Segment tree nedir?,search_algorithms
+Fenwick tree nedir?,search_algorithms
+Interval tree nedir?,search_algorithms
+Contraction hierarchies nedir?,search_algorithms
+Goal regression nedir?,search_algorithms
+Means-ends analysis nedir?,search_algorithms
+Sussman anomaly nedir?,search_algorithms
+Blocks world problemi nedir?,search_algorithms
+Situation calculus nedir?,search_algorithms
+Fast Downward planner nedir?,search_algorithms
+Progressive widening nedir?,search_algorithms
+Rapidly-exploring random tree nedir?,search_algorithms
+Probabilistic roadmap nedir?,search_algorithms
+Exhaustive search nedir?,search_algorithms

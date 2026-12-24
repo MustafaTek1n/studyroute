@@ -1,0 +1,37 @@
+Model: TF-IDF + Logistic Regression  ayar: {'C': 10}
+
+Fold-dışı (CV) doğruluk: 0.578
+Ortalama güven: doğru 0.72 | yanlış 0.56
+
+Güven eşiği analizi (CV fold-dışı tahminler; eşiğin altı = 'düşük güven'):
+ eşik  üstte kalan  üstte doğr.  altta doğr.  yakalanan hata  kaybedilen doğru      J
+ 0.30        99.0%        0.581        0.300            1.7%              0.5%  0.011
+ 0.35        93.3%        0.601        0.254           11.8%              2.9%  0.089
+ 0.40        86.0%        0.620        0.321           22.5%              7.8%  0.147
+ 0.45        78.9%        0.645        0.327           33.6%             11.9%  0.217
+ 0.50        71.1%        0.678        0.332           45.7%             16.6%  0.291
+ 0.55        63.0%        0.708        0.357           56.4%             22.8%  0.336
+ 0.60        56.9%        0.731        0.376           63.7%             28.0%  0.357
+ 0.65        49.3%        0.761        0.400           72.0%             35.1%  0.369
+ 0.70        42.4%        0.790        0.422           78.9%             42.0%  0.369
+
+Seçilen düşük güven eşiği: 0.65  (Youden J = 0.369)
+   -> yanlış tahminlerden yakalanan: %72 | boşuna işaretlenen doğru tahmin: %35
+
+Kaydedildi: models\topic_classifier.joblib  (526 KB)
+Bilgi dosyası: models\topic_classifier.json
+Yükleme kontrolü (1000 eğitim sorusunda aynı tahmin): geçti
+
+Örnek sorular (ders notlarındaki konulardan, eğitim/test setinde olmayan):
+  Backpropagation neden zincir kuralını kullanır?
+      -> deep_learning (0.52)  [düşük güven]   diğer: nlp 0.33, optimization 0.09
+  Lojistik regresyonda sigmoid fonksiyonu ne işe yarar?
+      -> deep_learning (0.79)   diğer: nlp 0.07, machine_learning 0.05
+  SVM'de margin nasıl maksimize edilir?
+      -> machine_learning (0.63)  [düşük güven]   diğer: nlp 0.21, deep_learning 0.09
+  Konveks bir fonksiyonun yerel minimumu neden global minimumdur?
+      -> optimization (0.53)  [düşük güven]   diğer: deep_learning 0.33, nlp 0.06
+  Uniform cost search hangi durumda BFS'ten farklı davranır?
+      -> search_algorithms (0.96)   diğer: nlp 0.01, deep_learning 0.01
+  Word2Vec'te negative sampling nedir?
+      -> nlp (0.54)  [düşük güven]   diğer: optimization 0.28, search_algorithms 0.11

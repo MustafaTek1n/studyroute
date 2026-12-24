@@ -1,0 +1,20 @@
+{
+  "representation": "tfidf",
+  "model": "logreg",
+  "params": {
+    "C": 10
+  },
+  "labels": [
+    "deep_learning",
+    "machine_learning",
+    "nlp",
+    "optimization",
+    "search_algorithms"
+  ],
+  "n_train": 1000,
+  "low_confidence_threshold": 0.65,
+  "cv_macro_f1": 0.5783,
+  "test_macro_f1": 0.6198,
+  "sklearn_version": "1.10.0",
+  "trained_at": "2026-12-21 20:33"
+}

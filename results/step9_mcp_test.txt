@@ -1,0 +1,52 @@
+Sunucuya bağlanıldı (17.2 sn): studyroute
+
+--- 1. Araç listesi ---
+  topic_detect(question: string)
+      Classify a study question into one of the lecture-note topics.
+  doc_search(query: string, topic?: string, k?: integer)
+      Search the indexed lecture notes and return the most relevant passages.
+  file_read(file_id: string, query?: string)
+      Read the text of a PDF that the user uploaded in the current session.
+  [GEÇTİ] 3 araç var
+
+--- 2. topic_detect ---
+  Backpropagation neden zincir kuralını kullanır?
+      -> deep_learning (0.52), düşük güven: True, eşik: 0.65
+  [GEÇTİ] topic_detect: deep_learning
+  Dijkstra ile A* arasındaki fark nedir?
+      -> search_algorithms (0.88), düşük güven: False, eşik: 0.65
+  [GEÇTİ] topic_detect: search_algorithms
+
+--- 3. doc_search ---
+  1. 0.861  cs229_deep_learning_p12_c0   [deep_learning | cs229_deep_learning.pdf s.12]
+  2. 0.856  cs229_deep_learning_p12_c1   [deep_learning | cs229_deep_learning.pdf s.12]
+  3. 0.854  backprop_p2_c0               [deep_learning | backprop.pdf s.2]
+  4. 0.834  mit_deep_learning_lec1_p76_c0 [deep_learning | mit_deep_learning_lec1.pdf s.76]
+  5. 0.833  mit_deep_learning_lec1_p78_c0 [deep_learning | mit_deep_learning_lec1.pdf s.78]
+  [GEÇTİ] 5 sonuç döndü
+  [GEÇTİ] hepsi deep_learning (filtre çalışıyor)
+  [GEÇTİ] sonuçlarda chunk_id, source, page, text var
+  [GEÇTİ] iki konulu filtre - cs224n_notes_p10_c1, cs224n_notes_p11_c0, cs224n_notes_p9_c1, cs224n_notes_p12_c0
+  [GEÇTİ] filtresiz arama - mit_ai_search_p70_c0, mit_ai_search_p73_c0, mit_ai_search_p71_c0
+  [GEÇTİ] geçersiz konu -> hata mesajı - Unknown topic(s): ['biology']. Valid topics: ['deep_learning
+
+--- 4. file_read ---
+  test_backprop.pdf: 2 sayfa, döndürülen sayfalar [1, 2], 2882 karakter
+  Metnin başı: '[page 1]\nCS229: Additional Notes on Backpropagation\n1 Forward propagation\nRecall that given input x, we deﬁne a[0] = x. '
+  [GEÇTİ] PDF metni okundu
+  [GEÇTİ] olmayan dosya -> hata mesajı - No uploaded file with id yok_boyle_dosya.pdf.
+  [GEÇTİ] yol atlama (../) engellendi
+
+--- 5. Araç çağrısı logu ---
+  2026-12-21 21:37:41  topic_detect     24 ms  {"question": "Backpropagation neden zincir kuralını kullanır
+  2026-12-21 21:37:41  topic_detect      3 ms  {"question": "Dijkstra ile A* arasındaki fark nedir?"}
+  2026-12-21 21:37:41  doc_search       30 ms  {"query": "Why does backpropagation use the chain rule?", "t
+  2026-12-21 21:37:41  doc_search       25 ms  {"query": "skip-gram negative sampling", "topic": "nlp,deep_
+  2026-12-21 21:37:41  doc_search       25 ms  {"query": "uniform cost search", "topic": "", "k": 3}
+  2026-12-21 21:37:41  doc_search        0 ms  {"query": "x", "topic": "biology", "k": 5}
+  2026-12-21 21:37:41  file_read       112 ms  {"file_id": "test_backprop.pdf", "query": "backpropagation"}
+  2026-12-21 21:37:41  file_read         1 ms  {"file_id": "yok_boyle_dosya.pdf"}
+  2026-12-21 21:37:41  file_read         0 ms  {"file_id": "../docs/nlp/cs224n_notes.pdf"}
+  [GEÇTİ] her araç çağrısı loglandı - 9 satır / 9 çağrı
+
+SONUÇ: Tüm testler geçti.

@@ -1,0 +1,308 @@
+qa_id,provider,judge,auto_score,final_score,reason,answer_hash
+qa01,gemini,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, hata yok.",
+qa02,gemini,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve eksik veya yanlış bilgi yok.,
+qa03,gemini,abacus_gpt,2,2,"Tüm ana noktalar doğru ve eksiksiz şekilde açıklanmış, hata yok.",
+qa04,gemini,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, hata yok.",
+qa05,gemini,abacus_gpt,2,2,"Tüm temel noktaları doğru ve eksiksiz şekilde açıklamış, fazladan doğru detaylar da eklemiş.",
+qa06,gemini,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde açıklamış, simetri problemi ve rastgele başlatma dahil.",
+qa07,gemini,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek olarak vanishing/exploding gradients'e de değiniyor.,
+qa08,gemini,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek açıklamalarla tamamlıyor.,
+qa09,gemini,abacus_gpt,2,2,"Tüm ana noktalar doğru, formüller ve araba benzetmesi de dahil, eksik veya yanlış yok.",
+qa10,gemini,abacus_gpt,2,2,Assistant cevabı referansın tüm ana noktalarını içeriyor ve ek açıklamalarla tamamlıyor.,
+qa11,gemini,abacus_gpt,2,2,"All key steps and formulas are present and correct, with clear explanations.",
+qa12,gemini,abacus_gpt,1,1,Hız avantajını ve neden tercih edildiğini açıklıyor ama minimum etrafında salınma ve bunun pratikte yeterli olduğu noktasını belirtmiyor.,
+qa13,gemini,abacus_gpt,2,2,"Assistant's answer covers all key points, explains why linear regression is unsuitable, and correctly describes the sigmoid function's role.",
+qa14,gemini,abacus_gpt,2,2,"Assistant's answer covers the key idea of Newton's method for maximizing log-likelihood, includes the update rule, and provides extra correct details.",
+qa15,gemini,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde açıklamış, örnek ve Bayes kuralı da dahil.",
+qa16,gemini,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, hata yok.",
+qa17,gemini,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde açıklamış, örnek ve matematiksel ifade de doğru verilmiş.",
+qa18,gemini,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde açıklamış ve referans cevaptaki bilgileri eksiksiz aktarmış.,
+qa19,gemini,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde açıklamış ve referans cevaptaki bilgileri eksiksiz aktarmış.,
+qa20,gemini,abacus_gpt,2,2,C'nin margin ile hata arasındaki dengeyi kontrol ettiğini ve büyük/küçük C'nin etkilerini doğru açıklamış.,
+qa21,gemini,abacus_gpt,2,2,Assistant's answer covers both key steps clearly and matches the reference answer.,
+qa22,gemini,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve referans cevaptaki açıklamaları detaylandırıyor.,
+qa23,gemini,abacus_gpt,2,2,Referanstaki tüm ana noktaları doğru şekilde içeriyor ve ek olarak detaylı açıklama sunuyor.,
+qa24,gemini,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve referans cevaptaki bilgileri eksiksiz aktarıyor.,
+qa25,gemini,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek açıklamalarla tamamlanmış.,
+qa26,gemini,abacus_gpt,2,2,"Tüm ana noktaları doğru ve ayrıntılı şekilde içeriyor, hata yok.",
+qa27,gemini,abacus_gpt,2,2,Tüm temel sorunları doğru şekilde kapsıyor ve ek açıklamalar da doğru.,
+qa28,gemini,abacus_gpt,1,1,Negative sampling ve hierarchical softmax eğitim yöntemlerinden bahsetmiyor.,
+qa29,gemini,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde açıklamış, örnek de vermiş.",
+qa30,gemini,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde açıklamış, fazladan doğru detaylar da eklemiş.",
+qa31,gemini,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde açıklamış, hata yok.",
+qa32,gemini,abacus_gpt,2,2,All key points are covered accurately and with extra correct detail.,
+qa33,gemini,abacus_gpt,1,1,"Huffman ağacı yerine sadece ikili ağaç demiş, sık kelimelere kısa yol atamasını belirtmemiş.",
+qa34,gemini,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, örnekler ve açıklamalar da yerinde.",
+qa35,gemini,abacus_gpt,2,2,"Tanım, sezgisel açıklama ve convex combination ifadesi eksiksiz ve doğru şekilde verilmiş.",
+qa36,gemini,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, ek açıklamalar da doğru.",
+qa37,gemini,abacus_gpt,2,2,"Tanım doğru, temel eşitsizlik ve genelleme vurgulanmış, eksik veya yanlış yok.",
+qa38,gemini,abacus_gpt,2,2,Tanım ve convexlik gerekçesi doğru ve eksiksiz şekilde açıklanmış.,
+qa39,gemini,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde açıklamış, hata yok.",
+qa40,gemini,abacus_gpt,2,2,"Assistant's answer covers all key points, gives correct definitions, and adds helpful clarification.",
+qa41,gemini,abacus_gpt,2,2,"Tüm ana noktaları doğru şekilde açıklamış ve referans cevaptaki örneklerle uyumlu, ek olarak bias-variance trade-off'u da belirtmiş.",
+qa42,gemini,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, ek olarak kaynak da gösterilmiş.",
+qa43,gemini,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve formülü de doğru veriyor.,
+qa44,gemini,abacus_gpt,2,2,Tüm temel noktaları doğru şekilde açıklamış ve ek açıklamalarla tamamlamış.,
+qa45,gemini,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde açıklıyor ve referans cevabındaki bilgileri eksiksiz içeriyor.,
+qa46,gemini,abacus_gpt,1,1,Bellek avantajını doğru belirtmiş ama O(m) veya stack detaylarını ve alternatif hatırlama kısmını eksik bırakmış.,
+qa47,gemini,abacus_gpt,2,2,Assistant's answer correctly explains that BFS finds the path with the fewest steps and clarifies the condition about equal arc costs.,
+qa48,gemini,abacus_gpt,2,2,Assistant's answer covers both time and space aspects and explains why iterative deepening combines the best of DFS and BFS.,
+qa49,gemini,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, fazladan doğru detaylar da eklenmiş.",
+qa50,gemini,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, ek açıklamalar da doğru.",
+qa51,gemini,abacus_gpt,2,2,"Tüm temel noktaları doğru ve eksiksiz şekilde açıklamış, ek olarak sezgisel fonksiyonun tanımını da vermiş.",
+qa52,gemini,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek açıklama da doğru.,
+qa53,gemini,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek açıklamalar da doğru.,
+qa54,gemini,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde açıklamış, örnek de vermiş.",
+qa55,gemini,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve eksik veya hatalı bir bilgi yok.,
+qa01,groq,gemini,2,2,"The assistant's answer correctly and comprehensively captures both definitions from the reference text, adding appropriate elaboration.",
+qa02,groq,gemini,2,2,The assistant's answer correctly covers all points in the reference answer and provides additional accurate context regarding linearity and backpropagation.,
+qa03,groq,gemini,2,2,The assistant's answer correctly and comprehensively covers all the advantages and the disadvantage mentioned in the reference answer.,
+qa04,groq,gemini,2,2,"The assistant's answer covers all key points of the reference answer, including matrix algebra, optimized libraries like BLAS, and the necessity for modern deep networks and large datasets, while also adding valid supplementary details.",
+qa05,groq,gemini,2,2,"The assistant's answer covers all key points of the reference answer, including mathematical collapse of weights and loss of non-linear representation power.",
+qa06,groq,gemini,2,2,"The assistant's answer correctly and comprehensively explains why weights should not be initialized to zero, including the symmetry problem and the solution of random initialization.",
+qa07,groq,gemini,2,2,"The assistant's answer is correct, complete, includes all key points from the reference, and adds accurate mathematical details.",
+qa08,groq,gemini,2,2,"The assistant captures all key points from the reference answer (trade-off between full batch and stochastic, computational feasibility) and adds relevant, correct details about hardware utilization.",
+qa09,groq,gemini,2,2,"The assistant's answer correctly and comprehensively explains the momentum method, including the exact formulas, velocity concept, beta and alpha parameters, and the car analogy from the reference answer.",
+qa10,groq,gemini,2,2,"The assistant's answer includes the exact update rule from the reference and provides a complete, accurate explanation of how L2 regularization reduces overfitting.",
+qa11,groq,gemini,2,2,"The assistant's answer is accurate, complete, and matches all three steps of the reference answer.",
+qa12,groq,gemini,2,2,"The assistant correctly captures the core ideas of the reference answer while providing additional, accurate technical context.",
+qa13,groq,gemini,2,2,The assistant correctly explains why linear regression fails for classification and why the sigmoid function is used to bound outputs between 0 and 1.,
+qa14,groq,gemini,2,2,"The assistant's answer correctly and comprehensively explains Newton's method for maximizing a log-likelihood function, including the core update rule from the reference answer while adding accurate mathematical and contextual details.",
+qa15,groq,gemini,0,0,"The assistant failed to provide the answer, falsely claiming it was not in the notes.",
+qa16,groq,gemini,2,2,"The assistant's answer accurately captures all the key comparison points from the reference answer (assumptions, data efficiency, robustness) and expands on them correctly.",
+qa17,groq,gemini,2,2,The assistant's answer correctly explains the conditional independence assumption and includes the mathematical formula as provided in the reference answer.,
+qa18,groq,gemini,2,2,The assistant correctly identifies the zero-probability problem and explains the mechanism clearly.,
+qa19,groq,gemini,2,2,The assistant's answer captures all key points from the reference answer accurately and adds technically correct details from the lecture notes.,
+qa20,groq,gemini,2,2,"The assistant's answer correctly and comprehensively explains the role of the C parameter, capturing the trade-off between maximizing the margin (minimizing ||w||^2) and penalizing violations (slack variables), which matches the reference answer.",
+qa21,groq,gemini,2,2,"The assistant's answer correctly identifies both steps of the k-means inner loop with accurate mathematical formulations, completely matching the reference answer.",
+qa22,groq,gemini,2,2,"The assistant's answer correctly explains that k-means converges because it performs coordinate descent on the distortion function, causing it to decrease monotonically to a lower bound.",
+qa23,groq,gemini,2,2,"The assistant's answer is correct, complete, and provides additional accurate technical details (eigenvectors/eigenvalues) that align with the reference answer's core concept of maximizing variance.",
+qa24,groq,gemini,2,2,"The assistant's answer covers all key points from the reference, including similarity/difference measurement, distance metrics, and lower-dimensional semantic vector spaces, while adding well-aligned extra details.",
+qa25,groq,gemini,2,2,The assistant's answer correctly and completely explains one-hot vector representation with accurate details from the reference notes.,
+qa26,groq,gemini,2,2,"The assistant's answer correctly and comprehensively explains the SVD-based word embedding generation process, capturing all key points from the reference answer with added technical accuracy.",
+qa27,groq,gemini,2,2,"The assistant's answer covers all key points from the reference answer (high dimensionality, quadratic SVD cost, frequency imbalance, and hacks) and provides additional correct details.",
+qa28,groq,gemini,2,2,"The assistant's answer correctly and comprehensively explains the difference between CBOW and skip-gram, aligning well with the reference answer while adding relevant details.",
+qa29,groq,gemini,2,2,"The assistant's answer correctly states the assumption and the problem, matching the reference answer completely.",
+qa30,groq,gemini,2,2,"The assistant's answer correctly explains the bigram model formula and conditional probabilities, capturing all points from the reference answer accurately.",
+qa31,groq,gemini,2,2,"The assistant's answer accurately captures all key points from the reference, including the computational bottleneck of softmax and how negative sampling approximates it efficiently.",
+qa32,groq,gemini,2,2,"The assistant's answer correctly identifies when hierarchical softmax is better (rare/infrequent words) and its computational cost ($O(\log |V|$)), perfectly matching the reference answer.",
+qa01,abacus_gpt,abacus_gpt,2,2,Tüm ana noktalar doğru şekilde açıklanmış ve ek bilgiler de doğru.,a584186018
+qa02,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek açıklamalarla tamamlanmış.,da2aa146e4
+qa03,abacus_gpt,abacus_gpt,2,2,Tüm ana avantaj ve dezavantajları doğru ve eksiksiz şekilde içeriyor.,22a7832b7c
+qa04,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek açıklamalar da doğru.,63041f1fb8
+qa05,abacus_gpt,abacus_gpt,2,2,"Tüm ana noktaları doğru şekilde açıklamış, eksik veya yanlış yok.",7fef67e4bf
+qa06,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde açıklamış ve simetri kırılması detayını da eklemiş.,43252f339a
+qa07,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde açıklamış ve ek olarak formülü de belirtmiş.,54814898e4
+qa08,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde açıklamış ve ek faydalar da belirtmiş.,3fad64dd9c
+qa09,abacus_gpt,abacus_gpt,2,2,"Tüm ana noktalar doğru, formüller ve açıklamalar eksiksiz verilmiş.",5fe22b408d
+qa10,abacus_gpt,abacus_gpt,2,2,"Cevap, L2 regularizasyonunun ağırlıkların büyüklüğünü sınırlayarak overfitting'i azalttığını doğru ve eksiksiz şekilde açıklıyor.",559189f24e
+qa11,abacus_gpt,abacus_gpt,2,2,Tüm ana adımlar ve formüller doğru ve eksiksiz şekilde verilmiş.,8a0d247164
+qa12,abacus_gpt,abacus_gpt,2,2,"Assistant covers both computational efficiency and practical convergence, matching the reference answer.",c4fa3db287
+qa13,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde açıklamış ve ek olarak olasılık yorumu da eklemiş.,767c79b5a6
+qa14,abacus_gpt,abacus_gpt,2,2,"Assistant's answer covers the key points (gradient, Hessian, update rule) and adds correct extra detail.",8012b3395a
+qa15,abacus_gpt,abacus_gpt,1,1,"p(x|y) ve p(y)'yi modellediklerini açıkça belirtmemiş, sadece p(x, y)'yi modellediklerini söylemiş.",b86727416b
+qa16,abacus_gpt,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, hata yok.",c52997d786
+qa17,abacus_gpt,abacus_gpt,2,2,"Koşullu bağımsızlık varsayımını doğru ve eksiksiz şekilde açıklamış, matematiksel gösterimi de vermiş.",9293581fe6
+qa18,abacus_gpt,abacus_gpt,2,2,"Tüm ana noktaları doğru şekilde açıklamış, ek olarak örnek de vermiş.",9f8dd98f8c
+qa19,abacus_gpt,abacus_gpt,2,2,"Tüm ana noktaları doğru şekilde açıklamış, ek olarak αi > 0 ve marjin sınırı detayını da vermiş.",76af8075b4
+qa20,abacus_gpt,abacus_gpt,2,2,"Tüm ana noktaları doğru şekilde açıklamış, önemli bir eksik veya hata yok.",7f981d5219
+qa21,abacus_gpt,abacus_gpt,2,2,Assistant's answer correctly and completely covers both steps in the reference answer with no errors.,cbefaef8f8
+qa22,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde açıklamış ve ek olarak yerel minimum konusuna da değinmiş.,9aa8ae15ec
+qa23,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek doğru detaylar veriyor.,d2992e4427
+qa24,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve referans cevaptaki bilgileri kapsıyor.,11c14fb2e8
+qa25,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde açıklamış ve örnekle desteklemiş.,f705318dfe
+qa26,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek açıklamalar da doğru.,87899b9903
+qa27,abacus_gpt,abacus_gpt,2,2,Tüm temel sorunları doğru şekilde kapsıyor ve ek açıklamalar da doğru.,1780dcbe22
+qa28,abacus_gpt,abacus_gpt,1,1,Negative sampling ve hierarchical softmax eğitim yöntemlerinden bahsetmiyor.,c2b9497e4e
+qa29,abacus_gpt,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, hata yok.",2f905838eb
+qa30,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde açıklamış ve formülü de doğru vermiş.,a6d12ebac6
+qa31,abacus_gpt,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, fazladan doğru detay da eklenmiş.",be80fe7c6d
+qa32,abacus_gpt,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, ek açıklamalar da doğru.",ba6a7edd28
+qa33,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek olarak hesaplama maliyetini de açıklıyor.,c9c37f99dd
+qa34,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek açıklamalar da doğru.,1585c29c2d
+qa35,abacus_gpt,abacus_gpt,2,2,Tanım doğru ve sezgisel açıklama da eksiksiz verilmiş.,d31ac40d64
+qa36,abacus_gpt,abacus_gpt,2,2,"Tüm ana noktalar doğru ve eksiksiz şekilde belirtilmiş, hata yok.",ad86f2c5c4
+qa37,abacus_gpt,abacus_gpt,2,2,"Tanım, eşitsizlik ve kullanım alanları doğru ve eksiksiz verilmiş.",1a21dc138b
+qa38,abacus_gpt,abacus_gpt,0,0,"Cevap, ders notlarında bilgi olmadığını söyleyip soruya yanıt vermemiştir.",4497deaa40
+qa39,abacus_gpt,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, hata yok.",e0cc931ccd
+qa40,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde açıklamış ve ek hata içermiyor.,e82a4740fe
+qa41,abacus_gpt,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde açıklamış, ek olarak bias-variance trade-off'u da belirtmiş.",2f09afadf6
+qa42,abacus_gpt,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, hata yok.",345236299b
+qa43,abacus_gpt,abacus_gpt,2,2,"Logaritmik bağlılığı doğru açıklamış ve overfitting ile ilişkilendirmiş, eksik veya yanlış bilgi yok.",c6a8a54249
+qa44,abacus_gpt,abacus_gpt,2,2,"Tanım doğru, shatter kavramı ve VC dimension'un anlamı eksiksiz açıklanmış.",8b3b8b7e74
+qa45,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek açıklamalar da doğru.,6158984273
+qa46,abacus_gpt,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, hata yok.",41e90d0b61
+qa47,abacus_gpt,abacus_gpt,2,2,"Tüm ana noktaları doğru şekilde açıklamış, hata yok.",acfaf15700
+qa48,abacus_gpt,abacus_gpt,2,2,"Assistant covers both time and space aspects, optimality, and iterative process, matching and expanding on the reference answer.",b6254eecb6
+qa49,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde açıklamış ve referans cevaptaki mantığı tam olarak aktarmış.,e1faf29eae
+qa50,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek açıklamalar da doğru.,afefc8733c
+qa51,abacus_gpt,abacus_gpt,2,2,"Assistant covers all key points: uninformed examples, heuristic use, and cost estimation.",ef77e9d86c
+qa52,abacus_gpt,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, hata yok.",7e8562daf1
+qa53,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek açıklamalar da doğru.,7f0da0724e
+qa54,abacus_gpt,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde açıklamış ve örnekle desteklemiş.,472bbe7f2b
+qa55,abacus_gpt,abacus_gpt,2,2,"Tüm ana noktaları doğru şekilde açıklamış, eksik veya yanlış yok.",6410eef118
+qa01,abacus_gpt,abacus_claude,2,2,The answer matches the reference on both neural nets (linear transformations with pointwise nonlinearities in layers) and differentiable programming (parameterized program parts tuned by gradient-based optimization); the deep learning description is a reasonable extra.,a584186018
+qa02,abacus_gpt,abacus_claude,1,1,"It correctly says XOR can be represented by multi-layer but not single-layer networks, and adds the correct linear separability explanation, but it omits the reference's point that PDP authors presented backpropagation as the breakthrough that made training multi-layer networks possible.",da2aa146e4
+qa03,abacus_gpt,abacus_claude,2,2,"The answer covers every key point in the reference: unbounded positive output, efficiency, faster convergence (6x vs tanh), default choice, and the dead unit problem. The added derivative details are correct.",22a7832b7c
+qa04,abacus_gpt,abacus_claude,2,2,"The answer covers both key points from the reference (matrix algebra with optimized libraries like BLAS for speed, and for loops being too slow for modern deep networks and large datasets), and its extra details are correct.",63041f1fb8
+qa05,abacus_gpt,abacus_claude,2,2,"The answer covers the key points: composing linear layers yields a linear function, representational power is lost, and the network reduces to linear regression. It omits the explicit W[2]W[1] collapse, but the idea is conveyed.",7fef67e4bf
+qa06,abacus_gpt,abacus_claude,2,2,"The answer covers the key points: with zero init all neurons give identical outputs and gradients, updates are identical so symmetry is not broken, and small random values are the fix.",43252f339a
+qa07,abacus_gpt,abacus_claude,2,2,"The answer covers the key points: zero-mean normal initialization scaled by the layer sizes n[l] and n[l-1], and keeping input and output variance similar, with the added benefit of avoiding vanishing and exploding gradients. The formula is the Xavier variant, which fits the notes, and it omits only",54814898e4
+qa08,abacus_gpt,abacus_claude,2,2,"The answer covers the key points: mini-batch is a compromise between full and stochastic GD, full GD is costly over all data, SGD is noisy/approximate, and mini-batches are small groups used per update.",3fad64dd9c
+qa09,abacus_gpt,abacus_claude,2,2,"The answer gives the correct two-stage update with the right velocity and weight formulas, and explains that velocity accumulates past gradients and that β balances them. It omits the car analogy, which is only an illustration, so nothing essential is missing.",5fe22b408d
+qa10,abacus_gpt,abacus_claude,1,1,"The answer correctly says L2 adds a penalty that keeps weights small and reduces overfitting, but it omits the update rule W = (1-αλ)W - α∂J/∂W (weight decay) from the reference.",559189f24e
+qa11,abacus_gpt,abacus_claude,2,2,"The answer gives all three steps with the same formulas as the reference (output δ, backward recursion with W^T δ ∘ g', and the W and b gradients); the extra remarks are fine.",8a0d247164
+qa12,abacus_gpt,abacus_claude,1,1,"It correctly says SGD is faster and cheaper per iteration on large data, but it omits that SGD oscillates around the minimum without fully converging, which is acceptable in practice, and it adds a speculative local-minima claim.",c4fa3db287
+qa13,abacus_gpt,abacus_claude,2,2,"The answer gives the key point that linear regression outputs can fall outside [0,1], which makes no sense for y∈{0,1}, and that the sigmoid bounds outputs to (0,1). It adds the probability interpretation, which is correct, and its omission of the explicit formula is minor.",767c79b5a6
+qa14,abacus_gpt,abacus_claude,1,1,"It gives the correct multivariate update θ := θ − H⁻¹∇ℓ, but never explains the key idea that the maximum is where ℓ'(θ)=0 and that Newton's root-finding is applied to f=ℓ'. It also wrongly says Newton's method in logistic regression is called Fisher scoring, which is imprecise.",8012b3395a
+qa15,abacus_gpt,abacus_claude,1,1,"Says they model the joint p(x,y), which is equivalent to p(x|y)p(y), but never mentions p(x|y) and p(y) (class prior) or deriving p(y|x) via Bayes' rule, so key points are missing.",b86727416b
+qa16,abacus_gpt,abacus_claude,2,2,"The answer covers all key points: GDA makes stronger assumptions and is more data-efficient when they hold, while logistic regression makes weaker assumptions, is more robust, and does better on large non-Gaussian data.",c52997d786
+qa17,abacus_gpt,abacus_claude,2,2,"Correctly states conditional independence of features given y and gives the correct product formula; omits the spam example and the note that features are not fully independent, but the key points are present and nothing is wrong.",9293581fe6
+qa18,abacus_gpt,abacus_claude,1,1,"It correctly names the zero-probability problem and adds 1 as the fix, but it omits adding k to the denominator and that the estimates still sum to 1, and it describes the smoothing loosely as adding a small value to all probabilities.",9f8dd98f8c
+qa19,abacus_gpt,abacus_claude,2,2,"The answer correctly says support vectors are the points closest to the boundary with αi>0 (functional margin 1), and that the other αi are zero; it omits only the remark that their number can be much smaller than the training set, which is a minor gap.",76af8075b4
+qa20,abacus_gpt,abacus_claude,1,1,"The answer correctly describes C as the trade-off between a small ||w||² and functional margin ≥ 1, but it omits the slack/ξi cost (Cξi) and the use for non-separable data and outliers.",7f981d5219
+qa21,abacus_gpt,abacus_claude,2,2,"Both steps match the reference (assign each example to the nearest centroid, then move each centroid to the mean of its assigned points); the added convergence remark is correct.",cbefaef8f8
+qa22,abacus_gpt,abacus_claude,2,2,"Describes the alternating minimization of J over c and μ, giving monotone decrease and convergence of J; the extra details on finite clusterings and local minima are correct.",9aa8ae15ec
+qa23,abacus_gpt,abacus_claude,2,2,"The answer correctly says the data is projected onto the maximum-variance direction, which is the top eigenvector of the covariance matrix, and it adds correct details on orthogonal components. It omits normalization and the unit vector, but these are minor.",d2992e4427
+qa24,abacus_gpt,abacus_claude,2,2,"The answer covers both key points: encoding similarity and difference with distance measures such as cosine and Euclidean, and representing millions of words in a much lower-dimensional space. The 'kedi'/'feline' example is a small oddity, but it is not a real error.",11c14fb2e8
+qa25,abacus_gpt,abacus_claude,2,2,The answer covers the key points: a |V|-dimensional vector with 1 at the word's vocabulary index and 0 elsewhere. The extra details about sparsity and no similarity information are correct.,f705318dfe
+qa26,abacus_gpt,abacus_claude,2,2,"The answer covers all key points: co-occurrence counts collected in matrix X, SVD applied to get USVᵀ, and rows of U used as word embeddings. The added detail about truncating to the first k columns is correct.",87899b9903
+qa27,abacus_gpt,abacus_claude,1,1,"It covers high dimensionality, quadratic SVD cost, and the frequency-imbalance hacks, but omits the reference's proposed fixes (ignoring function words, ramp window, Pearson correlation with negatives set to 0).",1780dcbe22
+qa28,abacus_gpt,abacus_claude,1,1,"The CBOW vs skip-gram direction is correct, but it omits the reference's mention of the two training methods (negative sampling and hierarchical softmax).",c2b9497e4e
+qa29,abacus_gpt,abacus_claude,2,2,"The answer states the independence assumption, gives the correct product formula, and explains the problem: the next word depends on previous words, so nonsensical sentences can get high probability. This matches the reference.",2f905838eb
+qa30,abacus_gpt,abacus_claude,1,1,"The core formula (each word conditioned on the previous word) is correct, and including P(w1) is standard, but it omits the reference's points that the model is naive and needs global statistics computed and stored for a large dataset.",a6d12ebac6
+qa31,abacus_gpt,abacus_claude,2,2,"Covers the softmax normalization over |V|, the O(|V|) cost, and sampling a few negatives; it omits the noise distribution Pn(w) detail, but the key points are present and nothing is wrong.",be80fe7c6d
+qa32,abacus_gpt,abacus_claude,2,2,"The answer covers all key points: HS is better for infrequent words, NS for frequent words and low-dimensional vectors, a binary tree with words as leaves, and O(log|V|) versus O(|V|) cost.",ba6a7edd28
+qa33,abacus_gpt,abacus_claude,2,2,"Correctly identifies the binary Huffman tree and explains that frequent words get shorter paths; the added O(log|V|) efficiency detail is correct, and omitting the reference's note on tree construction is minor.",c9c37f99dd
+qa34,abacus_gpt,abacus_claude,2,2,"The answer covers all key points: global optimum is hard in general, convex problems can be solved efficiently in practice and in polynomial time, and least-squares, logistic regression and SVM are optimization problems.",1585c29c2d
+qa35,abacus_gpt,abacus_claude,2,2,The answer gives the correct definition (θx+(1-θ)y ∈ C for 0≤θ≤1) and the line-segment intuition; leaving out the name 'convex combination' is a minor omission.,d31ac40d64
+qa36,abacus_gpt,abacus_claude,1,1,"Correct Hessian PSD condition and extras, but omits the convex domain requirement and frames it only as 'necessary' rather than iff.",ad86f2c5c4
+qa37,abacus_gpt,abacus_claude,1,1,"It correctly gives f(E[x]) ≤ E[f(x)] for convex f and calls it a generalization of the convexity definition, but it omits the multi-point, infinite-sum and integral forms, and the θ-based definition is not stated.",1a21dc138b
+qa38,abacus_gpt,abacus_claude,0,0,The assistant says the notes do not contain the answer and gives neither the definition nor the convexity proof.,4497deaa40
+qa39,abacus_gpt,abacus_claude,2,2,"The answer gives the key argument: an equality constraint equals two inequalities, so h must be both convex and concave, which means affine. It omits the reference's side remark about gi ≤ 0, but that is not central to the question.",e0cc931ccd
+qa40,abacus_gpt,abacus_claude,2,2,The answer correctly states that all local optima are global optima in convex problems and that this is a key advantage; leaving out the proof by contradiction is a minor omission.,e82a4740fe
+qa41,abacus_gpt,abacus_claude,2,2,"The answer covers bias as error that persists even with very large training data, which leads to underfitting, and variance as fitting chance patterns in finite data, which leads to overfitting. Its examples match the reference, and the extra trade-off point is correct.",2f09afadf6
+qa42,abacus_gpt,abacus_claude,2,2,"The answer covers the key points: selecting the hypothesis in H that minimizes training error, the formula, ERM as a basic learning algorithm, and logistic regression as an approximation of ERM.",345236299b
+qa43,abacus_gpt,abacus_claude,1,1,"It correctly says sample complexity grows logarithmically in k, but it omits the m ≥ (1/(2γ²)) log(2k/δ) bound and the uniform-convergence guarantee, and it wrongly claims the notes give no formula.",c6a8a54249
+qa44,abacus_gpt,abacus_claude,1,1,"It captures the idea of shattering and complexity, but wrongly says 'any d points' are shattered (should be some set of size d), and it omits that VC is the largest such set size and the infinite case.",8b3b8b7e74
+qa45,abacus_gpt,abacus_claude,2,2,"The answer correctly says the agenda is a stack, children go on top and new nodes are taken from the top, and it captures the commit-to-a-branch-then-backtrack idea.",6158984273
+qa46,abacus_gpt,abacus_claude,2,2,"The answer names low memory use as DFS's main advantage and gives O(m)/O(mb) with m as depth and b as branching, matching the reference; the omitted recursion/stack detail is minor.",41e90d0b61
+qa47,abacus_gpt,abacus_claude,2,2,"The answer correctly says BFS finds the path with the fewest steps (edges) and that this is not necessarily the lowest-cost or shortest-distance route, which matches the key points of the reference.",acfaf15700
+qa48,abacus_gpt,abacus_claude,2,2,"The answer states the key points: time is close to BFS and space is like DFS. It adds a correct detail about optimality in the number of steps and describes the iterative mechanism. It omits the chess example and the b=2 factor, but these are not essential.",b6254eecb6
+qa49,abacus_gpt,abacus_claude,2,2,"The answer covers the priority queue ordered by total path cost, expanding the lowest-cost path first, and contour-wise exploration by true cost, with nothing incorrect; it adds the correct detail that the goal is optimal when first dequeued.",e1faf29eae
+qa50,abacus_gpt,abacus_claude,1,1,"It states the non-negativity requirement and the shift fix, but wrongly claims a constant shift never changes the optimal path, and it lacks the reference's explanation that UCS misses later gains.",afefc8733c
+qa51,abacus_gpt,abacus_claude,2,2,"The answer covers the key points: DFS, BFS and UCS are uninformed, while informed search uses a heuristic estimate of the cost to the goal from each state. It omits the straight-line distance example, which is only an illustration.",ef77e9d86c
+qa52,abacus_gpt,abacus_claude,2,2,"The answer names admissibility of h (never overestimating the true cost to the goal) as the condition for A* optimality, which matches the reference.",7e8562daf1
+qa53,abacus_gpt,abacus_claude,2,2,"The answer correctly says A* becomes uniform cost search and that h=0 is admissible, so optimality holds; the extra efficiency remark is correct. The only slip is the odd translation 'Birlikte Maliyetli Arama', which is minor.",7f0da0724e
+qa54,abacus_gpt,abacus_claude,2,2,"The answer covers the key points: relax the constraints, relaxed path costs are at most the original costs, so the relaxed solution cost works as an admissible heuristic. It adds a correct straight-line distance example.",472bbe7f2b
+qa55,abacus_gpt,abacus_claude,2,2,"The answer gives the key points: multiple paths to a node, the later path may be shorter, and skipping it because the node is already in the agenda can miss the shortest path.",6410eef118
+qa01,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, hata yok.",e79dfcfc96
+qa02,abacus_claude,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve referans cevabıyla uyumlu.,2dffdb48d6
+qa03,abacus_claude,abacus_gpt,2,2,"Tüm ana avantaj ve dezavantajları doğru ve eksiksiz şekilde içeriyor, ek notlar da doğru.",1a654b9496
+qa04,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, fazladan doğru detaylar da var.",637bd5937c
+qa05,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve detaylı şekilde içeriyor, hata yok.",2567923728
+qa06,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde açıklıyor, fazladan doğru detaylar da içeriyor.",63227359b9
+qa07,abacus_claude,abacus_gpt,2,2,"All key points are covered, with correct explanation and no errors.",24385eb040
+qa08,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde açıklamış, hata yok.",5944921823
+qa09,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, ek açıklamalar da doğru.",42f092120e
+qa10,abacus_claude,abacus_gpt,2,2,"Assistant covers the update rule, the penalty on W, and how it reduces overfitting, matching and expanding on the reference answer.",b188b1d48f
+qa11,abacus_claude,abacus_gpt,2,2,"Tüm ana adımlar doğru, tanımlar ve detaylar eksiksiz, hata yok.",157e50dabf
+qa12,abacus_claude,abacus_gpt,1,1,Hesaplama yükünden bahsediyor ama SGD'nin daha hızlı yakınsadığını ve minimum etrafında salındığını belirtmiyor.,cd8c0dae2f
+qa13,abacus_claude,abacus_gpt,2,2,Reference cevabındaki temel noktaları doğru şekilde içeriyor ve ek olarak doğru detaylar sunuyor.,a0154b0099
+qa14,abacus_claude,abacus_gpt,2,2,Tüm temel noktaları doğru şekilde içeriyor ve ek açıklamalarla tamamlıyor.,1073a0ba41
+qa15,abacus_claude,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek açıklamalarla tamamlanmış.,dd8fbf475d
+qa16,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve ayrıntılı şekilde içeriyor, hata yok.",09eb9a0eca
+qa17,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde açıklamış, örnek ve formül de dahil.",33b084f2b9
+qa18,abacus_claude,abacus_gpt,2,2,All key points are covered with correct explanation and extra relevant detail.,dadb84fabf
+qa19,abacus_claude,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde açıklamış ve referans cevaptaki bilgileri eksiksiz aktarmış.,bc1e149614
+qa20,abacus_claude,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde açıklamış ve referans cevaptaki bilgileri eksiksiz aktarmış.,fcc3b042a9
+qa21,abacus_claude,abacus_gpt,2,2,Covers both key steps in detail and adds correct extra information without errors.,0197cd5ca4
+qa22,abacus_claude,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek açıklamalar da doğru.,2c7feb0bb9
+qa23,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, ek olarak matematiksel detaylar da verilmiş.",025f5b3b76
+qa24,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, fazladan doğru detaylar da eklenmiş.",8183bdaa9d
+qa25,abacus_claude,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek doğru detaylar sunuyor.,e8ed538128
+qa26,abacus_claude,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve fazladan detaylar da doğru.,3c32696ae5
+qa27,abacus_claude,abacus_gpt,2,2,Tüm ana sorunları ve çözüm önerilerini doğru ve eksiksiz şekilde içeriyor.,5fc9cdc3cf
+qa28,abacus_claude,abacus_gpt,2,2,"Assistant covers the main difference, both model directions, and includes extra correct details; nothing is missing or wrong.",03908f31a9
+qa29,abacus_claude,abacus_gpt,2,2,"All key points are covered, with clear explanation and no errors.",c634f04aad
+qa30,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde açıklamış, fazladan doğru detaylar da eklemiş.",68b11df246
+qa31,abacus_claude,abacus_gpt,2,2,"Assistant covers all key points: softmax's computational cost, negative sampling's approximation, and relevant technical details.",82cba25f09
+qa32,abacus_claude,abacus_gpt,0,0,Asistan notlarda cevap olmadığını söyleyip soruya yanıt vermemiş.,d1d7ab05b8
+qa33,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, fazladan doğru detaylar da eklenmiş.",4f28e37861
+qa34,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, fazladan doğru detaylar da eklenmiş.",7eb95ecc00
+qa35,abacus_claude,abacus_gpt,2,2,"Tanım, sezgisel açıklama ve convex combination eksiksiz ve doğru şekilde verilmiş, ek örnekler de doğru.",c8f929ed0c
+qa36,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, fazladan örneklerle desteklenmiş.",8bfa458280
+qa37,abacus_claude,abacus_gpt,2,2,"Tüm temel noktaları doğru ve eksiksiz şekilde içeriyor, fazladan doğru detaylar da eklenmiş.",fdaeb36aee
+qa38,abacus_claude,abacus_gpt,2,2,Tanımı doğru verip neden convex olduğunu eksiksiz ve doğru şekilde açıklamış.,22af9d8e10
+qa39,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde açıklamış, hata yok.",6ee3b122a9
+qa40,abacus_claude,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek açıklamalarla destekliyor.,f2c85fafa9
+qa41,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, ek açıklamalar da doğru.",3fec78f51c
+qa42,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, fazladan doğru detaylar da eklenmiş.",1a10d5b68e
+qa43,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, ek açıklamalar da doğru.",0c6afdd928
+qa44,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, fazladan örnek ve açıklama da eklenmiş.",5f8b55360a
+qa45,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde açıklamış, fazladan doğru detaylar da eklemiş.",4623b7ba6d
+qa46,abacus_claude,abacus_gpt,2,2,"Bellek verimliliği ana avantaj olarak doğru şekilde belirtilmiş ve detaylar doğru, eksik veya yanlış bilgi yok.",573f66d8d6
+qa47,abacus_claude,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek açıklamalar da doğru.,84cced20b5
+qa48,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde içeriyor, fazladan açıklamalar da doğru.",e6331abb0b
+qa49,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde açıklamış, fazladan doğru detaylar da eklemiş.",45af186085
+qa50,abacus_claude,abacus_gpt,1,1,"Negatif maliyetlerin çözümü olarak maliyetleri kaydırmak referans cevapta varken, asistan cevabında bu önemli nokta eksik.",0180dbff5e
+qa51,abacus_claude,abacus_gpt,2,2,"Tüm ana noktaları doğru ve eksiksiz şekilde açıklamış, örnek ve ek detaylar da vermiş.",6a2d7d08f1
+qa52,abacus_claude,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde içeriyor ve ek açıklamalarla destekliyor.,fbc6354cac
+qa53,abacus_claude,abacus_gpt,2,2,All key points from the reference are included and expanded with correct extra details.,6e56a6e516
+qa54,abacus_claude,abacus_gpt,2,2,Tüm ana noktaları doğru şekilde açıklamış ve örnekle detaylandırmış.,1743b1d905
+qa55,abacus_claude,abacus_gpt,2,2,Assistant covers all key points and adds relevant extra detail from the notes.,dc4aa003fe
+qa01,abacus_claude,abacus_claude,2,2,"The answer matches both reference definitions: stacked linear transformations with pointwise nonlinearities, and a programming paradigm with parameterized parts tuned by gradient-based optimization.",e79dfcfc96
+qa02,abacus_claude,abacus_claude,2,2,"The answer includes both key points: XOR can be represented by multi-layer but not single-layer networks, and backpropagation was a breakthrough for training multi-layer networks. The extra details are correct and the caveat about the notes is harmless.",2dffdb48d6
+qa03,abacus_claude,abacus_claude,2,2,"The answer covers every key point in the reference (efficiency, unbounded positive output, ~6x faster convergence than tanh, dead neuron problem, default choice) and the extra note is correct.",1a654b9496
+qa04,abacus_claude,abacus_claude,2,2,"The answer covers both key points from the reference: vectorization uses matrix algebra and optimized libraries like BLAS, and for loops are too slow for modern deep networks and large datasets. The extra details it adds are correct.",637bd5937c
+qa05,abacus_claude,abacus_claude,2,2,"The answer covers the key points: W[2]W[1] collapses into a single W̃, linear composed with linear stays linear, representational power is lost, and the network reduces to linear regression. It contains no errors.",2567923728
+qa06,abacus_claude,abacus_claude,2,2,"Covers the key points: zero init makes first-layer outputs and gradients identical across neurons, which breaks learning, and the fix is small random values such as N(0, 0.1). The extra details on symmetry and Xavier/He are correct.",63227359b9
+qa07,abacus_claude,abacus_claude,1,1,"It covers the zero-mean normal distribution, the dependence on n[l] and n[l-1], and the mini-normalization effect, but it attributes symmetry-breaking to Xavier/He as a separate purpose, which the reference does not do, and it gives a specific variance formula that is a bit off for He.",24385eb040
+qa08,abacus_claude,abacus_claude,2,2,"The answer covers all key points: full GD is hard to compute in one pass, SGD only approximates the gradient (noisy), and mini-batch is a compromise using B examples. The added details are consistent with the reference.",5944921823
+qa09,abacus_claude,abacus_claude,2,2,"The answer gives both update equations correctly, explains that velocity tracks gradients over time, says β sets their relative importance, and includes the car analogy, so it matches the reference.",42f092120e
+qa10,abacus_claude,abacus_claude,2,2,"The answer gives the update rule W = (1−αλ)W − α∂J/∂W, explains that it applies a W-dependent penalty that keeps parameter magnitudes small, and says this reduces overfitting; the extra details are consistent with the reference.",b188b1d48f
+qa11,abacus_claude,abacus_claude,2,2,"All three steps match the reference: output-layer δ[N] with the chain-rule example, the backward recursion, and the W and b gradients; the extra details are correct.",157e50dabf
+qa12,abacus_claude,abacus_claude,1,1,"The answer gives a computation/memory rationale and mentions mini-batch, but it omits the reference's key point that SGD approaches the minimum much faster, even if it oscillates around it, and it says the notes don't cover speed.",cd8c0dae2f
+qa13,abacus_claude,abacus_claude,2,2,"Covers the key points (discrete y, linear regression output outside [0,1], sigmoid hypothesis g(θᵀx)) with correct extra details.",a0154b0099
+qa14,abacus_claude,abacus_claude,2,2,"The answer says Newton's method is applied to ℓ′(θ)=0 and gives the root-finding update, then the multidimensional form with gradient and Hessian. It does not write the explicit 1D formula θ := θ − ℓ′/ℓ″, but it follows directly from the stated f=ℓ′ substitution, and the extra details are correct.",1073a0ba41
+qa15,abacus_claude,abacus_claude,2,2,"The answer covers p(x|y) and p(y), the dog/elephant example, and Bayes rule to get p(y|x), and the extra details (GDA, Naive Bayes) are correct.",dd8fbf475d
+qa16,abacus_claude,abacus_claude,2,2,"Covers GDA's stronger assumptions and data efficiency when they hold, and logistic regression's weaker assumptions and robustness to non-Gaussian data, with no errors.",09eb9a0eca
+qa17,abacus_claude,abacus_claude,2,2,"The answer states conditional independence given y, gives the spam example, notes it is not full independence, and gives the product formula, matching the reference with only correct extra detail.",33b084f2b9
+qa18,abacus_claude,abacus_claude,2,2,"Covers the zero-probability problem, the +1 and +k fix, sums to 1, and no zero φj; the 'payda 1 eklenir' typo is minor and the formula is correct.",dadb84fabf
+qa19,abacus_claude,abacus_claude,2,2,"The answer correctly describes support vectors as the points closest to the boundary with functional margin exactly 1, notes that only their αi are nonzero, and says there are few of them, which matches the reference.",bc1e149614
+qa20,abacus_claude,abacus_claude,2,2,"The answer covers all the key points of the reference: the trade-off between a small ||w||² and functional margins of at least 1, slack variables, the Cξi cost, non-separable data, and outlier robustness, with no errors.",fcc3b042a9
+qa21,abacus_claude,abacus_claude,2,2,"Both steps (assign each example to the nearest centroid, move each centroid to the mean of its assigned points) match the reference, and the added formulas and details about J are correct.",0197cd5ca4
+qa22,abacus_claude,abacus_claude,2,2,"The answer covers coordinate descent on J, the two alternating minimization steps, monotone decrease of J and convergence of its value, and that c and µ usually converge too. The extra details on non-convexity and local optima are correct.",2c7feb0bb9
+qa23,abacus_claude,abacus_claude,2,2,"The answer covers normalization, selecting a unit vector u that maximizes the variance of the projected data, and preserving as much information as possible, and its extra details (principal eigenvector, top k) are correct.",025f5b3b76
+qa24,abacus_claude,abacus_claude,2,2,"Covers both key points of the reference (similarity/difference encoded in vectors with Jaccard/cosine/Euclidean, and ~13M tokens with a much smaller N ≪ 13M word space) and adds correct extra detail.",8183bdaa9d
+qa25,abacus_claude,abacus_claude,2,2,"The answer gives the key points of the reference: a |V|-dimensional vector, 1 at the word's index in the ordered vocabulary, 0 elsewhere, and R^{|V|×1}. The extra details are accurate and consistent with the CS224n notes.",e8ed538128
+qa26,abacus_claude,abacus_claude,2,2,"The answer covers co-occurrence matrix X, SVD into USVᵀ, and using U's rows as embeddings, and the extra details on dimensionality reduction and drawbacks match the notes.",3c32696ae5
+qa27,abacus_claude,abacus_claude,2,2,"Yüksek boyut, kuadratik SVD maliyeti, frekans dengesizliği ve üç çözüm önerisinin hepsini içeriyor; ek maddeler de doğru.",5fc9cdc3cf
+qa28,abacus_claude,abacus_claude,2,2,"The answer correctly gives the CBOW vs skip-gram prediction directions, matching the key points of the reference; it omits the training methods (negative sampling, hierarchical softmax), but they are not central to the question and the extra details are accurate.",03908f31a9
+qa29,abacus_claude,abacus_claude,2,2,"The answer states the independence assumption and the product formula, explains that the next word depends on previous words, and notes that a nonsensical sentence can get high probability, matching the reference; the bigram mention is an acceptable extra.",c634f04aad
+qa30,abacus_claude,abacus_claude,2,2,"Formül ve temel fikir doğru, naif olduğu da belirtilmiş; yalnızca global bilgi saklama notu eksik ama bu ikincil bir ayrıntı.",68b11df246
+qa31,abacus_claude,abacus_claude,2,2,"The answer covers the softmax normalization cost, O(|V|) per update, large vocabulary, and sampling a few negatives from a noise distribution Pn(w); the extra details are consistent with the notes.",82cba25f09
+qa32,abacus_claude,abacus_claude,0,0,The assistant says the notes do not cover the comparison and gives no answer: it omits that hierarchical softmax suits infrequent words and the O(log|V|) binary-tree cost.,d1d7ab05b8
+qa33,abacus_claude,abacus_claude,2,2,"The answer names the binary Huffman tree, explains that frequent words get shorter paths, and says speed depends on tree construction and word-to-leaf assignment, matching the reference; the extra details are correct.",4f28e37861
+qa34,abacus_claude,abacus_claude,2,2,"The answer covers all the reference points: global optimum is hard in general, convex problems can be solved efficiently in reasonable time and polynomial time, and least-squares, logistic regression and SVM are optimization problems. The extra details it adds are correct.",7eb95ecc00
+qa35,abacus_claude,abacus_claude,2,2,"The answer gives the correct definition, the line-segment intuition, and the term convex combination, all matching the reference; the extra examples are also correct.",c8f929ed0c
+qa36,abacus_claude,abacus_claude,2,2,"The answer covers every key point in the reference: twice differentiable, convex domain, PSD Hessian, iff, f''≥0 in 1D, and the strict convexity and concavity cases. The extra examples are correct.",8bfa458280
+qa37,abacus_claude,abacus_claude,2,2,"Covers the generalization of convexity to multiple points, sums and integrals, and the expectation form f(E[x]) ≤ E[f(x)], with no substantive errors.",fdaeb36aee
+qa38,abacus_claude,abacus_claude,2,2,"The answer gives the correct sublevel set definition and the correct convexity proof, matching the reference and adding the explicit step θα+(1−θ)α=α.",22af9d8e10
+qa39,abacus_claude,abacus_claude,2,2,"It covers all key points: equality as two inequalities, convex and concave requirement implying affine, and the note that g_i ≥ 0 makes the feasible region non-convex and loses the global optimum guarantee.",6ee3b122a9
+qa40,abacus_claude,abacus_claude,2,2,"Says every local optimum is also global in convex problems, calls it the most useful property, and mentions the proof by contradiction; the extra details are correct.",f2c85fafa9
+qa41,abacus_claude,abacus_claude,2,2,"The answer covers all key points of the reference: bias as the expected generalization error with infinite data, underfitting with a linear model on nonlinear data, variance as fitting chance patterns in a small finite set, and the 5th-degree polynomial example, with no errors.",3fec78f51c
+qa42,abacus_claude,abacus_claude,2,2,"The answer covers all key points from the reference: ERM minimizes training error, the formula ĥ = argmin_{h∈H} ε̂(h), H as the hypothesis class, its status as the most basic learning algorithm, and logistic regression as an approximation. The extra details are correct.",1a10d5b68e
+qa43,abacus_claude,abacus_claude,2,2,The answer gives the same bound m ≥ (1/(2γ²)) log(2k/δ) with 1-δ probability and says sample complexity grows only logarithmically in k. The extra details on the ERM bound and the bias-variance tradeoff are consistent with the notes.,0c6afdd928
+qa44,abacus_claude,abacus_claude,2,2,"The answer defines shattering, VC(H) as the size of the largest set H can shatter, and VC(H)=∞ for arbitrarily large sets, matching the reference; the extra details are correct.",5f8b55360a
+qa45,abacus_claude,abacus_claude,2,2,"Correctly states stack usage, children pushed on top, pop from top, and commitment to a path until dead end.",4623b7ba6d
+qa46,abacus_claude,abacus_claude,1,1,"Correctly identifies memory efficiency as DFS's main advantage, but omits the O(mb) space bound and the explanation that only b alternatives per depth level need to be remembered.",573f66d8d6
+qa47,abacus_claude,abacus_claude,2,2,"The answer covers the reference's key points: BFS finds the path with the fewest arcs, it is not necessarily the shortest in distance, and it checks one-step solutions first, then two-step, and so on. The extra details on UCS and complexity are correct.",84cced20b5
+qa48,abacus_claude,abacus_claude,2,2,"Covers all key points: time close to BFS (b=2 maybe double), space O(d·b) like DFS, and the chess example; extra details are correct.",e6331abb0b
+qa49,abacus_claude,abacus_claude,2,2,"The answer covers all the reference points (priority queue ordered by total path cost, cost contours versus BFS step count, optimal path) and adds correct detail about the goal test at dequeue.",45af186085
+qa50,abacus_claude,abacus_claude,1,1,"It explains why UCS fails with negative costs, but says the notes give no fix and never mentions shifting costs to be positive when the range is known.",0180dbff5e
+qa51,abacus_claude,abacus_claude,2,2,"The answer covers the key points: DFS, BFS and UCS are uninformed, informed search uses a heuristic estimate of the remaining cost, and the straight-line distance example is included. It adds correct extra detail.",6a2d7d08f1
+qa52,abacus_claude,abacus_claude,2,2,"The answer states that A* is optimal when h is admissible, meaning it never overestimates the true shortest distance, which matches the reference, and the extra details are correct.",fbc6354cac
+qa53,abacus_claude,abacus_claude,2,2,"The answer says A* becomes uniform-cost search, that h=0 is admissible when costs are non-negative, and that it is overly optimistic, which matches the reference; the extra details are plausible.",6e56a6e516
+qa54,abacus_claude,abacus_claude,2,2,"The answer covers relaxing constraints, solving the easier problem, and using its cost as h because relaxed path costs are ≤ the original's, which makes it admissible; the straight-line example is also correct.",1743b1d905
+qa55,abacus_claude,abacus_claude,2,2,"The answer covers the key points: a node can have multiple paths of different lengths, the later path may be shorter, and skipping it can miss the shortest path. The extra details about Method 2 are plausible and do not contradict the reference.",dc4aa003fe

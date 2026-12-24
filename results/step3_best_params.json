@@ -1,0 +1,53 @@
+{
+  "tfidf|mlp": {
+    "alpha": 0.1
+  },
+  "tfidf|logreg": {
+    "C": 10
+  },
+  "tfidf|svm": {
+    "kernel": "linear",
+    "C": 10
+  },
+  "tfidf|knn": {
+    "n_neighbors": 9
+  },
+  "sbert|svm": {
+    "kernel": "rbf",
+    "C": 10
+  },
+  "tfidf|random_forest": {
+    "max_features": "log2",
+    "min_samples_leaf": 2
+  },
+  "sbert|mlp": {
+    "alpha": 0.1
+  },
+  "sbert|random_forest": {
+    "max_features": "sqrt",
+    "min_samples_leaf": 1
+  },
+  "w2v|knn": {
+    "n_neighbors": 9
+  },
+  "w2v|random_forest": {
+    "max_features": "sqrt",
+    "min_samples_leaf": 1
+  },
+  "sbert|knn": {
+    "n_neighbors": 5
+  },
+  "sbert|logreg": {
+    "C": 0.1
+  },
+  "w2v|mlp": {
+    "alpha": 0.1
+  },
+  "w2v|svm": {
+    "kernel": "rbf",
+    "C": 10
+  },
+  "w2v|logreg": {
+    "C": 0.1
+  }
+}

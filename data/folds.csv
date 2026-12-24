@@ -1,0 +1,1001 @@
+question,topic,group_id,fold
+Linear regression nasıl çalışır? Açıkla.,machine_learning,429,2
+Differential privacy nedir?,optimization,188,4
+Knapsack problemi nedir?,search_algorithms,387,0
+NFA ve DFA nedir?,search_algorithms,542,1
+Attention mekanizması nedir?,deep_learning,41,3
+Tabu search nedir?,optimization,775,3
+Xavier initialization nasıl çalışır?,deep_learning,857,2
+Online prediction nedir?,machine_learning,563,2
+SQuAD dataset nedir?,nlp,738,1
+Integer programming nedir?,optimization,361,4
+Data flywheel nedir?,deep_learning,163,2
+Best-first search nedir?,search_algorithms,66,3
+Weight decay nedir?,optimization,847,0
+Entropy karar ağacında nasıl kullanılır?,machine_learning,227,4
+F1 score nedir?,machine_learning,244,2
+Parameter server nedir?,optimization,583,1
+Pandas ile veri analizi nasıl yapılır?,machine_learning,581,4
+Neural architecture search nedir?,deep_learning,536,2
+Fairness in machine learning nedir?,machine_learning,247,1
+Random insertion nedir?,nlp,639,3
+Total variation loss nedir?,optimization,797,4
+SVM nedir? Açıkla.,machine_learning,767,0
+Precision ve recall trade-off nedir?,nlp,619,4
+Checkpoint neden önemlidir?,optimization,100,3
+LightGBM nedir?,machine_learning,425,3
+NAS nedir?,optimization,527,0
+Information gain nedir?,machine_learning,354,1
+Homoscedastic uncertainty nedir?,optimization,333,3
+Tablo extraction nedir?,nlp,774,3
+Reinforcement learning nedir? Açıkla.,machine_learning,658,4
+Gamma parametresi nedir?,machine_learning,278,0
+Iterative deepening A* nedir?,search_algorithms,370,0
+One-class SVM nedir? Açıkla.,machine_learning,557,4
+Shampoo optimizer nedir?,optimization,709,3
+Monte Carlo tree search nedir?,search_algorithms,509,0
+Doküman sınıflandırma nasıl yapılır?,nlp,201,0
+Nadam nedir? Açıkla.,optimization,523,4
+Stacking nedir?,machine_learning,740,1
+Federated learning nasıl çalışır?,deep_learning,255,3
+Warm-up neden kullanılır?,optimization,840,2
+Few-shot learning nasıl yapılır?,deep_learning,256,1
+Keyword extraction nasıl yapılır?,nlp,383,4
+Classification nedir? Açıkla.,machine_learning,108,1
+Scaling law nedir?,deep_learning,685,0
+Validation loss nasıl izlenir?,optimization,825,4
+CatBoost nedir? Açıkla.,machine_learning,94,1
+GLUE benchmark nedir?,deep_learning,293,4
+PPO reinforcement learning nedir?,deep_learning,616,3
+Feature store nedir?,machine_learning,253,0
+Causal convolution nedir?,deep_learning,95,3
+Cyclical learning rate nedir?,optimization,156,2
+Uninformed search nedir? Açıkla.,search_algorithms,821,2
+Object detection nedir?,deep_learning,555,0
+Model parallelism nedir?,deep_learning,502,2
+Nadam nedir?,optimization,523,4
+Beta1 ve beta2 parametreleri nedir? Açıkla.,optimization,67,0
+ANOVA feature selection için nasıl kullanılır?,machine_learning,35,3
+Seaborn nedir?,machine_learning,690,4
+Sentiment analysis nasıl yapılır?,nlp,704,2
+Learning rate çok büyük olursa ne olur? Açıkla.,optimization,419,2
+Importance sampling nedir?,optimization,350,4
+FLAN modeli nedir?,nlp,264,0
+Naive Bayes nedir?,machine_learning,524,1
+Triple nedir?,nlp,805,0
+OCR nedir?,nlp,556,2
+BFS ile MST bulunabilir mi?,search_algorithms,69,2
+Back translation nedir?,nlp,47,1
+Data augmentation neden önemlidir?,deep_learning,159,4
+Inverse document frequency nedir?,nlp,363,4
+Konvolüsyon katmanı ne işe yarar?,deep_learning,393,1
+Dil modeli nedir?,deep_learning,192,1
+RoBERTa BERT'ten nasıl farklıdır?,nlp,675,4
+Fisher information matrix nedir?,optimization,262,4
+Relation extraction nedir?,nlp,660,2
+Federated averaging nedir?,optimization,254,2
+Longest common subsequence nedir?,search_algorithms,441,1
+Ordinal encoding nedir?,machine_learning,574,0
+Memoization nedir?,search_algorithms,469,3
+Contrastive loss nasıl hesaplanır?,deep_learning,138,1
+Bloom filter nedir?,search_algorithms,83,4
+RBF kernel nedir? Açıkla.,machine_learning,643,3
+Noise injection nedir?,optimization,550,2
+COCO dataset nedir?,deep_learning,114,4
+Çevrim nedir ve arama sırasında nasıl ele alınır?,search_algorithms,868,0
+TF-IDF nedir?,nlp,790,2
+Jupyter notebook nedir?,machine_learning,376,1
+Chaining nedir?,search_algorithms,98,3
+ELECTRA pretraining nedir?,nlp,216,3
+Loss of plasticity nedir?,optimization,446,1
+Mode collapse nedir?,deep_learning,498,0
+Missing data nasıl ele alınır?,machine_learning,489,3
+Tokenization nedir?,nlp,793,1
+CosineAnnealingLR nasıl çalışır?,optimization,147,1
+Explore-exploit tradeoff nedir?,optimization,241,1
+Self-attention nasıl hesaplanır?,deep_learning,692,2
+Game tree nedir?,search_algorithms,277,3
+Statik ve dinamik embedding arasındaki fark nedir? Açıkla.,nlp,743,1
+Regression nedir?,machine_learning,654,4
+Instruction following nedir?,nlp,359,4
+Successor function nedir?,search_algorithms,761,4
+Multicollinearity nedir?,machine_learning,517,3
+WordPiece tokenization nedir?,nlp,855,0
+Quiescence search nedir?,search_algorithms,635,2
+Additive heuristic nedir?,search_algorithms,21,3
+Classification nedir?,machine_learning,108,1
+Replanning nedir?,search_algorithms,663,2
+Adversarial search nedir?,search_algorithms,25,3
+Counterfactual explanation nedir?,machine_learning,148,2
+Padding nedir?,nlp,580,3
+Multi-armed bandit nedir?,optimization,513,4
+Iterative deepening DFS nedir?,search_algorithms,371,2
+Machine translation nasıl çalışır?,nlp,451,3
+Focal loss nedir?,optimization,269,0
+Denoising autoencoder nedir?,deep_learning,177,0
+Query expansion nedir?,nlp,633,0
+RBFS nedir?,search_algorithms,644,3
+PEFT kütüphanesi nedir?,nlp,600,2
+KKT conditions nedir?,optimization,384,1
+Slot filling nedir?,nlp,723,0
+Reward model nedir?,deep_learning,669,2
+Instance normalization nedir?,optimization,358,2
+Lion optimizer nedir?,optimization,430,3
+Feature selection nedir?,machine_learning,252,4
+ONNX nedir?,deep_learning,564,0
+Learning rate nedir? Açıkla.,optimization,415,3
+Focal loss nedir?,nlp,269,0
+Plateau nedir?,search_algorithms,608,0
+Z-score ile outlier tespiti nasıl yapılır?,machine_learning,862,0
+STRIPS nedir?,search_algorithms,757,3
+Group normalization nedir?,optimization,317,4
+Johnson algoritması nedir?,search_algorithms,374,2
+MRV heuristic nedir?,search_algorithms,512,2
+Path compression nedir?,search_algorithms,590,3
+Metin madenciliği nedir?,nlp,476,4
+Nesterov momentum nedir? Açıkla.,optimization,535,0
+LightGBM nedir? Açıkla.,machine_learning,425,3
+FLOP nedir?,deep_learning,267,4
+GAT nedir?,deep_learning,281,1
+SNLI dataset nedir?,nlp,727,3
+K değeri nasıl seçilir? Açıkla.,machine_learning,377,2
+Binary search tree nedir?,search_algorithms,79,4
+Pattern matching nedir?,search_algorithms,594,3
+Landmark heuristic nedir?,search_algorithms,404,1
+Semi-supervised NLP nedir?,nlp,701,3
+Permutation importance nedir?,machine_learning,603,4
+GloVe nedir? Açıkla.,nlp,292,1
+Bias-variance tradeoff nedir?,optimization,73,3
+N-gram nedir? Açıkla.,nlp,522,0
+NLTK nedir?,nlp,548,1
+Precision nedir?,machine_learning,618,2
+MLflow nedir?,machine_learning,496,3
+Regex nedir?,search_algorithms,653,2
+Implicit regularization nedir?,optimization,349,0
+Linear programming nedir?,optimization,428,1
+One-class SVM nedir?,machine_learning,557,4
+Quasi-Newton method nedir?,optimization,632,3
+Gradient accumulation nedir?,deep_learning,299,0
+Levenshtein mesafesi nasıl hesaplanır?,nlp,424,3
+MAPE nedir?,machine_learning,457,1
+ML pipeline nedir?,machine_learning,495,3
+Score function estimator nedir?,optimization,688,4
+Embedding modeli nasıl seçilir?,deep_learning,219,2
+Decision tree nasıl oluşturulur?,machine_learning,172,0
+Bag of words modeli nasıl çalışır? Açıkla.,nlp,49,3
+BFS ve DFS arasındaki fark nedir? Açıkla.,search_algorithms,70,4
+Mean absolute error nedir?,machine_learning,464,4
+Common Crawl'dan veri nasıl alınır?,nlp,119,4
+Euclidean distance heuristic nedir?,search_algorithms,231,4
+Stochastic gradient descent nedir?,optimization,751,2
+RMSProp nedir?,deep_learning,674,0
+Rabin-Karp nedir?,search_algorithms,637,4
+Newton method nedir?,optimization,541,2
+CTC loss nedir?,optimization,154,1
+BLEU skoru nasıl hesaplanır?,nlp,82,4
+Scree plot nedir?,machine_learning,689,4
+Semi-supervised learning nedir? Açıkla.,machine_learning,700,2
+Overfitting nasıl önlenir?,machine_learning,576,0
+Context window nedir?,deep_learning,132,1
+Minkowski distance nedir?,machine_learning,487,2
+Stochastic beam search nedir? Açıkla.,search_algorithms,749,0
+Batch inference nedir?,nlp,52,4
+Date parsing nasıl yapılır?,nlp,168,1
+Linear attention nedir?,deep_learning,427,4
+Mini-batch gradient descent nedir?,deep_learning,484,2
+Active learning NLP'de nasıl kullanılır?,nlp,13,3
+Hyperband nedir?,optimization,340,0
+IDA* nedir? Açıkla.,search_algorithms,345,0
+Optimal solution nedir?,search_algorithms,570,2
+Tabulation nedir?,search_algorithms,776,1
+Dense passage retrieval nedir?,nlp,178,4
+Common Crawl nedir?,deep_learning,118,4
+Encoder-decoder mimarisi nasıl çalışır?,deep_learning,221,3
+Confusion matrix NLP'de nasıl yorumlanır?,nlp,124,2
+Synchronous SGD nedir?,optimization,769,0
+Ray Tune nedir?,optimization,642,0
+Bagging nedir?,machine_learning,50,4
+KNN imputation nedir?,machine_learning,389,4
+Knowledge distillation nedir?,deep_learning,391,3
+Stemming nedir?,nlp,746,2
+Recall@K nedir?,nlp,647,4
+Tarjan algoritması nedir?,search_algorithms,778,1
+Benchmark nedir?,deep_learning,60,0
+Constitutional AI nedir?,deep_learning,129,0
+L2 regularization ile weight decay farkı nedir?,optimization,398,0
+FF planner nedir?,search_algorithms,258,0
+DPO nasıl çalışır?,deep_learning,202,2
+A* arama algoritması nasıl çalışır? Açıkla.,search_algorithms,2,3
+Cosine similarity ne zaman kullanılır?,deep_learning,145,2
+Dimensionality reduction nedir? Açıkla.,machine_learning,194,3
+Morphologically rich language nedir?,nlp,510,1
+Backtracking search nedir? Açıkla.,search_algorithms,48,2
+Online learning nedir?,optimization,561,4
+Clustering nedir? Açıkla.,machine_learning,111,1
+Neural machine translation nedir?,nlp,538,0
+Kernel trick nedir?,machine_learning,382,3
+Arama algoritması nedir?,search_algorithms,36,3
+Duality nedir?,optimization,205,2
+Label smoothing nedir?,optimization,400,4
+Graph search nedir?,search_algorithms,311,1
+Natural gradient nedir?,optimization,529,1
+Whisper modeli nasıl çalışır?,deep_learning,851,2
+DARTS nasıl çalışır?,optimization,158,0
+Prompt tuning nedir?,deep_learning,625,4
+Recurrent neural network nedir?,deep_learning,649,0
+Perfect hashing nedir?,search_algorithms,602,4
+Neural machine translation nedir?,deep_learning,538,0
+Self-supervised learning nedir?,machine_learning,693,0
+Stable diffusion nasıl görüntü üretir?,deep_learning,739,0
+DFS ile topological sort nasıl yapılır?,search_algorithms,184,2
+Wasserstein barycenter nedir?,optimization,841,4
+Batch normalization ne işe yarar?,deep_learning,53,3
+UCT nedir?,search_algorithms,813,3
+Gaussian Naive Bayes nedir?,machine_learning,283,1
+Contrastive loss nedir?,optimization,138,1
+ICE plot nedir?,machine_learning,344,4
+Mixed precision training nedir?,deep_learning,490,0
+A/B testing ML'de nasıl yapılır?,machine_learning,3,3
+RBF kernel nedir?,machine_learning,643,3
+Sinkhorn algoritması nedir?,optimization,721,1
+Image classification için hangi mimari kullanılır?,deep_learning,346,2
+Model registry nedir?,machine_learning,503,2
+Suffix tree nedir?,search_algorithms,763,2
+Mixup training nedir?,optimization,493,4
+JSD minimization nedir?,optimization,375,2
+Longformer nedir?,deep_learning,442,3
+Pipeline parallelism nedir?,deep_learning,605,4
+Dropout nedir ve neden kullanılır?,deep_learning,203,2
+Jensen-Shannon divergence nedir?,optimization,373,3
+Semantic segmentation ne demektir?,deep_learning,698,2
+Stemming ve lemmatization arasındaki fark nedir?,nlp,747,3
+Graph neural network nedir?,deep_learning,310,0
+Momentum optimizer nedir?,optimization,508,1
+Türkçe NLP için hangi kaynaklar mevcuttur?,nlp,810,1
+Metin veri artırma teknikleri nelerdir?,nlp,479,3
+ZeRO optimization nedir?,deep_learning,863,3
+Mutual information nedir?,machine_learning,521,2
+NMF nedir?,nlp,549,2
+Dendrogram nedir?,machine_learning,176,4
+Greedy best-first search nedir?,search_algorithms,314,4
+Question answering nedir?,nlp,634,0
+C parametresi nedir? Açıkla.,machine_learning,91,1
+Recall nedir?,machine_learning,646,1
+DFS nasıl çalışır?,search_algorithms,183,2
+Simulated annealing nedir?,optimization,719,4
+Web scraping ile veri toplama nasıl yapılır?,nlp,845,0
+LCV heuristic nedir?,search_algorithms,412,0
+Open domain QA nedir?,nlp,567,2
+Support vector nedir?,machine_learning,766,1
+Contingency planning nedir?,search_algorithms,134,4
+Gradient descent nedir? Açıkla.,optimization,304,3
+Spell checking nasıl yapılır?,nlp,737,3
+Term frequency nasıl hesaplanır?,nlp,782,4
+Transfer learning nedir?,deep_learning,799,1
+Cooldown nedir?,optimization,142,3
+Chit-chat sistemi nedir?,nlp,103,1
+Weight initialization neden önemlidir?,deep_learning,848,1
+Reinforcement learning optimizasyonu nedir?,optimization,659,3
+Human evaluation neden önemlidir?,deep_learning,338,0
+BERT fine-tuning nasıl yapılır?,nlp,63,3
+CMA-ES nedir?,optimization,112,2
+Distant supervision nedir?,nlp,196,1
+ROC curve nedir?,machine_learning,677,4
+LlamaIndex nedir?,nlp,433,0
+Saddle point nedir?,optimization,682,0
+Text generation nasıl değerlendirilir?,nlp,785,1
+Initial state nedir?,search_algorithms,357,3
+XLM-R nasıl çalışır?,nlp,859,4
+Local minimum nedir?,optimization,435,3
+Binary search ne zaman kullanılır?,search_algorithms,78,2
+NumPy nedir?,machine_learning,554,0
+Task-agnostic optimization nedir?,optimization,779,1
+Data curation neden önemlidir?,deep_learning,161,3
+Scalarization nedir?,optimization,684,0
+Soft margin SVM nedir?,machine_learning,728,4
+StepLR nedir?,optimization,748,4
+Visited set nedir?,search_algorithms,837,3
+ResNet neden atlamalı bağlantı kullanır?,deep_learning,666,1
+TorchScript nedir?,deep_learning,796,3
+OneCycleLR nedir?,optimization,560,2
+Actor-critic nedir?,optimization,14,3
+GRU ile LSTM arasındaki fark nedir?,deep_learning,318,4
+Variance reduction nedir?,optimization,828,4
+Learning rate çok büyük olursa ne olur?,optimization,419,2
+Zero-shot cross-lingual transfer nedir?,nlp,864,4
+Wasserstein distance nedir?,optimization,842,4
+Self-supervised learning nedir? Açıkla.,machine_learning,693,0
+BM25 nedir?,nlp,85,1
+Voting classifier nedir?,machine_learning,839,3
+Gradient descent nedir?,optimization,304,3
+Embedding space nedir?,deep_learning,220,4
+SAC nedir?,optimization,681,1
+ELBO nedir?,optimization,214,2
+Multi-task learning optimizasyonu nedir?,optimization,516,2
+Label encoding nedir?,machine_learning,399,3
+Patch embedding nasıl yapılır?,deep_learning,589,1
+Bridges ve articulation points nedir?,search_algorithms,90,2
+K-nearest neighbors nasıl çalışır?,machine_learning,381,2
+Branching factor nedir?,search_algorithms,89,1
+BigBird mimarisi nedir?,deep_learning,76,1
+Knowledge graph nedir?,nlp,392,4
+Global minimum nedir?,optimization,291,3
+Expectimax nedir?,search_algorithms,237,1
+Admissible heuristic nedir?,search_algorithms,23,1
+Parameter-efficient fine-tuning nedir?,deep_learning,582,3
+SVM nedir?,machine_learning,767,0
+Recursive chunking nedir?,nlp,650,1
+Standardization nedir?,machine_learning,741,1
+Loss landscape nedir?,optimization,445,0
+Kruskal algoritması nedir?,search_algorithms,395,0
+Data labeling nasıl yapılır?,nlp,164,4
+BPE algoritması nasıl çalışır?,deep_learning,88,0
+Rotary positional embedding nedir?,deep_learning,678,4
+IDA* nedir?,search_algorithms,345,0
+FastText neden alt kelime kullanır? Açıkla.,nlp,248,3
+Suffix array nedir?,search_algorithms,762,0
+Local search nedir? Açıkla.,search_algorithms,437,4
+LAMB optimizer nedir?,optimization,403,1
+AdaDelta nedir? Açıkla.,optimization,16,0
+Document clustering nedir?,nlp,199,3
+Datasets kütüphanesi nasıl kullanılır?,nlp,167,0
+AdaGrad nedir?,optimization,17,4
+Reranking nedir?,deep_learning,665,0
+Deasciification nedir?,nlp,170,4
+SEP token nedir?,nlp,705,2
+Silhouette score nedir?,machine_learning,717,3
+Euclidean distance nedir?,machine_learning,230,2
+NLP için benchmark dataset nedir?,nlp,543,1
+Point cloud işleme için hangi ağlar kullanılır?,deep_learning,610,1
+Model evaluation metrikleri nelerdir?,machine_learning,499,4
+Arc consistency nedir?,search_algorithms,37,0
+Zero-sum game nedir?,search_algorithms,866,4
+Accuracy nedir?,machine_learning,11,4
+Ensemble method nedir?,machine_learning,224,0
+Dialogue system nedir?,nlp,186,2
+TextRank algoritması nedir?,nlp,788,4
+Momentum optimizer nasıl çalışır?,deep_learning,508,1
+Variable ordering heuristic nedir?,search_algorithms,827,3
+Bellman-Ford nedir?,search_algorithms,59,4
+Continual learning nedir?,deep_learning,135,0
+ICA nedir?,machine_learning,343,1
+Pattern database heuristic nedir?,search_algorithms,593,4
+Adam optimizer nasıl çalışır?,optimization,18,2
+Mean average precision nedir?,nlp,465,3
+Tokenization nasıl yapılır?,deep_learning,793,1
+L-BFGS nedir?,optimization,396,1
+Informed search nedir?,search_algorithms,356,0
+Binary search nedir?,search_algorithms,78,2
+Loss function nedir?,optimization,444,2
+Max heuristic nedir?,search_algorithms,460,2
+Isolation forest nedir?,machine_learning,368,3
+DeBERTa nedir?,nlp,171,3
+Union by rank nedir?,search_algorithms,822,3
+Lemmatization nedir?,nlp,423,4
+Boyer-Moore nedir?,search_algorithms,87,0
+GPT modeli nasıl çalışır?,deep_learning,297,3
+Dijkstra algoritması nedir?,search_algorithms,190,1
+Matrix chain multiplication nedir?,search_algorithms,459,2
+Subword tokenization nedir?,deep_learning,760,4
+Generator ve discriminator nasıl birlikte çalışır?,deep_learning,287,2
+Min-conflicts algoritması nedir?,search_algorithms,482,4
+Heuristic fonksiyon nedir? Açıkla.,search_algorithms,327,0
+Label smoothing nedir?,deep_learning,400,4
+Mel spectrogram nedir?,deep_learning,468,3
+Huber loss nedir?,optimization,336,0
+PDDL nedir?,search_algorithms,598,3
+Text-to-speech nasıl yapılır?,deep_learning,787,2
+Ontology nedir?,nlp,565,1
+MobileNet neden hafiftir?,deep_learning,497,3
+BERTScore nedir?,deep_learning,65,0
+Langchain nedir?,nlp,405,0
+Class weight nedir?,nlp,106,2
+Graph traversal nedir?,search_algorithms,312,1
+BERTopic nedir?,nlp,64,0
+Instruction tuning nedir?,deep_learning,360,3
+Positional encoding neden gereklidir?,deep_learning,614,3
+Gradient compression nedir?,optimization,302,1
+He initialization neden ReLU için iyidir?,deep_learning,324,4
+ColBERT nasıl çalışır?,nlp,117,2
+Thompson sampling nedir?,optimization,791,3
+Hill climbing nedir? Açıkla.,search_algorithms,331,1
+Complete algorithm nedir?,search_algorithms,120,4
+NLP model monitoring nedir?,nlp,545,0
+Learning rate nedir?,optimization,415,3
+Logistic regression NLP'de nasıl kullanılır?,nlp,439,4
+Plateau nedir? Açıkla.,search_algorithms,608,0
+Bi-encoder nedir?,deep_learning,72,2
+Synonym replacement nedir?,nlp,770,4
+Makine öğrenmesi nedir?,machine_learning,453,0
+KMP algoritması nedir?,search_algorithms,386,2
+Bayesian optimization nedir?,optimization,57,3
+Hinge loss nedir?,optimization,332,0
+Grad-CAM nasıl çalışır?,deep_learning,298,4
+A* optimal midir?,search_algorithms,6,1
+Retrieval augmented generation nedir?,deep_learning,668,1
+Sharp minimum nedir?,optimization,712,4
+Multilingual tokenizer nedir?,nlp,519,2
+GloVe nedir?,nlp,292,1
+Few-shot prompting nasıl yapılır?,deep_learning,257,3
+Learning rate çok küçük olursa ne olur? Açıkla.,optimization,420,1
+Pipeline scikit-learn'de nasıl kullanılır?,machine_learning,606,0
+Steepest ascent hill climbing nedir? Açıkla.,search_algorithms,745,1
+Open information extraction nedir?,nlp,568,1
+Uninformed search nedir?,search_algorithms,821,2
+Gaussian mixture model nedir?,machine_learning,282,4
+Uniform cost search nedir?,search_algorithms,819,1
+TRPO nedir?,optimization,807,4
+Ring AllReduce nasıl çalışır?,optimization,671,1
+Data drift nedir?,machine_learning,162,0
+Lagrange multiplier nedir?,optimization,401,0
+Meta-learning optimizasyonu nedir?,optimization,473,2
+IMDb sentiment dataset nedir?,nlp,348,0
+CBOW ve Skip-gram arasındaki fark nedir?,nlp,96,2
+Traveling salesman problem nedir?,search_algorithms,801,0
+Logistic regression nedir?,machine_learning,438,2
+One-hot encoding nedir?,machine_learning,559,1
+Contextual bandit nedir?,optimization,133,4
+Topic modeling nedir?,nlp,794,1
+In-context learning nedir?,deep_learning,352,2
+Time complexity nedir?,search_algorithms,792,0
+Neural ODE nedir?,deep_learning,540,0
+Mean absolute error nedir?,optimization,464,4
+End-to-end NLP sistemi nasıl kurulur?,nlp,222,1
+Batch normalization optimizasyonu nasıl kolaylaştırır?,optimization,54,2
+ML deployment nedir?,machine_learning,494,2
+Zeroth order optimization nedir?,optimization,867,1
+Stochastic optimization nedir?,optimization,752,1
+Optimal substructure nedir?,search_algorithms,571,2
+GraphPlan nedir?,search_algorithms,313,1
+Chinchilla scaling nedir?,deep_learning,102,2
+K-fold cross-validation nasıl çalışır?,machine_learning,379,1
+Streaming inference nedir?,nlp,755,0
+Neural information retrieval nedir?,nlp,537,4
+AVL tree nedir?,search_algorithms,45,2
+LayoutLM nedir?,nlp,411,1
+Mirror descent nedir?,optimization,488,3
+Code-switching nedir?,nlp,115,4
+RMSE nedir?,machine_learning,673,2
+YAKE nedir?,nlp,860,0
+Random forest nedir? Açıkla.,machine_learning,638,0
+Game theory nedir?,search_algorithms,276,4
+Policy gradient nedir?,optimization,611,1
+GAN nedir?,deep_learning,279,1
+Progressive neural networks nedir?,optimization,624,1
+Early stopping nedir?,deep_learning,208,0
+T5 modeli nasıl çalışır?,nlp,773,1
+Generalization ile optimizasyon ilişkisi nedir?,optimization,285,2
+Model serving nedir?,deep_learning,506,4
+Min-max normalization nedir?,machine_learning,483,1
+LSA nedir?,nlp,449,2
+spaCy nedir?,nlp,731,0
+Manhattan distance heuristic olarak nasıl kullanılır? Açıkla.,search_algorithms,456,1
+Sparse retrieval nedir?,deep_learning,733,4
+Mini-batch gradient descent nedir?,optimization,484,2
+Catastrophic forgetting nedir?,optimization,93,3
+ImageNet neden önemlidir?,deep_learning,347,1
+SHAP nedir?,machine_learning,710,2
+Support vector nedir? Açıkla.,machine_learning,766,1
+SMA* nedir?,search_algorithms,724,1
+Decision tree nasıl oluşturulur? Açıkla.,machine_learning,172,0
+Scikit-learn nedir?,machine_learning,686,3
+GPT-2 ile GPT-3 arasındaki fark nedir?,nlp,296,4
+Nesterov momentum nedir?,deep_learning,535,0
+Minimax nedir?,search_algorithms,485,2
+Style loss nedir?,optimization,759,2
+DBSCAN nedir?,machine_learning,169,4
+Fine-tuning nasıl yapılır?,deep_learning,260,3
+Genetic algorithm nedir?,optimization,288,2
+Forward checking nedir? Açıkla.,search_algorithms,271,3
+Negative cycle nedir?,search_algorithms,533,2
+Cross-entropy loss nasıl hesaplanır?,optimization,150,0
+Imputation nedir?,machine_learning,351,2
+AllReduce nedir?,optimization,31,2
+LDA nasıl çalışır?,nlp,413,1
+Weak supervision nedir?,nlp,844,2
+WebText dataset nedir?,deep_learning,846,3
+Proximal gradient nedir?,optimization,626,1
+CBOW ve Skip-gram arasındaki fark nedir? Açıkla.,nlp,96,2
+K-FAC nedir?,optimization,378,1
+Transformer mimarisi neden devrim yarattı?,deep_learning,800,4
+KL divergence nedir?,optimization,385,3
+AlphaGo'da arama nasıl kullanıldı?,search_algorithms,33,4
+Feature extraction nedir?,machine_learning,249,2
+Manhattan distance nedir?,machine_learning,455,2
+Regularization teknikleri nelerdir?,deep_learning,656,4
+EDA teknikleri nelerdir?,nlp,209,3
+GoogLeNet'in Inception modülü nedir?,deep_learning,295,2
+AUC nedir?,machine_learning,42,2
+Ses sınıflandırma nasıl yapılır?,deep_learning,707,1
+WGAN nasıl çalışır?,optimization,850,4
+Beta1 ve beta2 parametreleri nedir?,optimization,67,0
+Manhattan distance heuristic olarak nasıl kullanılır?,search_algorithms,456,1
+Hugging Face Transformers nedir?,nlp,337,1
+CoNLL-2003 nedir?,nlp,125,3
+Random search nedir?,optimization,640,3
+N-gram nedir?,nlp,522,0
+Text summarization nedir?,nlp,786,0
+Particle swarm optimization nedir?,optimization,588,3
+Pretraining ve finetuning arasındaki fark nedir?,deep_learning,621,0
+Inverse document frequency nedir? Açıkla.,nlp,363,4
+Feature map nedir?,deep_learning,250,3
+Forward checking nedir?,search_algorithms,271,3
+Heuristic fonksiyon nedir?,search_algorithms,327,0
+LAMA planner nedir?,search_algorithms,402,3
+Gradient clipping nasıl uygulanır?,optimization,301,3
+NLP model deployment nasıl yapılır?,nlp,544,0
+Synthetic data nedir?,deep_learning,771,1
+Arc consistency nedir? Açıkla.,search_algorithms,37,0
+Learning rate scheduler nedir?,optimization,418,3
+Deduplication nedir?,deep_learning,173,0
+Red-black tree nedir?,search_algorithms,651,0
+Dijkstra ile A* arasındaki fark nedir?,search_algorithms,191,3
+EM algoritması nedir?,machine_learning,217,0
+Weights & Biases nedir?,machine_learning,849,1
+Outlier nedir?,machine_learning,575,0
+Ensemble learning derin öğrenmede nasıl uygulanır?,deep_learning,223,1
+String matching nedir?,search_algorithms,756,2
+Eigenvalue ve eigenvector nedir?,machine_learning,213,1
+Form parsing nedir?,nlp,270,2
+AdaBoost nasıl çalışır?,machine_learning,15,3
+B-tree nedir?,search_algorithms,46,1
+Accelerate kütüphanesi nedir?,nlp,10,1
+Multi-head attention nedir?,deep_learning,514,2
+Long context modeli nedir?,deep_learning,440,1
+Triplet loss nedir?,optimization,806,3
+Hallucination nedir ve nasıl azaltılır?,deep_learning,319,3
+Adam optimizer nasıl çalışır? Açıkla.,optimization,18,2
+BERT nasıl eğitilir?,deep_learning,62,4
+Chain of thought prompting nedir?,deep_learning,97,3
+Train-test split nasıl yapılır?,machine_learning,798,2
+Heuristic search planning nedir?,search_algorithms,328,2
+Supervised learning nedir?,machine_learning,765,1
+Dice loss nedir?,optimization,187,1
+Convex optimizasyon nedir?,optimization,141,2
+AdaBoost nasıl çalışır? Açıkla.,machine_learning,15,3
+Lowercasing neden yapılır?,nlp,448,1
+ALiBi nedir?,deep_learning,29,3
+REST API ile NLP modeli nasıl sunulur?,nlp,667,4
+BFS nasıl çalışır?,search_algorithms,68,4
+Skip connection neden faydalıdır?,deep_learning,722,0
+Unigram tokenization nedir?,nlp,820,4
+Explained variance ratio nedir?,machine_learning,239,4
+Hierarchical planning nedir?,search_algorithms,330,1
+Quantization nedir?,deep_learning,631,2
+Steepest ascent hill climbing nedir?,search_algorithms,745,1
+Gini impurity nedir? Açıkla.,machine_learning,290,3
+Admissible heuristic nedir? Açıkla.,search_algorithms,23,1
+Lion optimizer nedir? Açıkla.,optimization,430,3
+FastText neden alt kelime kullanır?,nlp,248,3
+F1 skoru nedir?,nlp,245,3
+POS tagging nedir?,nlp,613,3
+Attention mask nedir?,nlp,40,2
+mBERT nedir?,nlp,462,4
+SAT planning nedir?,search_algorithms,683,2
+Hill climbing nedir?,search_algorithms,331,1
+Neural network görselleştirme nasıl yapılır?,deep_learning,539,4
+CTC loss nedir?,deep_learning,154,1
+Bidirectional A* nedir?,search_algorithms,74,4
+Reformer nasıl çalışır?,deep_learning,652,2
+Model interpretability nedir?,deep_learning,500,3
+Abbreviation expansion nasıl yapılır?,nlp,7,2
+Bidirectional search nedir? Açıkla.,search_algorithms,75,2
+Vanishing gradient problemi nedir?,deep_learning,826,2
+Local maximum problemi nedir?,search_algorithms,434,0
+Metin denetleme için hangi araçlar kullanılır?,nlp,475,4
+Multi-objective optimization nedir?,optimization,515,1
+Experiment tracking nedir?,machine_learning,238,0
+KNN'de mesafe ölçütleri nelerdir?,machine_learning,388,4
+ALBERT neden daha küçüktür?,nlp,27,2
+Learning to rank nedir?,nlp,421,3
+TSP için hangi yaklaşımlar kullanılır?,search_algorithms,808,0
+C parametresi nedir?,machine_learning,91,1
+20 Newsgroups dataset nedir?,nlp,0,0
+Target encoding nedir?,machine_learning,777,3
+Gradient boosting nedir?,machine_learning,300,2
+Gradient penalty nedir?,optimization,306,1
+Wrapper method nedir?,machine_learning,856,4
+PCGrad nedir?,optimization,596,3
+Triplet loss nedir?,deep_learning,806,3
+Mixup augmentation nasıl çalışır?,deep_learning,492,0
+Reparameterization trick nedir?,optimization,662,2
+A* complete midir?,search_algorithms,5,1
+Exploding gradient nasıl önlenir?,deep_learning,240,2
+Siamese network nedir?,deep_learning,715,0
+Planning graph nedir?,search_algorithms,607,3
+Model selection nasıl yapılır?,optimization,505,2
+Number normalization nedir?,nlp,553,1
+Mixture of experts nedir?,deep_learning,491,2
+Depth of solution nedir?,search_algorithms,181,3
+Kosaraju algoritması nedir?,search_algorithms,394,4
+Paraphrase detection nedir?,nlp,584,4
+Bernoulli Naive Bayes nedir?,machine_learning,61,0
+Statik ve dinamik embedding arasındaki fark nedir?,nlp,743,1
+Metin ön işleme adımları nelerdir?,nlp,480,2
+Topological sort nedir?,search_algorithms,795,4
+PPO nedir?,optimization,615,2
+REINFORCE estimator nedir?,optimization,657,0
+State space nedir?,search_algorithms,742,1
+DFS nasıl çalışır? Açıkla.,search_algorithms,183,2
+Gradient clipping nedir?,deep_learning,301,3
+Vision Transformer nedir?,deep_learning,836,4
+Clustering nedir?,machine_learning,111,1
+RMSProp nedir? Açıkla.,optimization,674,0
+Space complexity nedir?,search_algorithms,730,0
+Stochastic gradient descent nedir? Açıkla.,optimization,751,2
+Cross-lingual transfer nedir?,deep_learning,152,2
+AdaDelta nedir?,optimization,16,0
+Intent recognition nedir?,nlp,362,0
+Hard voting ve soft voting farkı nedir?,machine_learning,321,0
+Dimensionality reduction nedir?,machine_learning,194,3
+Makine öğrenmesi nedir? Açıkla.,machine_learning,453,0
+Data parallelism nedir?,deep_learning,166,1
+Warm-up neden faydalıdır?,deep_learning,840,2
+Convex hull nedir?,optimization,140,0
+Disjoint set nedir?,search_algorithms,195,3
+BFS ve DFS arasındaki fark nedir?,search_algorithms,70,4
+Bagging nedir? Açıkla.,machine_learning,50,4
+Layer normalization nedir?,optimization,410,3
+Second order optimization nedir?,optimization,691,4
+Goal state nedir?,search_algorithms,294,1
+Cross-validation nedir?,machine_learning,153,3
+Contrastive learning nedir?,deep_learning,137,3
+Metin sınıflandırma için veri dengesizliği nasıl ele alınır?,nlp,478,1
+R-squared nedir?,machine_learning,636,4
+Pareto optimal nedir?,optimization,585,3
+Momentum optimizer nedir? Açıkla.,optimization,508,1
+Degree heuristic nedir?,search_algorithms,174,0
+Aspect-based sentiment analysis nedir?,nlp,38,2
+Agglutinative language NLP'de neden zordur?,nlp,26,3
+Oversampling nedir?,machine_learning,579,3
+Semantic search nasıl çalışır?,deep_learning,697,2
+Distributed optimization nedir?,optimization,198,4
+Entropic regularization nedir?,optimization,226,3
+Edit distance DP ile nasıl hesaplanır?,search_algorithms,211,0
+DistilBERT nasıl çalışır?,nlp,197,4
+Patience parametresi nedir?,optimization,592,0
+Ridge nedir? Açıkla.,search_algorithms,670,1
+Tokenization nedir? Açıkla.,nlp,793,1
+Pooling nedir?,deep_learning,612,4
+Euler path nedir?,search_algorithms,232,4
+BLEU skoru nedir?,deep_learning,82,4
+LIME nedir?,machine_learning,426,0
+DAG'da en kısa yol nasıl bulunur?,search_algorithms,157,3
+Dependency parsing nedir?,nlp,180,1
+Hessian matrix nedir?,optimization,325,0
+SMOTE nedir?,machine_learning,725,1
+Model versioning nedir?,machine_learning,507,1
+Perplexity nedir?,deep_learning,604,4
+Natural language inference nedir?,nlp,530,3
+Euclidean distance heuristic nedir? Açıkla.,search_algorithms,231,4
+Frozen layers ne anlama gelir?,deep_learning,275,1
+Uncertainty-based weighting nedir?,optimization,815,3
+Correlation matrix nedir?,machine_learning,144,1
+Pruning ile model nasıl küçültülür?,deep_learning,627,0
+Simulated annealing nedir? Açıkla.,search_algorithms,719,4
+ADMM nedir?,optimization,24,2
+Non-convex optimizasyon nedir?,optimization,551,1
+Face recognition nasıl yapılır?,deep_learning,246,3
+Edit distance nedir?,nlp,210,3
+Trie nedir?,search_algorithms,803,1
+Undersampling nedir?,machine_learning,817,3
+Compute optimal training nedir?,deep_learning,121,1
+Local search nedir?,search_algorithms,437,4
+Prefix tuning nedir?,deep_learning,620,1
+Informed search nedir? Açıkla.,search_algorithms,356,0
+Consistent heuristic nedir?,search_algorithms,127,4
+One-class SVM anomali tespiti için nasıl kullanılır?,machine_learning,558,0
+Finite automaton nedir?,search_algorithms,261,2
+Jaccard similarity nedir?,nlp,372,4
+Receptive field nasıl hesaplanır?,deep_learning,648,3
+A/B testing NLP'de nasıl yapılır?,nlp,4,2
+Nesterov momentum nedir?,optimization,535,0
+Score-based generative model nedir?,deep_learning,687,0
+Weight decay nedir?,deep_learning,847,0
+Filter method nedir?,machine_learning,259,3
+VIF nedir?,machine_learning,835,2
+Mean squared error nedir?,machine_learning,467,4
+Meta-learning nedir?,deep_learning,472,4
+Neural architecture search nasıl yapılır?,optimization,536,2
+Gradient clipping nedir?,optimization,301,3
+Blue-green deployment nedir?,machine_learning,84,3
+Wikipedia dump nasıl işlenir?,nlp,853,2
+NT-Xent loss nedir?,optimization,552,4
+Stratified k-fold nedir?,machine_learning,754,2
+PDB nedir?,search_algorithms,597,1
+Cyclical learning rate nedir?,deep_learning,156,2
+FP16 ve BF16 farkı nedir?,deep_learning,272,1
+LARS optimizer nedir?,optimization,408,4
+Robust scaling nedir?,machine_learning,676,1
+Event detection nedir?,nlp,234,0
+Gradient free optimization nedir?,optimization,305,0
+Epsilon parametresi neden gereklidir? Açıkla.,optimization,228,1
+Mini-batch gradient descent nedir? Açıkla.,optimization,484,2
+Sparse attention nedir?,deep_learning,732,1
+Shadow deployment nedir?,machine_learning,708,1
+Constituency parsing nedir?,nlp,128,1
+Supervised learning nedir? Açıkla.,machine_learning,765,1
+PR curve nedir?,machine_learning,617,2
+CLS token ne işe yarar?,nlp,110,0
+Textual entailment nedir?,nlp,789,0
+Regret minimization nedir?,optimization,655,4
+Partial dependence plot nedir?,machine_learning,586,1
+NLP pipeline nedir?,nlp,546,0
+Minimum spanning tree nedir?,search_algorithms,486,0
+3D CNN nedir?,deep_learning,1,3
+Prim algoritması nedir?,search_algorithms,622,4
+Diffusion model nedir?,deep_learning,189,3
+Hierarchical clustering nedir?,machine_learning,329,3
+Model interpretability nedir?,machine_learning,500,3
+Action recognition nasıl çalışır?,deep_learning,12,2
+Sigmoid ve tanh arasındaki fark nedir?,deep_learning,716,1
+BFS nasıl çalışır? Açıkla.,search_algorithms,68,4
+Equalized odds nedir?,machine_learning,229,2
+Reading comprehension nedir?,nlp,645,0
+Frank-Wolfe algoritması nedir?,optimization,273,3
+Unsupervised learning nedir?,machine_learning,824,4
+U-Net mimarisi ne için kullanılır?,deep_learning,811,4
+Veri kayması nasıl tespit edilir?,nlp,832,4
+Stochastic beam search nedir?,search_algorithms,749,0
+Statistical machine translation nedir?,nlp,744,2
+Metin benzerliği nasıl ölçülür?,nlp,474,2
+Multilingual model nedir?,deep_learning,518,2
+Overfitting ve underfitting nedir?,optimization,577,3
+UCB algoritması nedir?,optimization,812,4
+Perceptual loss nedir?,optimization,601,0
+Backtracking search nedir?,search_algorithms,48,2
+Iterative deepening DFS nedir? Açıkla.,search_algorithms,371,2
+Type I ve Type II error nedir?,machine_learning,809,1
+Frontier nedir?,search_algorithms,274,0
+Semantic chunking nedir?,nlp,695,0
+Anchors nedir?,machine_learning,34,0
+Word2Vec nasıl eğitilir?,nlp,854,0
+Feature scaling nedir?,machine_learning,251,0
+Heuristic evaluation function nedir?,search_algorithms,326,3
+Boosting nedir? Açıkla.,machine_learning,86,2
+Single source shortest path nedir?,search_algorithms,720,3
+Mean squared error nedir?,optimization,467,4
+XGBoost nedir?,machine_learning,858,0
+Continual learning optimizasyonu nedir?,optimization,136,0
+DFS zaman karmaşıklığı nedir?,search_algorithms,185,0
+ROUGE skoru nedir?,deep_learning,680,4
+Primal ve dual problem nedir?,optimization,623,1
+Black box optimization nedir?,optimization,80,1
+Leave-one-out cross-validation nedir?,machine_learning,422,1
+Flash attention nedir?,deep_learning,265,1
+Vocabulary size nasıl seçilir?,deep_learning,838,3
+MAML nasıl çalışır?,optimization,454,0
+Video sınıflandırma nasıl yapılır?,deep_learning,834,0
+Sophia optimizer nedir?,optimization,729,2
+Batch prediction nedir?,machine_learning,55,0
+Batch size seçimi nasıl yapılır?,deep_learning,56,0
+Stochastic game nedir?,search_algorithms,750,0
+Shortest path problem nedir?,search_algorithms,713,4
+Information extraction nedir?,nlp,353,4
+CLIP modeli nasıl çalışır?,deep_learning,109,2
+Semantic role labeling nedir?,nlp,696,2
+Evaluate kütüphanesi nedir?,nlp,233,2
+Information retrieval nedir?,nlp,355,3
+Bidirectional search nedir?,search_algorithms,75,2
+YOLO algoritması nasıl çalışır?,deep_learning,861,4
+Asynchronous SGD nedir?,optimization,39,1
+Self-training nedir?,nlp,694,3
+Gini impurity nedir?,machine_learning,290,3
+CNN nasıl çalışır?,deep_learning,113,0
+Knowledge consolidation nedir?,optimization,390,2
+Loss weighting nedir?,optimization,447,0
+Sentence transformer nedir?,deep_learning,702,2
+K-nearest neighbors nasıl çalışır? Açıkla.,machine_learning,381,2
+MRR nedir?,nlp,511,0
+AC-3 algoritması nedir?,search_algorithms,9,3
+Best-first search nedir? Açıkla.,search_algorithms,66,3
+Overlapping subproblems nedir?,search_algorithms,578,3
+Gamma parametresi nedir? Açıkla.,machine_learning,278,0
+Variable ordering heuristic nedir? Açıkla.,search_algorithms,827,3
+Metin normalizasyon nedir?,nlp,477,1
+Multinomial Naive Bayes nedir?,machine_learning,520,4
+SHAP değerleri nedir?,deep_learning,711,2
+Lipschitz constraint nedir?,optimization,431,3
+Quality filtering nedir?,deep_learning,630,4
+Information gain nedir? Açıkla.,machine_learning,354,1
+Dropout regularization olarak nasıl çalışır?,optimization,204,2
+Alpha-beta pruning nedir?,search_algorithms,32,0
+Model monitoring nedir?,machine_learning,501,1
+Model retraining nedir?,machine_learning,504,2
+Max pooling ile average pooling arasındaki fark nedir?,deep_learning,461,4
+Open addressing nedir?,search_algorithms,566,4
+Hybrid search nedir?,deep_learning,339,2
+GAN loss nedir?,optimization,280,4
+Negamax nedir?,search_algorithms,532,4
+AC-3 algoritması nedir? Açıkla.,search_algorithms,9,3
+HTN planning nedir?,search_algorithms,335,0
+LDA boyut indirgeme nedir?,machine_learning,414,2
+XGBoost nedir? Açıkla.,machine_learning,858,0
+Coin change problemi nedir?,search_algorithms,116,2
+Unsupervised learning nedir? Açıkla.,machine_learning,824,4
+Nash equilibrium nedir?,search_algorithms,528,1
+MICE nedir?,machine_learning,481,4
+Speech recognition için hangi modeller kullanılır?,deep_learning,736,1
+Concept drift nedir?,machine_learning,122,0
+Constraint satisfaction problem nedir?,search_algorithms,131,2
+VGG mimarisi nasıl çalışır?,deep_learning,833,0
+FISTA nedir?,optimization,263,0
+Cosine similarity NLP'de nasıl kullanılır?,nlp,146,1
+EWC nedir?,optimization,236,0
+Evolutionary optimization nedir?,optimization,235,3
+Merge and shrink nedir?,search_algorithms,470,1
+Term frequency nasıl hesaplanır? Açıkla.,nlp,782,4
+Word2Vec nasıl eğitilir? Açıkla.,nlp,854,0
+GCN nasıl çalışır?,deep_learning,284,4
+Linear regression nasıl çalışır?,machine_learning,429,2
+Classical planning nedir?,search_algorithms,107,1
+Mean imputation nedir?,machine_learning,466,2
+A* arama algoritması nasıl çalışır?,search_algorithms,2,3
+Online planning nedir?,search_algorithms,562,0
+K-means clustering nasıl çalışır?,machine_learning,380,3
+Vector database nedir?,deep_learning,831,0
+Dilated convolution nedir?,deep_learning,193,4
+EfficientNet nasıl ölçeklenir?,deep_learning,212,2
+Regression nedir? Açıkla.,machine_learning,654,4
+AdaGrad nasıl çalışır?,deep_learning,17,4
+Gradient quantization nedir?,optimization,307,4
+Simplex method nedir?,optimization,718,0
+LoRA nasıl çalışır?,deep_learning,443,2
+Connected components nedir?,search_algorithms,126,1
+MCTS nasıl çalışır?,search_algorithms,463,1
+Epsilon parametresi neden gereklidir?,optimization,228,1
+LAMB optimizer nedir? Açıkla.,optimization,403,1
+IoU loss nedir?,optimization,366,4
+LARS optimizer nedir? Açıkla.,optimization,408,4
+Plotly nedir?,machine_learning,609,3
+Punctuation removal nedir?,nlp,629,2
+GradNorm nedir?,optimization,308,4
+Greedy best-first search nedir? Açıkla.,search_algorithms,314,4
+Matplotlib ile görselleştirme nasıl yapılır?,machine_learning,458,0
+ROUGE-L nedir?,nlp,679,1
+Genetic algorithm arama olarak nasıl kullanılır? Açıkla.,search_algorithms,289,0
+Unicode normalization nedir?,nlp,818,0
+RLHF nedir?,deep_learning,672,4
+Hyperparameter optimization nedir?,optimization,341,2
+Autoencoder boyut indirgeme için nasıl kullanılır?,machine_learning,43,0
+Learning rate çok küçük olursa ne olur?,optimization,420,1
+Data augmentation optimizasyona nasıl yardımcı olur?,optimization,160,0
+Underfitting nasıl önlenir?,machine_learning,816,3
+NER için hangi modeller kullanılır?,nlp,534,2
+Oversampling nedir?,nlp,579,3
+Algorithmic bias nedir?,machine_learning,28,1
+Control variate nedir?,optimization,139,3
+Named entity recognition nasıl çalışır?,nlp,526,0
+Message passing nedir?,deep_learning,471,1
+Language detection nasıl yapılır?,nlp,406,4
+RMSProp nedir?,optimization,674,0
+SMOTE metin verisi için kullanılabilir mi?,nlp,726,2
+Ridge nedir?,search_algorithms,670,1
+SMA* nedir? Açıkla.,search_algorithms,724,1
+Tree search nedir?,search_algorithms,802,4
+Generative QA nasıl çalışır?,nlp,286,0
+Zero-shot learning nedir?,deep_learning,865,1
+Soft margin SVM nedir? Açıkla.,machine_learning,728,4
+Gradient boosting nedir? Açıkla.,machine_learning,300,2
+Floyd-Warshall nedir?,search_algorithms,268,2
+Pseudo labeling nedir?,nlp,628,4
+IQR yöntemi ile outlier tespiti nasıl yapılır?,machine_learning,367,0
+Naive Bayes metin sınıflandırması nasıl çalışır?,nlp,525,3
+Optimal transport nedir?,optimization,572,3
+Local outlier factor nedir?,machine_learning,436,0
+UMAP nedir?,machine_learning,814,3
+Cross-lingual NLP nedir?,nlp,151,0
+Wikidata nedir?,nlp,852,2
+Optuna nedir?,optimization,573,4
+Semantic similarity nasıl ölçülür?,deep_learning,699,0
+Constraint satisfaction problem nedir? Açıkla.,search_algorithms,131,2
+DVC nedir?,machine_learning,206,3
+Reptile algoritması nedir?,optimization,664,4
+SuperGLUE nedir?,deep_learning,764,4
+Hash collision nedir?,search_algorithms,322,2
+CatBoost nedir?,machine_learning,94,1
+Optical flow nedir?,deep_learning,569,1
+Embedded method nedir?,machine_learning,218,4
+Listwise deletion nedir?,machine_learning,432,4
+Uniform cost search nedir? Açıkla.,search_algorithms,819,1
+Grammar checking nasıl çalışır?,nlp,309,4
+Confusion matrix nedir?,machine_learning,123,4
+Stop word nedir?,nlp,753,2
+PDFden metin çıkarma nasıl yapılır?,nlp,599,3
+NDCG nedir?,nlp,531,1
+Siamese BERT nedir?,deep_learning,714,1
+Inverted index nedir?,nlp,364,1
+BFS zaman karmaşıklığı nedir?,search_algorithms,71,4
+PCA nedir?,machine_learning,595,4
+Early stopping nasıl çalışır?,optimization,208,0
+Partial order planning nedir?,search_algorithms,587,4
+Abstraction nedir?,search_algorithms,8,3
+CutMix nedir?,deep_learning,155,0
+Hamiltonian path nedir?,search_algorithms,320,3
+Consistent heuristic nedir? Açıkla.,search_algorithms,127,4
+Union-Find nedir?,search_algorithms,823,4
+Learning rate schedular nedir?,deep_learning,417,3
+BART nedir?,nlp,51,3
+Kernel trick nedir? Açıkla.,machine_learning,382,3
+Extractive QA nasıl çalışır?,nlp,242,3
+Data leakage nedir?,machine_learning,165,3
+Depthwise separable convolution nedir?,deep_learning,182,3
+Temporal convolution network nedir?,deep_learning,781,2
+Blending nedir?,machine_learning,81,3
+Checkpoint nedir?,deep_learning,100,3
+AdaGrad nedir? Açıkla.,optimization,17,4
+Invoice processing nasıl yapılır?,nlp,365,3
+Strongly connected components nedir?,search_algorithms,758,1
+Hash table arama nedir?,search_algorithms,323,3
+K değeri nasıl seçilir?,machine_learning,377,2
+Elbow method nedir?,machine_learning,215,2
+Path cost nedir?,search_algorithms,591,3
+ChatGPT nasıl eğitildi?,nlp,99,3
+ISTA nedir?,optimization,369,1
+Hyperparameter tuning nasıl yapılır?,deep_learning,342,1
+Entity linking nedir?,nlp,225,4
+SentencePiece nedir?,deep_learning,703,4
+Gradient conflict nedir?,optimization,303,1
+Grid search nedir?,optimization,315,2
+CI/CD for ML nedir?,machine_learning,104,3
+Layer normalization nasıl çalışır?,deep_learning,410,3
+Beam search nedir?,search_algorithms,58,2
+HTML tag temizleme nasıl yapılır?,nlp,334,2
+Boosting nedir?,machine_learning,86,2
+Macro ve micro averaging farkı nedir?,nlp,452,3
+All pairs shortest path nedir?,search_algorithms,30,1
+Doküman anlama nedir?,nlp,200,0
+L1 ve L2 regularization arasındaki fark nedir?,deep_learning,397,1
+TF-IDF nedir? Açıkla.,nlp,790,2
+Adam optimizer'ın avantajı nedir?,deep_learning,19,4
+Beam search nedir? Açıkla.,search_algorithms,58,2
+Latency ve throughput nedir?,nlp,409,2
+Entropy karar ağacında nasıl kullanılır? Açıkla.,machine_learning,227,4
+Coreference resolution nedir?,nlp,143,3
+Dense retrieval nedir?,deep_learning,179,3
+Arama algoritması nedir? Açıkla.,search_algorithms,36,3
+NLP projelerinde hata analizi nasıl yapılır?,nlp,547,2
+RBFS nedir? Açıkla.,search_algorithms,644,3
+Class imbalance nedir?,machine_learning,105,3
+Cross-encoder nedir?,deep_learning,149,1
+Simulated annealing nedir?,search_algorithms,719,4
+Logistic regression nedir? Açıkla.,machine_learning,438,2
+ReLU aktivasyon fonksiyonu nedir?,deep_learning,661,4
+Dynamic programming ile arama nedir?,search_algorithms,207,0
+Genetic algorithm arama olarak nasıl kullanılır?,search_algorithms,289,0
+Special token nedir?,nlp,734,1
+Semi-supervised learning nedir?,machine_learning,700,2
+Flat minimum nedir?,optimization,266,2
+SVM ile metin sınıflandırması nasıl yapılır?,nlp,768,2
+Learning rate finder nasıl çalışır?,optimization,416,1
+Local maximum problemi nedir? Açıkla.,search_algorithms,434,0
+Class weight nedir?,machine_learning,106,2
+Chi-square test nedir?,machine_learning,101,0
+Demographic parity nedir?,machine_learning,175,1
+Bag of words modeli nasıl çalışır?,nlp,49,3
+Variational inference nedir?,optimization,830,2
+Autoencoder ne için kullanılır?,deep_learning,44,3
+Random forest nedir?,machine_learning,638,0
+Spectral normalization nedir?,optimization,735,0
+Task-oriented dialogue nedir?,nlp,780,1
+Text classification için hangi algoritmalar kullanılır?,nlp,784,1
+Learning rate finder nedir?,deep_learning,416,1
+LSTM neden standart RNN'den iyidir?,deep_learning,450,0
+Seq2seq modeli nasıl çalışır?,deep_learning,706,1
+Binary cross-entropy nedir?,optimization,77,0
+Reinforcement learning nedir?,machine_learning,658,4
+Stochastic gradient descent nedir?,deep_learning,751,2
+Constraint optimization nedir?,optimization,130,1
+Trie ile string arama nasıl yapılır?,search_algorithms,804,4
+GridSearchCV nedir?,machine_learning,316,0
+Adjusted R-squared nedir?,machine_learning,22,1
+Test-time augmentation nedir?,deep_learning,783,4
+Canary deployment nedir?,machine_learning,92,0
+Adapter layers nedir?,deep_learning,20,0
+Extractive ve abstractive summarization farkı nedir?,nlp,243,0
+Language model perplexity nedir?,nlp,407,3
+Subword tokenization neden önemlidir?,nlp,760,4
+RandomizedSearchCV nedir?,machine_learning,641,2
+Variational autoencoder nedir?,deep_learning,829,0
+WaveNet nasıl ses üretir?,deep_learning,843,3
+t-SNE nedir?,machine_learning,772,4

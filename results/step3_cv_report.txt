@@ -1,0 +1,58 @@
+Strateji: Stratified Group 5-Fold (seed=42)
+Fold başına konu dağılımı:
+topic   deep_learning  machine_learning  nlp  optimization  search_algorithms
+fold 0             40                40   40            40                 40
+fold 1             40                40   40            40                 40
+fold 2             40                40   40            40                 40
+fold 3             40                40   40            40                 40
+fold 4             40                40   40            40                 40
+Birden fazla fold'a dağılmış grup: 0
+Aynı metin/farklı etiket nedeniyle ulaşılabilir en yüksek doğruluk: %98.2
+
+[TF-IDF] temsiller hazır (0.6 sn)
+   Logistic Regression  Macro-F1 0.578 ± 0.033   Acc 0.578   {"C": 10}
+   SVM                  Macro-F1 0.572 ± 0.031   Acc 0.572   {"kernel": "linear", "C": 10}
+   Random Forest        Macro-F1 0.520 ± 0.035   Acc 0.517   {"max_features": "log2", "min_samples_leaf": 2}
+   k-NN                 Macro-F1 0.543 ± 0.016   Acc 0.545   {"n_neighbors": 9}
+   MLP                  Macro-F1 0.587 ± 0.036   Acc 0.588   {"alpha": 0.1}
+[Word2Vec] temsiller hazır (2.6 sn)
+   Logistic Regression  Macro-F1 0.453 ± 0.033   Acc 0.452   {"C": 0.1}
+   SVM                  Macro-F1 0.464 ± 0.026   Acc 0.463   {"kernel": "rbf", "C": 10}
+   Random Forest        Macro-F1 0.485 ± 0.027   Acc 0.477   {"max_features": "sqrt", "min_samples_leaf": 1}
+   k-NN                 Macro-F1 0.492 ± 0.025   Acc 0.485   {"n_neighbors": 9}
+   MLP                  Macro-F1 0.471 ± 0.031   Acc 0.475   {"alpha": 0.1}
+[Sentence-BERT] temsiller hazır (0.0 sn)
+   Logistic Regression  Macro-F1 0.477 ± 0.018   Acc 0.479   {"C": 0.1}
+   SVM                  Macro-F1 0.523 ± 0.020   Acc 0.522   {"kernel": "rbf", "C": 10}
+   Random Forest        Macro-F1 0.494 ± 0.011   Acc 0.498   {"max_features": "sqrt", "min_samples_leaf": 1}
+   k-NN                 Macro-F1 0.485 ± 0.023   Acc 0.490   {"n_neighbors": 5}
+   MLP                  Macro-F1 0.510 ± 0.017   Acc 0.511   {"alpha": 0.1}
+
+Toplam süre: 532 sn
+Denenen ayar sayısı: 60  (15 kombinasyon x hiperparametre ızgarası)
+
+=== 15 DENEY - Macro-F1 (5 fold ortalaması, en iyi ayar) ===
+representation       TF-IDF  Word2Vec  Sentence-BERT
+model                                               
+Logistic Regression   0.578     0.453          0.477
+SVM                   0.572     0.464          0.523
+Random Forest         0.520     0.485          0.494
+k-NN                  0.543     0.492          0.485
+MLP                   0.587     0.471          0.510
+
+=== 15 DENEY - Accuracy ===
+representation       TF-IDF  Word2Vec  Sentence-BERT
+model                                               
+Logistic Regression   0.578     0.452          0.479
+SVM                   0.572     0.463          0.522
+Random Forest         0.517     0.477          0.498
+k-NN                  0.545     0.485          0.490
+MLP                   0.588     0.475          0.511
+
+Temsil ortalaması (Macro-F1): TF-IDF 0.560, Word2Vec 0.473, Sentence-BERT 0.498
+Model ortalaması (Macro-F1):  Logistic Regression 0.503, SVM 0.520, Random Forest 0.500, k-NN 0.506, MLP 0.523
+
+En iyi kombinasyon: TF-IDF + MLP  Macro-F1 0.587 ± 0.036  {"alpha": 0.1}
+
+Sızıntı kontrolü (TF-IDF + Logistic Regression, {'C': 10}):
+   Gruplamasız StratifiedKFold Macro-F1: 0.606  (yakın kopyalar eğitim ve doğrulamaya dağılabiliyor -> iyimser skor)

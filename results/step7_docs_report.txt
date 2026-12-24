@@ -1,0 +1,39 @@
+--- İndirme ---
+[indi]    deep_learning/mit_deep_learning_lec1.pdf  (33852 KB)
+[indi]    deep_learning/cs229_deep_learning.pdf  (333 KB)
+[indi]    deep_learning/backprop.pdf  (148 KB)
+[indi]    machine_learning/cs229_notes1.pdf  (228 KB)
+[indi]    machine_learning/cs229_notes2.pdf  (861 KB)
+[indi]    machine_learning/cs229_notes3.pdf  (189 KB)
+[indi]    machine_learning/cs229_notes7a.pdf  (265 KB)
+[indi]    machine_learning/cs229_notes10.pdf  (73 KB)
+[indi]    optimization/cs229_cvxopt.pdf  (165 KB)
+[indi]    optimization/cs229_notes4.pdf  (110 KB)
+[indi]    search_algorithms/mit_ai_search.pdf  (490 KB)
+[indi]    nlp/cs224n_notes.pdf  (354 KB)
+
+--- Kontrol ---
+Konu               Dosya                        Sayfa  Karakter Metinsiz sayfa   İlk satır
+deep_learning      mit_deep_learning_lec1.pdf      81    17,849 12 sayfa         Lecture 1: Introduction to Deep Learning
+deep_learning      cs229_deep_learning.pdf         16    26,648 -                CS229 Lecture Notes
+deep_learning      backprop.pdf                     2     2,866 -                CS229: Additional Notes on Backpropagation
+machine_learning   cs229_notes1.pdf                30    46,821 -                CS229 Lecture notes
+machine_learning   cs229_notes2.pdf                14    25,101 -                CS229 Lecture notes
+machine_learning   cs229_notes3.pdf                25    41,684 -                CS229 Lecture notes
+machine_learning   cs229_notes7a.pdf                3     3,394 -                CS229 Lecture notes
+machine_learning   cs229_notes10.pdf                6    10,423 -                CS229 Lecture notes
+optimization       cs229_cvxopt.pdf                14    25,869 -                Convex Optimization Overview
+optimization       cs229_notes4.pdf                11    20,579 -                CS229 Lecture notes
+search_algorithms  mit_ai_search.pdf              118    68,517 30               6.825 Techniques in Artificial Intelligence
+nlp                cs224n_notes.pdf                14    31,661 -                CS224n: Natural Language Processing with Deep
+
+--- Konu bazında toplam ---
+deep_learning      3 dosya    99 sayfa     47,363 karakter
+machine_learning   5 dosya    78 sayfa    127,423 karakter
+nlp                1 dosya    14 sayfa     31,661 karakter
+optimization       2 dosya    25 sayfa     46,448 karakter
+search_algorithms  1 dosya   118 sayfa     68,517 karakter
+TOPLAM             12 dosya   334 sayfa    321,412 karakter
+
+--- SONUÇ ---
+12 PDF'in hepsi yerinde ve metin katmanı var.

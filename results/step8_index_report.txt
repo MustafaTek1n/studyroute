@@ -1,0 +1,65 @@
+Parçalama: 488 parça (1.6 sn)
+Ayarlar: CHUNK_CHARS=1000, CHUNK_OVERLAP=150, MIN_CHUNK_CHARS=200, MIN_PAGE_CHARS=100
+Embedding: intfloat/multilingual-e5-small, boyut 384 (60.3 sn)
+ChromaDB: 'lecture_notes' koleksiyonu, 488 kayıt -> chroma_db/
+Parça listesi: data\chunks.csv (QA seti hazırlanırken beklenen chunk ID buradan seçilir)
+
+--- Konu ve dosya bazında ---
+                                              parca  sayfa  ort_karakter
+topic             source                                                
+deep_learning     backprop.pdf                    4      2           783
+                  cs229_deep_learning.pdf        34     16           838
+                  mit_deep_learning_lec1.pdf     62     62           240
+machine_learning  cs229_notes1.pdf               63     30           783
+                  cs229_notes10.pdf              13      6           708
+                  cs229_notes2.pdf               33     14           811
+                  cs229_notes3.pdf               56     25           792
+                  cs229_notes7a.pdf               5      3           707
+nlp               cs224n_notes.pdf               40     14           855
+optimization      cs229_cvxopt.pdf               33     14           846
+                  cs229_notes4.pdf               27     11           809
+search_algorithms mit_ai_search.pdf             118    105           542
+
+                   parca  ort_karakter
+topic                                 
+deep_learning        100           465
+machine_learning     170           783
+nlp                   40           855
+optimization          60           829
+search_algorithms    118           542
+
+Parça uzunluğu: ort 671, medyan 768, min 94, max 1174 karakter
+Atlanan metinsiz sayfa: 13  mit_deep_learning_lec1.pdf: 12, mit_ai_search.pdf: 1
+Atlanan slayt ara adımı (sonraki sayfada tekrar ediyor): 19  mit_deep_learning_lec1.pdf: 7, mit_ai_search.pdf: 12
+
+--- Örnek aramalar ---
+
+Sorgu: Why does backpropagation use the chain rule?   [filtre: deep_learning]
+  1. 0.861  cs229_deep_learning_p12_c0   [deep_learning]  12 Note that we are using sigmoid for g(·). The derivative of the sigmoid functi...
+  2. 0.856  cs229_deep_learning_p12_c1   [deep_learning]  A common element is required for backpropagation. ∂a[3] ∂z[3] ∂a[2] ∂L ∂W [2] = ...
+  3. 0.854  backprop_p2_c0               [deep_learning]  2 2 Backpropagation Let’s deﬁne one more piece of notation that’ll be useful for...
+
+Sorgu: Backpropagation neden zincir kuralını kullanır?   [filtre: deep_learning]
+  1. 0.814  cs229_deep_learning_p12_c1   [deep_learning]  A common element is required for backpropagation. ∂a[3] ∂z[3] ∂a[2] ∂L ∂W [2] = ...
+  2. 0.811  backprop_p2_c0               [deep_learning]  2 2 Backpropagation Let’s deﬁne one more piece of notation that’ll be useful for...
+  3. 0.811  cs229_deep_learning_p12_c0   [deep_learning]  12 Note that we are using sigmoid for g(·). The derivative of the sigmoid functi...
+
+Sorgu: SVM'de margin nedir?   [filtre: machine_learning]
+  1. 0.835  cs229_notes3_p10_c1          [machine_learning]  We draw attention to Equation (5), which is called the KKT dual complementarity ...
+  2. 0.828  cs229_notes3_p1_c0           [machine_learning]  CS229 Lecture notes Andrew Ng Part V Support Vector Machines This set of notes p...
+  3. 0.809  cs229_notes3_p18_c0          [machine_learning]  18 Theorem (Mercer). Let K : Rn × Rn 7→R be given. Then for K to be a valid (Mer...
+
+Sorgu: Uniform cost search nasıl çalışır?   [filtre: search_algorithms]
+  1. 0.844  mit_ai_search_p71_c0         [search_algorithms]  Uniform Cost Search • Breadth-first and Iterative-Deepening find path with fewes...
+  2. 0.843  mit_ai_search_p70_c0         [search_algorithms]  Uniform Cost Search • Breadth-first and Iterative-Deepening find path with fewes...
+  3. 0.838  mit_ai_search_p72_c0         [search_algorithms]  Uniform Cost Search O 71 151 S F 99 Z 75 211 90 140 A B 97 P R 120 101 118 146 1...
+
+Sorgu: Word2Vec skip-gram modeli nedir?   [filtre: nlp]
+  1. 0.857  cs224n_notes_p6_c1           [nlp]  Other interesting reading would be [Bengio et al., 2003]. This model relies on a...
+  2. 0.854  cs224n_notes_p9_c1           [nlp]  We call this type of model a SkipGram model. Notation for Skip-Gram Model: • wi:...
+  3. 0.846  cs224n_notes_p9_c0           [nlp]  cs224n: natural language processing with deep learning lecture notes: part i wor...
+
+Sorgu: Backpropagation neden zincir kuralını kullanır?   [filtre: yok]
+  1. 0.814  cs229_deep_learning_p12_c1   [deep_learning]  A common element is required for backpropagation. ∂a[3] ∂z[3] ∂a[2] ∂L ∂W [2] = ...
+  2. 0.811  backprop_p2_c0               [deep_learning]  2 2 Backpropagation Let’s deﬁne one more piece of notation that’ll be useful for...
+  3. 0.811  cs229_deep_learning_p12_c0   [deep_learning]  12 Note that we are using sigmoid for g(·). The derivative of the sigmoid functi...
