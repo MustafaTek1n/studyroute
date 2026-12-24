@@ -33,10 +33,11 @@ FONT_URL = "https://raw.githubusercontent.com/google/fonts/main/ofl/overpass/Ove
 KONULAR = ["deep_learning", "machine_learning", "nlp", "optimization", "search_algorithms"]
 AD = {"deep_learning": "Derin öğrenme", "machine_learning": "Makine öğrenmesi", "nlp": "NLP",
       "optimization": "Optimizasyon", "search_algorithms": "Arama"}
-HAT = {"deep_learning": "#d6336c", "machine_learning": "#2b7de0", "nlp": "#e3a008",
-       "optimization": "#1a9c68", "search_algorithms": "#8a5cf0"}
-TEMA = {"acik": {"zemin": "#ffffff", "murekkep": "#1b2733", "soluk": "#5b6875", "cizgi": "#d5dbe1"},
-        "koyu": {"zemin": "#0d1117", "murekkep": "#e8edf2", "soluk": "#98a4b0", "cizgi": "#303a45"}}
+# Açık zeminde koyu, koyu zeminde parlak tonlar: hatlar ve yazılar iki temada da net okunur.
+TEMA = {"acik": {"zemin": "#ffffff", "murekkep": "#0b141d", "soluk": "#33404c", "cizgi": "#a9b4bf", "plaka": "#ffffff",
+                 "hat": dict(zip(KONULAR, ("#cc1257", "#0b5fd0", "#b86e00", "#087a4b", "#6a30e0")))},
+        "koyu": {"zemin": "#0d1117", "murekkep": "#ffffff", "soluk": "#d3dce4", "cizgi": "#5c6975", "plaka": "#0d1117",
+                 "hat": dict(zip(KONULAR, ("#ff5c97", "#58a6ff", "#ffc53d", "#3ddc97", "#b197ff")))}}
 
 
 # ---------------------------------------------------------------- yazı -> path
@@ -112,77 +113,73 @@ def yol(noktalar, r=16):
 
 # ---------------------------------------------------------------- 1) hat haritası
 DURAK = {
-    "deep_learning": ["MIT giriş", "CS229 derin öğrenme", "Backpropagation"],
-    "machine_learning": ["Regresyon", "Üretici", "SVM", "k-Means", "PCA"],
-    "nlp": ["Kelime vektörleri"],
-    "optimization": ["Konveks optimizasyon", "Öğrenme teorisi"],
-    "search_algorithms": ["Problem çözme ve arama"],
+    "deep_learning": [(510, "MIT giriş"), (650, "CS229 notları"), (812, "Backpropagation")],
+    "machine_learning": [(536, "Regresyon"), (627, "Üretici"), (703, "SVM"), (784, "k-Means"), (860, "PCA")],
+    "nlp": [(670, "Kelime vektörleri")],
+    "optimization": [(575, "Konveks optimizasyon"), (800, "Öğrenme teorisi")],
+    "search_algorithms": [(670, "Problem çözme ve arama")],
 }
 
 
 def harita(tema):
-    c = Tuval(1200, 610, tema, "StudyRoute hat haritası: soru topic_detect aktarmasında beş konu hattından "
+    c = Tuval(1200, 690, tema, "StudyRoute hat haritası: soru topic_detect aktarmasında beş konu hattından "
               "birine yönlenir, o hattın ders notlarında aranır ve LLM kaynaklı cevabı yazar. "
               "Yüklenen PDF ise file_read ekspres hattından gider.")
     t = c.t
-    c.yazi("StudyRoute", 38, 78, 68, 800)
-    c.yazi("Her soru önce doğru hatta biner, sonra cevabını o hattın ders notlarında arar.", 41, 116, 21, 400, t["soluk"])
-    Y, ARA, DAR = 345, 68, 12
+    HAT = t["hat"]
+    c.yazi("StudyRoute", 38, 78, 72, 800)
+    c.yazi("Her soru önce doğru hatta biner, sonra cevabını o hattın ders notlarında arar.", 41, 120, 26, 500, t["soluk"])
+    Y, ARA, DAR, KAL = 380, 78, 14, 13
     son, trenler = 1008, []
-    c.ekle(f'<path d="M52 {Y}H150M{son} {Y}H1128" stroke="{t["murekkep"]}" stroke-width="10" stroke-linecap="round"/>')
+    c.ekle(f'<path d="M52 {Y}H150M{son} {Y}H1128" stroke="{t["murekkep"]}" stroke-width="{KAL}"/>')
     for i, k in enumerate(KONULAR):
         n = i - 2
         y0, y1 = Y + n * DAR, Y + n * ARA
         dy = abs(y1 - y0)
-        g = 172 + (2 - abs(n)) * 14
-        orta = [(150, y0), (g, y0), (g + dy, y1), (1180 - 22 - g - dy, y1), (1158 - g, y0), (son, y0)]
-        c.ekle(f'<path d="{yol(orta)}" stroke="{HAT[k]}" stroke-width="10"/>')
+        g = 170 + (2 - abs(n)) * 14
+        orta = [(150, y0), (g, y0), (g + dy, y1), (1158 - g - dy, y1), (1158 - g, y0), (son, y0)]
+        c.ekle(f'<path d="{yol(orta)}" stroke="{HAT[k]}" stroke-width="{KAL}"/>')
         trenler.append(yol([(52, Y), (149, Y), *[p for p in orta[1:-1]], (son, y0), (son + 14, Y), (1128, Y)]))
     # ekspres hat
-    ey = 548
-    eks = [(300, ey), (son - (ey - 383), ey), (son, 383)]
-    c.ekle(f'<path d="{yol(eks)}" stroke="{t["soluk"]}" stroke-width="10"/>')
-    c.ekle(f'<path d="{yol(eks)}" stroke="{t["zemin"]}" stroke-width="4"/>')
+    ey, kap = 618, 46
+    eks = [(300, ey), (son - (ey - Y - kap), ey), (son, Y + kap)]
+    c.ekle(f'<path d="{yol(eks)}" stroke="{t["murekkep"]}" stroke-width="{KAL}"/>')
+    c.ekle(f'<path d="{yol(eks)}" stroke="{t["zemin"]}" stroke-width="5"/>')
     trenler.append(yol(eks + [(son, Y), (1128, Y)]))
     # trenler: hat boyunca ilerleyen kısa kesik çizgi
     N, SURE = len(trenler), 21
     pay = 100 / N
     c.css = (f"@keyframes git{{0%{{stroke-dashoffset:30}}{pay:.2f}%,100%{{stroke-dashoffset:-1000}}}}"
-             f".tren{{stroke-dasharray:22 3000;stroke-dashoffset:30;animation:git {SURE}s linear infinite}}"
+             f".tren{{stroke-dasharray:24 3000;stroke-dashoffset:30;animation:git {SURE}s linear infinite}}"
              "@media (prefers-reduced-motion:reduce){.tren{animation:none}}")
     for i, d in enumerate(trenler):
         renk = t["zemin"] if i < 5 else t["murekkep"]
-        c.ekle(f'<path class="tren" d="{d}" pathLength="1000" stroke="{renk}" stroke-width="4.5" '
+        c.ekle(f'<path class="tren" d="{d}" pathLength="1000" stroke="{renk}" stroke-width="6" '
                f'style="animation-delay:{i * SURE / N:.1f}s"/>')
     # duraklar
     for i, k in enumerate(KONULAR):
         y = Y + (i - 2) * ARA
-        koyu = "#1b2733" if k == "nlp" else "#ffffff"
-        en = YAZI(AD[k], 0, 0, 17, 700)[1]
-        c.ekle(f'<rect x="300" y="{y - 15}" width="{en + 24:.0f}" height="30" rx="4" fill="{HAT[k]}"/>')
-        c.yazi(AD[k], 312, y + 5.5, 17, 700, koyu)
-        ds = DURAK[k]
-        xs = {1: [680], 2: [580, 780], 3: [530, 680, 830], 5: [515, 600, 680, 760, 840]}[len(ds)]
-        for x, ad in zip(xs, ds):
-            c.ekle(f'<circle cx="{x}" cy="{y}" r="8" fill="{t["zemin"]}" stroke="{t["murekkep"]}" stroke-width="3.5"/>')
-            c.yazi(ad, x, y - 18, 16, 500, hiza="orta")
-    def aktarma(x, y1, y2):
-        c.ekle(f'<rect x="{x - 11}" y="{y1}" width="22" height="{y2 - y1}" rx="11" fill="{t["zemin"]}" '
-               f'stroke="{t["murekkep"]}" stroke-width="4"/>')
-    aktarma(150, Y - 38, Y + 38)
-    aktarma(son, Y - 38, Y + 38)
+        en = YAZI(AD[k], 0, 0, 21, 800)[1]
+        c.ekle(f'<rect x="286" y="{y - 18}" width="{en + 22:.0f}" height="36" rx="4" fill="{HAT[k]}"/>')
+        c.yazi(AD[k], 297, y + 7, 21, 800, t["plaka"])
+        for x, ad in DURAK[k]:
+            c.ekle(f'<circle cx="{x}" cy="{y}" r="9.5" fill="{t["zemin"]}" stroke="{t["murekkep"]}" stroke-width="4.5"/>')
+            c.yazi(ad, x, y - 21, 21, 650, hiza="orta")
+    for x in (150, son):
+        c.ekle(f'<rect x="{x - 13}" y="{Y - kap}" width="26" height="{2 * kap}" rx="13" fill="{t["zemin"]}" '
+               f'stroke="{t["murekkep"]}" stroke-width="5"/>')
     for x in (52, 1128):
-        c.ekle(f'<circle cx="{x}" cy="{Y}" r="13" fill="{t["zemin"]}" stroke="{t["murekkep"]}" stroke-width="5"/>')
-    c.yazi("Soru", 52, Y + 42, 20, 700, hiza="orta")
-    c.yazi("Kaynaklı", 1128, Y + 42, 20, 700, hiza="orta")
-    c.yazi("cevap", 1128, Y + 65, 20, 700, hiza="orta")
-    c.yazi("topic_detect", 176, Y - 54, 18, 700, hiza="sag")
-    c.yazi("LLM", son + 18, Y - 54, 18, 700, hiza="orta")
-    c.yazi("doc_search yalnızca seçilen hattın duraklarında arar", 680, 157, 16, 400, t["soluk"], "orta")
+        c.ekle(f'<circle cx="{x}" cy="{Y}" r="15" fill="{t["zemin"]}" stroke="{t["murekkep"]}" stroke-width="6"/>')
+    c.yazi("Soru", 52, Y + 50, 26, 800, hiza="orta")
+    c.yazi("Kaynaklı", 1124, Y + 50, 26, 800, hiza="orta")
+    c.yazi("cevap", 1124, Y + 79, 26, 800, hiza="orta")
+    c.yazi("topic_detect", 172, Y - 62, 23, 800, hiza="sag")
+    c.yazi("LLM", son + 24, Y - 62, 25, 800, hiza="orta")
+    c.yazi("doc_search yalnızca seçilen hattın duraklarında arar", 670, 167, 21, 500, t["soluk"], "orta")
     for x, a in ((300, "Senin PDF'in"), (560, "file_read")):
-        c.ekle(f'<circle cx="{x}" cy="{ey}" r="{11 if x == 300 else 8}" fill="{t["zemin"]}" stroke="{t["murekkep"]}" stroke-width="4"/>')
-        c.yazi(a, x, ey - 21, 18, 700, hiza="orta")
-    c.yazi("Ekspres: sınıflandırma ve indeks yok, cevap doğrudan yüklenen dosyadan", 300, ey + 38, 16, 400, t["soluk"])
+        c.ekle(f'<circle cx="{x}" cy="{ey}" r="{13 if x == 300 else 9.5}" fill="{t["zemin"]}" stroke="{t["murekkep"]}" stroke-width="4.5"/>')
+        c.yazi(a, x, ey - 25, 22, 800, hiza="orta")
+    c.yazi("Ekspres: sınıflandırma ve indeks yok, cevap doğrudan yüklenen dosyadan", 286, ey + 46, 21, 500, t["soluk"])
     return c
 
 
@@ -200,35 +197,35 @@ def deneyler(tema):
     cv = pd.read_csv(SONUC / "step3_cv_best.csv")
     lider = cv.loc[cv.f1_mean.idxmax()]
     sinir = lider.f1_mean - lider.f1_std / 5 ** .5          # bir standart hata kuralı (5 fold)
-    c = Tuval(1200, 640, tema, "15 deneyin çapraz doğrulama ve test Macro-F1 puanları")
+    c = Tuval(1200, 790, tema, "15 deneyin çapraz doğrulama ve test Macro-F1 puanları")
     t = c.t
-    X = lambda v: 330 + (v - .42) / (.655 - .42) * 820
-    ust, alt = 78, 600
+    X = lambda v: 400 + (v - .435) / (.68 - .435) * 800
+    ust, alt = 104, 740
     for v in (.45, .50, .55, .60):
-        c.cizgi(X(v), ust, X(v), alt)
-        c.yazi(tr(v), X(v), alt + 26, 16, 400, t["soluk"], "orta")
-    c.yazi("Macro-F1", 330, alt + 26, 16, 400, t["soluk"], "sag")
-    c.ekle(f'<circle cx="338" cy="32" r="6.5" stroke="{t["murekkep"]}" stroke-width="3"/>'
-           f'<circle cx="560" cy="32" r="7.5" fill="{t["murekkep"]}"/>')
-    c.yazi("çapraz doğrulama", 354, 38, 17)
-    c.yazi("bağımsız test (250 soru)", 576, 38, 17)
-    c.cizgi(X(sinir), ust - 8, X(sinir), alt, t["murekkep"], 2, 'stroke-dasharray="2 6" stroke-linecap="round"')
-    c.yazi(f"bir standart hata sınırı {tr(sinir, 3)}", X(sinir), ust - 16, 16, 500, hiza="orta")
-    y = ust + 20
+        c.cizgi(X(v), ust, X(v), alt, k=2)
+        c.yazi(tr(v), X(v), alt + 32, 22, 600, t["soluk"], "orta")
+    c.yazi("Macro-F1", 372, alt + 32, 22, 600, t["soluk"], "sag")
+    c.ekle(f'<circle cx="410" cy="28" r="8" stroke="{t["murekkep"]}" stroke-width="4"/>'
+           f'<circle cx="670" cy="28" r="10" fill="{t["murekkep"]}"/>')
+    c.yazi("çapraz doğrulama", 430, 36, 23, 600)
+    c.yazi("bağımsız test (250 soru)", 690, 36, 23, 600)
+    c.cizgi(X(sinir), ust - 8, X(sinir), alt, t["murekkep"], 3, 'stroke-dasharray="2 8" stroke-linecap="round"')
+    c.yazi(f"bir standart hata sınırı {tr(sinir, 3)}", X(sinir), ust - 20, 21, 600, hiza="orta")
+    y = ust + 24
     for rep in ("tfidf", "sbert", "w2v"):
-        c.yazi(TEMSIL[rep], 0, y + 6, 19, 700)
+        c.yazi(TEMSIL[rep], 0, y + 8, 24, 800)
         for _, r in test[test.representation == rep].sort_values("cv_macro_f1", ascending=False).iterrows():
             secili = (rep, r.model) == ("tfidf", "logreg")
-            renk = HAT["deep_learning"] if secili else t["murekkep"]
-            c.yazi(MODEL[r.model], 312, y + 6, 17, 700 if secili else 400, renk, "sag")
+            renk = t["hat"]["deep_learning"] if secili else t["murekkep"]
+            c.yazi(MODEL[r.model], 380, y + 8, 22, 800 if secili else 550, renk, "sag")
             a, b = X(r.cv_macro_f1), X(r.test_macro_f1)
-            c.cizgi(a, y, b, y, renk, 5 if secili else 3, "" if secili else 'opacity=".45"')
-            c.ekle(f'<circle cx="{a:.1f}" cy="{y}" r="6.5" fill="{t["zemin"]}" stroke="{renk}" stroke-width="3"/>'
-                   f'<circle cx="{b:.1f}" cy="{y}" r="7.5" fill="{renk}"/>')
+            c.cizgi(a, y, b, y, renk, 8 if secili else 4.5, "" if secili else 'opacity=".7"')
+            c.ekle(f'<circle cx="{a:.1f}" cy="{y}" r="8" fill="{t["zemin"]}" stroke="{renk}" stroke-width="4"/>'
+                   f'<circle cx="{b:.1f}" cy="{y}" r="10" fill="{renk}"/>')
             if secili:
-                c.yazi(f"seçilen, test {tr(r.test_macro_f1)}", b + 16, y + 6, 16, 700, renk)
-            y += 31
-        y += 17
+                c.yazi(f"seçilen: {tr(r.test_macro_f1)}", b + 20, y + 8, 23, 800, renk)
+            y += 38
+        y += 19
     return c
 
 
@@ -243,9 +240,10 @@ def aktarma(tema):
     m = karisiklik()
     c = Tuval(1200, 600, tema, "250 test sorusunun gerçek konusundan tahmin edilen konuya akışı")
     t = c.t
-    B, BOS, x1, x2 = 1.75, 24, 250, 900
-    c.yazi("Sorunun gerçek konusu", x1, 26, 17, 500, t["soluk"], "sag")
-    c.yazi("Sınıflandırıcının bindirdiği hat", x2, 26, 17, 500, t["soluk"])
+    HAT = t["hat"]
+    B, BOS, x1, x2 = 1.75, 24, 240, 950
+    c.yazi("Sorunun gerçek konusu", 0, 28, 22, 600, t["soluk"])
+    c.yazi("Tahmin edilen hat", x2 + 8, 28, 22, 600, t["soluk"])
     ys, y = {}, 50
     for k in KONULAR:
         ys[k] = y
@@ -267,18 +265,18 @@ def aktarma(tema):
             o = (x1 + x2) / 2
             s = (f'<path d="M{x1 + 14} {a:.1f}C{o} {a:.1f} {o} {b:.1f} {x2 - 14} {b:.1f}" stroke="{HAT[g]}" '
                  f'stroke-width="{n * B:.2f}" opacity="{{}}"/>')
-            (dogru if g == k else yanlis).append(s.format(".92" if g == k else ".38"))
+            (dogru if g == k else yanlis).append(s.format("1" if g == k else ".5"))
     for s in yanlis + dogru:
         c.ekle(s)
     for k in KONULAR:
         h = 50 * B
         c.ekle(f'<rect x="{x1 + 6}" y="{ys[k]:.1f}" width="8" height="{h:.1f}" fill="{HAT[k]}"/>')
-        c.yazi(AD[k], x1 - 8, ys[k] + h / 2 + 1, 19, 700, hiza="sag")
-        c.yazi("50 soru", x1 - 8, ys[k] + h / 2 + 23, 16, 400, t["soluk"], "sag")
+        c.yazi(AD[k], x1 - 8, ys[k] + h / 2 - 1, 24, 800, hiza="sag")
+        c.yazi("50 soru", x1 - 8, ys[k] + h / 2 + 25, 21, 550, t["soluk"], "sag")
         h = gelen[k] * B
         c.ekle(f'<rect x="{x2 - 14}" y="{yp[k]:.1f}" width="8" height="{h:.1f}" fill="{HAT[k]}"/>')
-        c.yazi(AD[k], x2 + 8, yp[k] + h / 2 + 1, 19, 700)
-        c.yazi(f"{gelen[k]} soru bindi, {m[(k, k)]} tanesi doğru", x2 + 8, yp[k] + h / 2 + 23, 16, 400, t["soluk"])
+        c.yazi(AD[k], x2 + 8, yp[k] + h / 2 - 1, 24, 800)
+        c.yazi(f"{gelen[k]} soru, {m[(k, k)]} doğru", x2 + 8, yp[k] + h / 2 + 25, 21, 550, t["soluk"])
     return c
 
 
@@ -289,33 +287,37 @@ def bilet(tema):
     d = d.sort_values(["_s", "qa_id"])
     ayar = [("true_topic", "Doğru konu elle verildi"), ("no_filter", "Filtre yok, tüm notlar"),
             ("routing_rule", "Tahmin, şüphede ilk iki konu"), ("predicted_topic", "Yalnızca tahmin edilen konu")]
-    c = Tuval(1200, 330, tema, "55 sorunun her biri için aranan parça ilk beşte bulundu mu")
+    c = Tuval(1200, 440, tema, "55 sorunun her biri için aranan parça ilk beşte bulundu mu")
     t = c.t
-    sira0, adim, bosluk = 268, 14.2, 12
-    xs = {q: sira0 + i * adim + KONULAR.index(k) * bosluk for i, (q, k) in enumerate(zip(d.qa_id, d.topic))}
+    HAT = t["hat"]
+    adim, bosluk = 18.2, 20
+    xs = {q: 10 + i * adim + KONULAR.index(k) * bosluk for i, (q, k) in enumerate(zip(d.qa_id, d.topic))}
     for k in KONULAR:
         g = [xs[q] for q in d[d.topic == k].qa_id]
-        c.yazi(AD[k], g[0] - 5, 26, 16, 700)
-        c.cizgi(g[0] - 5, 38, g[-1] + 5, 38, HAT[k], 5)
-    y = 74
+        c.yazi(AD[k], g[0] - 8, 24, 22, 800)
+        c.cizgi(g[0] - 8, 40, g[-1] + 8, 40, HAT[k], 7)
+
+    def carpi(x, y):
+        c.ekle(f'<path d="M{x - 5:.1f} {y - 5}l10 10m0 -10l-10 10" stroke="{t["murekkep"]}" stroke-width="2.6"/>')
+
+    y = 80
     for anahtar, ad in ayar:
-        c.yazi(ad, 0, y + 6, 17, 500)
+        c.yazi(ad, 2, y, 23, 650)
         bulunan = 0
         for q, k, r in zip(d.qa_id, d.topic, d[f"{anahtar}_rank_strict"]):
-            x = xs[q]
             if pd.notna(r) and r <= 5:
                 bulunan += 1
-                yar = {1: 6.2, 2: 5.1, 3: 4.3}.get(int(r), 3.4)
-                c.ekle(f'<circle cx="{x:.1f}" cy="{y}" r="{yar}" fill="{HAT[k]}"/>')
+                yar = {1: 8.3, 2: 6.9, 3: 5.8}.get(int(r), 4.6)
+                c.ekle(f'<circle cx="{xs[q]:.1f}" cy="{y + 24}" r="{yar}" fill="{HAT[k]}"/>')
             else:
-                c.ekle(f'<path d="M{x - 4:.1f} {y - 4}l8 8m0 -8l-8 8" stroke="{t["soluk"]}" stroke-width="1.8"/>')
-        c.yazi(f"{bulunan}/55", 1196, y + 8, 23, 800, hiza="sag")
-        y += 54
-    y += 8
-    c.ekle(f'<circle cx="274" cy="{y}" r="6.2" fill="{t["murekkep"]}"/><circle cx="420" cy="{y}" r="3.4" fill="{t["murekkep"]}"/>'
-           f'<path d="M596 {y - 4}l8 8m0 -8l-8 8" stroke="{t["soluk"]}" stroke-width="1.8"/>')
-    for x, a in ((288, "ilk sırada"), (432, "4. veya 5. sırada"), (614, "ilk beşte yok")):
-        c.yazi(a, x, y + 6, 16, 400, t["soluk"])
+                carpi(xs[q], y + 24)
+        c.yazi(f"{bulunan}/55", 1198, y + 35, 34, 800, hiza="sag")
+        y += 82
+    y += 12
+    c.ekle(f'<circle cx="10" cy="{y}" r="8.3" fill="{t["murekkep"]}"/><circle cx="190" cy="{y}" r="4.6" fill="{t["murekkep"]}"/>')
+    carpi(432, y)
+    for x, a in ((28, "ilk sırada"), (204, "4. veya 5. sırada"), (448, "ilk beşte yok")):
+        c.yazi(a, x, y + 8, 21, 600, t["soluk"])
     return c
 
 
