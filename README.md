@@ -1,8 +1,5 @@
 <h1>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="gorseller/harita-koyu.svg">
-  <img src="gorseller/harita-acik.svg" width="100%" alt="StudyRoute hat haritası. Soru, topic_detect aktarmasında beş konu hattından birine yönlenir: derin öğrenme, makine öğrenmesi, NLP, optimizasyon, arama. Hattın durakları ders notu PDF'leridir. LLM bulunan parçalarla kaynaklı cevabı yazar. Yüklenen PDF ise file_read ekspres hattından doğrudan LLM'e gider.">
-</picture>
+<img src="gorseller/harita.webp" width="100%" alt="StudyRoute hat haritası. Soru, topic_detect aktarmasında beş konu hattından birine yönlenir: derin öğrenme, makine öğrenmesi, NLP, optimizasyon, arama. Hattın durakları ders notu PDF'leridir. LLM bulunan parçalarla kaynaklı cevabı yazar. Yüklenen PDF ise file_read ekspres hattından doğrudan LLM'e gider.">
 </h1>
 
 StudyRoute, yapay zekâ dersi için yazılmış bir çalışma asistanı. Sorunun konusunu eğittiğim sınıflandırıcı bulur, o konunun ders notlarında arama yapılır, seçtiğin LLM de cevabı **yalnızca bulunan parçalardan**, dosya ve sayfa göstererek yazar. Kendi PDF'ini yüklersen cevap o dosyadan gelir.
@@ -34,12 +31,9 @@ MLP çapraz doğrulamada biraz öndeydi ama lojistik regresyon bir standart hata
 
 ## Hangi sorular yanlış hatta biniyor
 
-Beş sınıfta rastgele tahmin 0,20 doğruluk verirdi; model 250 yeni soruda 0,616'ya ulaşıyor. Şeritler soruları gösteriyor, soluk olanlar yanlış yönlenenler. Makine öğrenmesi hattı, diğer konulardan en çok soru çeken hat.
+Beş sınıfta rastgele tahmin 0,20 doğruluk verirdi; model 250 yeni soruda 0,616'ya ulaşıyor. Şeritler soruları gösteriyor; başka renkte bir hatta varanlar yanlış yönlenenler. Makine öğrenmesi hattı, diğer konulardan en çok soru çeken hat.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="gorseller/aktarma-koyu.svg">
-  <img src="gorseller/aktarma-acik.svg" width="100%" alt="250 test sorusunun gerçek konudan tahmin edilen konuya akışı. Doğru yönlenenler: derin öğrenme 32, makine öğrenmesi 30, NLP 22, optimizasyon 33, arama 37. En sık hata, 15 NLP sorusunun makine öğrenmesine gitmesi.">
-</picture>
+<img src="gorseller/aktarma.jpg" width="100%" alt="250 test sorusunun gerçek konudan tahmin edilen konuya akışı. Doğru yönlenenler: derin öğrenme 32, makine öğrenmesi 30, NLP 22, optimizasyon 33, arama 37. En sık hata, 15 NLP sorusunun makine öğrenmesine gitmesi.">
 
 Aynı matrisi [üç boyutlu olarak elinle çevirebilirsin](gorseller/karisiklik.stl); GitHub bu dosyayı tarayıcıda açar.
 
@@ -47,10 +41,9 @@ Aynı matrisi [üç boyutlu olarak elinle çevirebilirsin](gorseller/karisiklik.
 
 Konu filtresi, konu doğruysa aramaya az da olsa yardım ediyor. Konu yanlışsa doğru parçayı tamamen dışarıda bırakıyor. Aşağıda 55 değerlendirme sorusunun her biri bir nokta:
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="gorseller/bilet-koyu.svg">
-  <img src="gorseller/bilet-acik.svg" width="100%" alt="Aranan parçanın ilk beşte bulunduğu soru sayısı. Doğru konu elle verilince 55'te 49, filtresiz 48, şüphede ilk iki konuyla 40, yalnızca tahmin edilen konuyla 36.">
-</picture>
+<img src="gorseller/bilet.png" width="100%" alt="Aranan parçanın ilk beşte bulunduğu soru sayısı. Doğru konu elle verilince 55'te 49, filtresiz 48, şüphede ilk iki konuyla 40, yalnızca tahmin edilen konuyla 36.">
+
+Nokta boyutları yaklaşıktır; her sorunun kesin sırası [`step13_retrieval_per_question.csv`](results/step13_retrieval_per_question.csv) dosyasında.
 
 Bu soru setinde filtresiz arama, sınıflandırıcıya bağlı filtreden daha iyi sonuç verdi. Uçtan uca akışta kaybın büyük bölümü geri geliyor; LLM sorguyu İngilizceye çeviriyor ve bulamazsa ikinci kez arayabiliyor:
 
@@ -93,7 +86,7 @@ Bütün deneyleri baştan üretmek için gereken komutlar [ADIMLAR.md](ADIMLAR.m
 
 Ders notu PDF'leri ve onlardan çıkarılan metinler üniversitelere ait olduğu için depoda yok; `download_docs.py` onları kendi kaynaklarından indirir. Eğitim sorularını dersin hocası verdi; 250 soruluk test setini ve 55 soruluk değerlendirme setini bu proje için hazırladım.
 
-Bu sayfadaki görselleri [`gorseller/ciz.py`](gorseller/ciz.py) doğrudan sonuç dosyalarından çiziyor. Yazı tipi, yol tabelaları için tasarlanmış Highway Gothic'ten esinlenen [Overpass](https://github.com/RedHatOfficial/Overpass).
+Bu sayfadaki görsellerin ilk hâlini [`gorseller/ciz.py`](gorseller/ciz.py) doğrudan sonuç dosyalarından çiziyor; hat haritası, akış ve nokta grafikleri bunların sonradan düzenlenmiş sürümleri. Yazı tipi, yol tabelaları için tasarlanmış Highway Gothic'ten esinlenen [Overpass](https://github.com/RedHatOfficial/Overpass).
 
 [^sizinti]: Gruplama olmadan aynı model 0,606, gruplamayla 0,578 Macro-F1 alıyor. Aradaki fark, eğitim ve doğrulamaya dağılan yakın kopyalardan geliyor.
 [^hakem]: Claude'un hakem olarak verdiği ortalamalar GPT cevaplarına 1,69, Claude cevaplarına 1,89; GPT ikisine de 1,93 verdi. Soru sayısı 55 olduğu için aradaki küçük farklar kesin bir sıralama sayılmamalı.
