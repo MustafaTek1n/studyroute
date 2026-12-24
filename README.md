@@ -22,10 +22,7 @@ LLM araçları kendisi çağırır. Araçlar bir [MCP](https://modelcontextproto
 
 Üç metin temsilini beş sınıflandırıcıyla eşleştirip 1000 Türkçe soruyla 15 deney yaptım. "X nedir?" ve "X nasıl çalışır?" gibi yakın kopyalar hep aynı fold'da kaldı; yoksa puan olduğundan iyi görünüyordu.[^sizinti]
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="gorseller/deneyler-koyu.svg">
-  <img src="gorseller/deneyler-acik.svg" width="100%" alt="15 deneyin çapraz doğrulama ve test Macro-F1 puanları. En yüksek üç puan TF-IDF ile MLP, lojistik regresyon ve SVM'de. Seçilen model TF-IDF ve lojistik regresyon: çapraz doğrulama 0,578, test 0,620.">
-</picture>
+<img src="gorseller/deneyler.jpg" width="100%" alt="15 deneyin çapraz doğrulama ve test Macro-F1 puanları. En yüksek üç puan TF-IDF ile MLP, lojistik regresyon ve SVM'de. Seçilen model TF-IDF ve lojistik regresyon: çapraz doğrulama 0,578, test 0,620.">
 
 MLP çapraz doğrulamada biraz öndeydi ama lojistik regresyon bir standart hata sınırının içindeydi ve yaklaşık 90 kat hızlı eğitiliyordu. Test setine bakmadan onu seçtim. Testte ikisi neredeyse eşit çıktı: 0,620 ve 0,621.
 
@@ -86,7 +83,7 @@ Bütün deneyleri baştan üretmek için gereken komutlar [ADIMLAR.md](ADIMLAR.m
 
 Ders notu PDF'leri ve onlardan çıkarılan metinler üniversitelere ait olduğu için depoda yok; `download_docs.py` onları kendi kaynaklarından indirir. Eğitim sorularını dersin hocası verdi; 250 soruluk test setini ve 55 soruluk değerlendirme setini bu proje için hazırladım.
 
-Bu sayfadaki görsellerin ilk hâlini [`gorseller/ciz.py`](gorseller/ciz.py) doğrudan sonuç dosyalarından çiziyor; hat haritası, akış ve nokta grafikleri bunların sonradan düzenlenmiş sürümleri. Yazı tipi, yol tabelaları için tasarlanmış Highway Gothic'ten esinlenen [Overpass](https://github.com/RedHatOfficial/Overpass).
+Bu sayfadaki görsellerin ilk hâlini [`gorseller/ciz.py`](gorseller/ciz.py) doğrudan sonuç dosyalarından çiziyor; burada görünenler bunların sonradan düzenlenmiş sürümleri. Yazı tipi, yol tabelaları için tasarlanmış Highway Gothic'ten esinlenen [Overpass](https://github.com/RedHatOfficial/Overpass).
 
 [^sizinti]: Gruplama olmadan aynı model 0,606, gruplamayla 0,578 Macro-F1 alıyor. Aradaki fark, eğitim ve doğrulamaya dağılan yakın kopyalardan geliyor.
 [^hakem]: Claude'un hakem olarak verdiği ortalamalar GPT cevaplarına 1,69, Claude cevaplarına 1,89; GPT ikisine de 1,93 verdi. Soru sayısı 55 olduğu için aradaki küçük farklar kesin bir sıralama sayılmamalı.
